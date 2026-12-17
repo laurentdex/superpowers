@@ -115,9 +115,9 @@ h1, h2, h3 { font-family: var(--titre); font-weight: 400; letter-spacing: .5px; 
 /* ---------- Logos ---------- */
 .logos { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(16px, 3vw, 40px); align-items: center;
   padding: clamp(48px, 7vw, 96px) var(--marge); background: linear-gradient(rgba(20,20,20,.6), rgba(20,20,20,.6)), url('../images/fond-rouge.jpg') center / cover; }
-.logos img { width: 100%; max-height: 220px; object-fit: contain; filter: drop-shadow(0 6px 18px rgba(0,0,0,.45)); }
-/* Palestine rouge et Palestine metal : contour noir */
-.logos img:first-child, .logos img:nth-child(2) { filter: drop-shadow(0 0 1px #000) drop-shadow(0 0 1px #000) drop-shadow(0 0 3px #000) drop-shadow(0 6px 18px rgba(0,0,0,.6)); }
+.logos img { width: 100%; max-height: 220px; object-fit: contain;
+  /* contour noir sur les trois logos Palestine */
+  filter: drop-shadow(0 0 1px #000) drop-shadow(0 0 1px #000) drop-shadow(0 0 3px #000) drop-shadow(0 6px 18px rgba(0,0,0,.6)); }
 @media (max-width: 560px) { .logos { grid-template-columns: 1fr; } }
 
 /* ---------- Détail ---------- */
