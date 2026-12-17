@@ -2,7 +2,9 @@ import { test, before, after } from 'node:test';
 import assert from 'node:assert/strict';
 import { spawn } from 'node:child_process';
 import { createRequire } from 'node:module';
-import { products } from '../js/products.js';
+import { readFileSync } from 'node:fs';
+import { aVenir } from '../js/a-venir.js';
+const products = [...JSON.parse(readFileSync(new globalThis.URL('../data/products.json', import.meta.url))).products, ...aVenir];
 const { chromium } = createRequire(import.meta.url)('playwright');
 
 const PORT = 8765, URL = `http://localhost:${PORT}/`;
@@ -24,7 +26,7 @@ async function open(opts = {}, setup) {
 const withUrl = products.find(p => p.url);
 const soon = products.find(p => !p.url);
 
-test('9 fiches, prix affiché', async () => {
+test('9 fiches (6 boutique + 3 à venir), prix affiché', async () => {
   const page = await open();
   assert.equal(await page.locator('#collection .card').count(), 9);
   assert.match(await page.locator(`.card[data-id="${withUrl.id}"] .prix`).innerText(), /54,99\s€/u);
@@ -78,5 +80,39 @@ test('images Spreadshirt bloquées : fiches de taille égale', async () => {
   const page = await open({}, p => p.route('**/image.spreadshirtmedia.net/**', r => r.abort()));
   const hs = await page.locator('#collection .card').evaluateAll(cs => cs.map(c => Math.round(c.getBoundingClientRect().height)));
   assert.equal(new Set(hs).size, 1, hs.join(','));
+  await page.close();
+});
+
+test('bannière : les deux visuels du trône', async () => {
+  const page = await open();
+  const srcs = await page.locator('.hero .slide img').evaluateAll(is => is.map(i => i.getAttribute('src')));
+  assert.deepEqual(srcs, ['images/trone.jpg', 'images/groupe-trone.jpg']);
+  assert.equal(await page.locator('.hero .logo-hero').getAttribute('src'), 'images/logo-de3x.png');
+  await page.close();
+});
+
+test('fond gris des photos, contact et Instagram', async () => {
+  const page = await open();
+  assert.equal(await page.evaluate(() => getComputedStyle(document.body).backgroundColor), 'rgb(38, 38, 38)');
+  assert.equal(await page.locator('footer a[href="mailto:de3xofficiel@gmail.com"]').count(), 1);
+  assert.equal(await page.locator('footer a[href="https://www.instagram.com/dexwearz/"]').count(), 1);
+  assert.ok(await page.locator('#modeles img').count() >= 2);
+  await page.close();
+});
+
+test('catalogue illisible : articles à venir + lien vers la boutique', async () => {
+  const page = await browser.newPage();
+  await page.route('**/data/products.json', r => r.abort());
+  await page.goto(URL);
+  await page.waitForSelector('#collection .card');
+  assert.equal(await page.locator('#collection .card').count(), 3);
+  assert.equal(await page.locator('.secours a[href="https://de3xofficiel.myspreadshop.fr/"]').count(), 1);
+  await page.close();
+});
+
+test('fiche : tailles disponibles affichées', async () => {
+  const page = await open();
+  await page.click(`.card[data-id="${withUrl.id}"]`);
+  assert.match(await page.locator('#fiche .tailles').innerText(), /S.*M.*L.*XL.*XXL/s);
   await page.close();
 });

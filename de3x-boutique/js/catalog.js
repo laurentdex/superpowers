@@ -18,3 +18,10 @@ export function validateProduct(p) {
 export function orderLink(p) {
   return typeof p.url === 'string' && p.url.startsWith(SHOP) ? p.url : null;
 }
+
+const normalize = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/\s+/g, ' ').trim();
+
+export function mergeCatalog(synced, aVenir) {
+  const noms = synced.map(p => normalize(p.nom));
+  return [...synced, ...aVenir.filter(a => !noms.some(n => n.includes(normalize(a.motcle))))];
+}

@@ -5,42 +5,101 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>DE3X — La rue parle.</title>
   <meta name="description" content="DE3X — Streetwear · Culture · Heritage · Identity. Des mots qui ont un sens. Des vêtements qui prennent position.">
+  <meta name="theme-color" content="#262626">
   <meta property="og:title" content="DE3X — La rue parle.">
+  <meta property="og:description" content="Streetwear · Culture · Heritage · Identity">
   <meta property="og:image" content="images/groupe-trone.jpg">
+  <link rel="icon" href="images/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="images/trone.jpg">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <header class="entete">
-    <a class="logo" href="#">DE3X</a>
-    <nav><a href="#collection">Collection</a></nav>
+    <a class="marque" href="#haut" aria-label="DE3X, retour en haut"><img src="images/logo-de3x.png" alt="DE3X" width="40" height="40"></a>
+    <nav>
+      <a href="#collection-titre">Collection</a>
+      <a href="#modeles">Modèles</a>
+      <a href="#manifeste">Manifeste</a>
+      <a class="nav-boutique" href="https://de3xofficiel.myspreadshop.fr/" target="_blank" rel="noopener">Boutique</a>
+    </nav>
   </header>
 
-  <section class="hero">
-    <img src="images/groupe-trone.jpg" alt="Trois hommes en sweats DE3X autour d'un trône de ferraille">
+  <section class="hero" id="haut">
+    <div class="slide actif"><img src="images/trone.jpg" alt="Homme en sweat PALESTINE assis sur un trône de ferraille"></div>
+    <div class="slide"><img src="images/groupe-trone.jpg" alt="Le trône DE3X entouré de deux hommes en sweats CONSTANTINOPLE et GAZA"></div>
     <div class="hero-texte">
+      <img class="logo-hero" src="images/logo-de3x.png" alt="DE3X" width="120" height="121">
       <h1>LA RUE PARLE.</h1>
-      <p>Des mots qui ont un sens.<br>Des vêtements qui prennent position.<br>Une identité qui ne s'excuse pas.</p>
-      <a class="bouton" href="#collection">Voir la collection</a>
+      <p>Des mots qui ont un sens.<br>Des vêtements qui prennent position.</p>
+      <a class="bouton" href="#collection-titre">Découvrir la collection</a>
+    </div>
+    <div class="points" aria-hidden="true"><span class="actif"></span><span></span></div>
+  </section>
+
+  <div class="bandeau" aria-hidden="true">
+    <div class="defile">
+      <span>STREETWEAR · CULTURE · HERITAGE · IDENTITY · BEFORE THE NOISE · L'ÉVEIL EST TERMINÉ · </span>
+      <span>STREETWEAR · CULTURE · HERITAGE · IDENTITY · BEFORE THE NOISE · L'ÉVEIL EST TERMINÉ · </span>
+    </div>
+  </div>
+
+  <main class="collection">
+    <div class="entete-section">
+      <h2 id="collection-titre">La collection</h2>
+      <p>Hoodies &amp; tee-shirts. Paiement et livraison par Spreadshirt.</p>
+    </div>
+    <div id="collection" class="grille"></div>
+    <p class="secours" hidden>Retrouvez tous les articles sur <a href="https://de3xofficiel.myspreadshop.fr/" target="_blank" rel="noopener">la boutique officielle DE3X</a>.</p>
+  </main>
+
+  <section id="modeles" class="modeles">
+    <div class="entete-section">
+      <h2>Les modèles</h2>
+      <p>Une identité qui ne s'excuse pas.</p>
+    </div>
+    <div class="galerie-modeles">
+      <figure class="large"><img src="images/mannequins.jpg" alt="Cinq hommes en sweats DE3X : Alhamdoulillah, Gaza, Palestine, Palestine metal, Constantinople" loading="lazy"></figure>
+      <figure><img src="images/trio.jpg" alt="Trois hommes en sweats Palestine rouge, Gaza et Palestine gothique" loading="lazy"></figure>
+      <figure><img src="images/lunettes.jpg" alt="Le trône DE3X dans le reflet des lunettes" loading="lazy"></figure>
     </div>
   </section>
 
-  <main>
-    <h2 class="titre-section">La collection</h2>
-    <div id="collection" class="grille"></div>
-  </main>
+  <section id="manifeste" class="manifeste">
+    <div class="manifeste-texte">
+      <p class="sur-titre">Manifeste</p>
+      <h2>BEFORE THE NOISE.</h2>
+      <p>Des mots qui ont un sens.<br>Des vêtements qui prennent position.<br>Une identité qui ne s'excuse pas.</p>
+      <p class="fort">L'ÉVEIL EST TERMINÉ.</p>
+    </div>
+    <figure class="coeur"><img src="images/coeur-keffieh.jpg" alt="Cœur dessiné enveloppé d'un keffieh" loading="lazy"></figure>
+  </section>
 
-  <section class="manifeste">
-    <img src="images/lunettes.jpg" alt="Le trône DE3X dans le reflet des lunettes" loading="lazy">
-    <p>STREETWEAR · CULTURE · HERITAGE · IDENTITY</p>
+  <section class="logos" aria-label="Designs DE3X">
+    <img src="images/logo-palestine-rouge.webp" alt="Design PALESTINE rouge" loading="lazy">
+    <img src="images/logo-palestine-metal.webp" alt="Design PALESTINE metal" loading="lazy">
+    <img src="images/logo-palestine-gothique.png" alt="Design palestine gothique" loading="lazy">
+  </section>
+
+  <section class="detail">
+    <img src="images/imprime-gros-plan.jpg" alt="Gros plan d'un imprimé DE3X sur un sweat noir" loading="lazy">
+    <div>
+      <h2>LA RUE PARLE.</h2>
+      <a class="bouton" href="#collection-titre">Voir la collection</a>
+    </div>
   </section>
 
   <footer class="pied">
-    <p>Paiement et livraison sécurisés par Spreadshirt.</p>
-    <p><a href="https://de3xofficiel.myspreadshop.fr/" target="_blank" rel="noopener">Boutique officielle DE3X sur Spreadshirt</a></p>
-    <p class="petit">© DE3X</p>
+    <img src="images/logo-de3x.png" alt="DE3X" width="64" height="64" loading="lazy">
+    <p class="signature">STREETWEAR · CULTURE · HERITAGE · IDENTITY</p>
+    <ul>
+      <li><a href="mailto:de3xofficiel@gmail.com">de3xofficiel@gmail.com</a></li>
+      <li><a href="https://www.instagram.com/dexwearz/" target="_blank" rel="noopener">Instagram @dexwearz</a></li>
+      <li><a href="https://de3xofficiel.myspreadshop.fr/" target="_blank" rel="noopener">Boutique Spreadshirt</a></li>
+    </ul>
+    <p class="petit">Paiement, impression et livraison sécurisés par Spreadshirt. © DE3X</p>
   </footer>
 
   <dialog id="fiche" aria-labelledby="fiche-nom">
@@ -51,10 +110,11 @@
         <div class="vignettes" id="fiche-vignettes"></div>
       </div>
       <div class="fiche-infos">
+        <p class="sur-titre" id="fiche-produit"></p>
         <h3 id="fiche-nom"></h3>
         <p class="fiche-prix" id="fiche-prix"></p>
         <p id="fiche-description"></p>
-        <p class="note">Taille et couleur au choix à l'étape suivante.</p>
+        <div id="fiche-options"></div>
         <div id="fiche-action"></div>
       </div>
     </div>
