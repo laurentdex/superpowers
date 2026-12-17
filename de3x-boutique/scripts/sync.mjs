@@ -1,5 +1,6 @@
 // Relit la boutique Spreadshirt et met à jour data/products.json.
-// Usage : node scripts/sync.mjs   (échoue avec le code 1 si rien n'est lu : le fichier existant est conservé)
+// Usage : node scripts/sync.mjs   (avec SPREADSHIRT_API_KEY : API officielle ; sinon page boutique)
+// Échoue avec le code 1 si la lecture est vide ou incomplète : le fichier existant est conservé.
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
@@ -79,6 +80,65 @@ export async function sync({ fetchPage, outFile }) {
   if (products.length < listing.count) {
     throw new Error(`Seulement ${products.length} article(s) lu(s) sur ${listing.count} annoncés : fichier conservé.`);
   }
+  return ecrire(outFile, products);
+}
+
+// ---- API officielle Spreadshirt (Public Shop API) ----
+export const SHOP_ID = '100809975';
+const API = `https://api.spreadshirt.net/api/v1/shops/${SHOP_ID}`;
+const apiUrl = (path, params = {}) => {
+  const u = new URL(`${API}${path}`);
+  for (const [k, v] of Object.entries({ ...params, mediaType: 'json', locale: 'fr_FR' })) u.searchParams.set(k, v);
+  return u.toString();
+};
+const slugUrl = nom => normalize(nom).replace(/ /g, '+');
+const normalize = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+
+export async function syncApi({ fetchJson, outFile }) {
+  const sellables = [];
+  let count = 0;
+  for (let page = 0; page < MAX_PAGES; page++) {
+    const r = await fetchJson(apiUrl('/sellables', { page }));
+    count = Number(r.count) || 0;
+    sellables.push(...(r.sellables || []));
+    if (!r.sellables?.length || sellables.length >= count) break;
+  }
+  if (sellables.length === 0) throw new Error('Aucun article renvoyé par l\'API : fichier conservé.');
+  if (sellables.length < count) {
+    throw new Error(`Seulement ${sellables.length} article(s) lu(s) sur ${count} annoncés : fichier conservé.`);
+  }
+  const types = new Map();
+  const byId = new Map();
+  for (const s of sellables) {
+    if (!types.has(s.productTypeId)) types.set(s.productTypeId, await fetchJson(apiUrl(`/productTypes/${s.productTypeId}`)));
+    const pt = types.get(s.productTypeId);
+    const app = s.defaultAppearanceId;
+    let detail = null;
+    try { detail = await fetchJson(apiUrl(`/sellables/${s.sellableId}`, { appearanceId: app, ideaId: s.ideaId })); }
+    catch { /* détail indisponible : on garde l'aperçu */ }
+    const enStock = new Set((pt.stockStates || [])
+      .filter(st => st.appearance?.id === app && st.available).map(st => st.size?.id));
+    const voulues = detail?.sizeIds ? new Set(detail.sizeIds) : null;
+    const tailles = (pt.sizes || [])
+      .filter(t => enStock.has(t.id) && (!voulues || voulues.has(t.id))).map(t => t.name);
+    const nomsCouleurs = new Map((pt.appearances || []).map(a => [a.id, a.name]));
+    const couleurs = (s.appearanceIds || []).map(id => nomsCouleurs.get(id)).filter(Boolean);
+    const images = (detail?.images?.length ? detail.images : [s.previewImage]).filter(i => i?.url).map(i => i.url);
+    const nom = String(s.name || '').trim();
+    const id = `${normalize(nom).replace(/ /g, '-')}-${s.productTypeId}`;
+    if (!nom || !s.price?.amount || byId.has(id)) continue;
+    byId.set(id, {
+      id, nom, produit: pt.name || '',
+      description: s.description || (pt.name ? `${pt.name}.` : nom),
+      prix: Number(s.price.amount), images,
+      url: `${SHOP}${slugUrl(nom)}-A${s.ideaId}?sellable=${s.sellableId}&appearance=${app}`,
+      tailles, couleurs, fournisseur: 'spreadshirt',
+    });
+  }
+  return ecrire(outFile, [...byId.values()]);
+}
+
+function ecrire(outFile, products) {
   if (existsSync(outFile)) {
     try {
       const old = JSON.parse(readFileSync(outFile, 'utf8'));
@@ -91,12 +151,29 @@ export async function sync({ fetchPage, outFile }) {
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const outFile = fileURLToPath(new URL('../data/products.json', import.meta.url));
-  const fetchPage = async url => {
-    const r = await fetch(url, { headers: { 'accept-language': 'fr-FR' } });
-    if (!r.ok) throw new Error(`${url} → HTTP ${r.status}`);
-    return r.text();
-  };
-  sync({ fetchPage, outFile })
+  const cle = process.env.SPREADSHIRT_API_KEY;
+  let travail;
+  if (cle) {
+    // En-têtes exigés par la documentation Spreadshirt : clé + nom de l'application et contact.
+    const headers = {
+      authorization: `SprdAuth apiKey="${cle}"`,
+      'user-agent': 'DE3X-Boutique/1.0 (https://de3x.kenshiroalfaransy.workers.dev; de3xofficiel@gmail.com)',
+    };
+    const fetchJson = async url => {
+      const r = await fetch(url, { headers });
+      if (!r.ok) throw new Error(`${url.split('?')[0]} → HTTP ${r.status}`);
+      return r.json();
+    };
+    travail = syncApi({ fetchJson, outFile });
+  } else {
+    const fetchPage = async url => {
+      const r = await fetch(url, { headers: { 'accept-language': 'fr-FR' } });
+      if (!r.ok) throw new Error(`${url} → HTTP ${r.status}`);
+      return r.text();
+    };
+    travail = sync({ fetchPage, outFile });
+  }
+  travail
     .then(n => console.log(`${n} articles.`))
     .catch(e => { console.error(e.message); process.exit(1); });
 }

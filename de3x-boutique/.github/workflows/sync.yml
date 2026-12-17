@@ -21,8 +21,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Relire la boutique Spreadshirt
+      - name: Relire la boutique Spreadshirt (API officielle)
         run: node scripts/sync.mjs
+        env:
+          SPREADSHIRT_API_KEY: ${{ secrets.SPREADSHIRT_API_KEY }}
       - name: Enregistrer si le catalogue a changé
         run: |
           if git diff --quiet -- data/products.json; then
