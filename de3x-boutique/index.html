@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DE3X — La rue parle.</title>
+  <meta name="description" content="DE3X — Streetwear · Culture · Heritage · Identity. Des mots qui ont un sens. Des vêtements qui prennent position.">
+  <meta property="og:title" content="DE3X — La rue parle.">
+  <meta property="og:image" content="images/groupe-trone.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="entete">
+    <a class="logo" href="#">DE3X</a>
+    <nav><a href="#collection">Collection</a></nav>
+  </header>
+
+  <section class="hero">
+    <img src="images/groupe-trone.jpg" alt="Trois hommes en sweats DE3X autour d'un trône de ferraille">
+    <div class="hero-texte">
+      <h1>LA RUE PARLE.</h1>
+      <p>Des mots qui ont un sens.<br>Des vêtements qui prennent position.<br>Une identité qui ne s'excuse pas.</p>
+      <a class="bouton" href="#collection">Voir la collection</a>
+    </div>
+  </section>
+
+  <main>
+    <h2 class="titre-section">La collection</h2>
+    <div id="collection" class="grille"></div>
+  </main>
+
+  <section class="manifeste">
+    <img src="images/lunettes.jpg" alt="Le trône DE3X dans le reflet des lunettes" loading="lazy">
+    <p>STREETWEAR · CULTURE · HERITAGE · IDENTITY</p>
+  </section>
+
+  <footer class="pied">
+    <p>Paiement et livraison sécurisés par Spreadshirt.</p>
+    <p><a href="https://de3xofficiel.myspreadshop.fr/" target="_blank" rel="noopener">Boutique officielle DE3X sur Spreadshirt</a></p>
+    <p class="petit">© DE3X</p>
+  </footer>
+
+  <dialog id="fiche" aria-labelledby="fiche-nom">
+    <div class="fiche-contenu">
+      <button class="fermer" type="button" aria-label="Fermer">×</button>
+      <div class="galerie">
+        <div class="image-principale"><img id="fiche-image" alt=""></div>
+        <div class="vignettes" id="fiche-vignettes"></div>
+      </div>
+      <div class="fiche-infos">
+        <h3 id="fiche-nom"></h3>
+        <p class="fiche-prix" id="fiche-prix"></p>
+        <p id="fiche-description"></p>
+        <p class="note">Taille et couleur au choix à l'étape suivante.</p>
+        <div id="fiche-action"></div>
+      </div>
+    </div>
+  </dialog>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

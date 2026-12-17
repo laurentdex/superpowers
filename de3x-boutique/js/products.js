@@ -10,23 +10,23 @@ export const products = [
   {
     id: 'palestine-rouge', nom: 'PALESTINE — Rouge', prix: 54.99, fournisseur: 'spreadshirt', url: null,
     description: `Palestine, en lettres rouges et en arabe. Un nom qu'on porte haut. ${HOODIE}`,
-    images: ['images/trone.png', 'images/trio.png', 'images/lunettes.png'],
+    images: ['images/trone.jpg', 'images/trio.jpg', 'images/lunettes.jpg'],
   },
   {
     id: 'gaza', nom: 'GAZA', prix: 54.99, fournisseur: 'spreadshirt', url: null,
     description: `Gaza — غزة. Rouge sur noir, sans détour. ${HOODIE}`,
-    images: ['images/trio.png', 'images/groupe-trone.png'],
+    images: ['images/trio.jpg', 'images/groupe-trone.jpg'],
   },
   {
     id: 'palestine-gothique', nom: 'PALESTINE — Gothique', prix: 54.99, fournisseur: 'spreadshirt', url: null,
     description: `Palestine en lettres gothiques blanches. ${HOODIE}`,
-    images: ['images/trio.png', 'images/mannequins.png'],
+    images: ['images/trio.jpg', 'images/mannequins.jpg'],
   },
   {
     id: 'alhamdoulillah-gothique', nom: 'Alhamdoulillah — Gothique Blanc', prix: 54.99, fournisseur: 'spreadshirt',
     url: SHOP + 'alhamdoulillah+gothique+blanc-A6b2421a86dbbe86868ce7c84?sellable=gNOJDL4R8yF7a3zAwm0N-2963-22&appearance=1257',
     description: `La gratitude, écrite en gothique blanc. ${HOODIE}`,
-    images: [img('T2963A1257PA9736PT17X39Y77D361177378W30100H11608', 'Alhamdoulillah — Gothique Blanc'), 'images/mannequins.png'],
+    images: [img('T2963A1257PA9736PT17X39Y77D361177378W30100H11608', 'Alhamdoulillah — Gothique Blanc'), 'images/mannequins.jpg'],
   },
   {
     id: 'ottoman-empire-epines', nom: 'OTTOMAN EMPIRE — Épines', prix: 54.99, fournisseur: 'spreadshirt',
@@ -44,13 +44,13 @@ export const products = [
     id: 'constantinople-ronces', nom: 'CONSTANTINOPLE 1453 — Ronces', prix: 54.99, fournisseur: 'spreadshirt',
     url: SHOP + 'constantinople+1453+ronces-A6b2421a86dbbe86868ce7c83?sellable=3Le4n9bDJQhvn4kLyreO-2963-22&appearance=1257',
     description: `1453. La date, entourée de ronces. ${HOODIE}`,
-    images: [img('T2963A1257PA9736PT17X40Y34D361177337W30000H20260', 'CONSTANTINOPLE 1453 — Ronces'), 'images/groupe-trone.png'],
+    images: [img('T2963A1257PA9736PT17X40Y34D361177337W30000H20260', 'CONSTANTINOPLE 1453 — Ronces'), 'images/groupe-trone.jpg'],
   },
   {
     id: 'constantinople-chiffres', nom: 'CONSTANTINOPLE 1453 — Chiffres Arabes', prix: 54.99, fournisseur: 'spreadshirt',
     url: SHOP + 'constantinople+1453+chiffres+arabes-A6b2421a7eedd245e01b42af9?sellable=bNOJMYbRY3t8y7B4M1qz-2963-22&appearance=1257',
     description: `Constantinople, ١٤٥٣ en chiffres arabes. ${HOODIE}`,
-    images: [img('T2963A1257PA9736PT17X40Y34D361177375W30000H20260', 'CONSTANTINOPLE 1453 — Chiffres Arabes'), 'images/mannequins.png'],
+    images: [img('T2963A1257PA9736PT17X40Y34D361177375W30000H20260', 'CONSTANTINOPLE 1453 — Chiffres Arabes'), 'images/mannequins.jpg'],
   },
   {
     id: 'constantinople-empire', nom: 'CONSTANTINOPLE 1453 — Empire', prix: 54.99, fournisseur: 'spreadshirt',
