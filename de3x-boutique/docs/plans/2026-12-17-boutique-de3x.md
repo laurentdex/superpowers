@@ -11,7 +11,7 @@
 **Spec:** `de3x-boutique/docs/2026-12-17-boutique-de3x-design.md`
 
 ## Global Constraints
-- Project root: `/home/user/superpowers/de3x-boutique/`, its own git repo (`git init` in Task 1). Never commit into the parent superpowers repo.
+- Project root: `/home/user/superpowers/de3x-boutique/`, committed for now on the session branch `claude/modest-wozniak-t2rfjf` of this repo; moved to its own repo in Task 3.
 - Zero runtime dependencies; no npm install.
 - All visible text in French. Brand: "DE3X", tagline "LA RUE PARLE." (from the Spreadshop "about" text).
 - Look: black/near-black background (#0b0b0b), off-white text, accent red #d7261e (from the hoodie prints).
@@ -52,7 +52,7 @@ Product images: `https://image.spreadshirtmedia.net/image-server/v1/products/<co
 - [ ] **Step 2:** `npm test` → FAIL (modules missing).
 - [ ] **Step 3:** Implement `catalog.js` and fill `products.js` from the table above; descriptions are 1–2 short French lines in the DE3X voice. Coming-soon items use the local mannequin photos (Task 2) as images.
 - [ ] **Step 4:** `npm test` → all pass.
-- [ ] **Step 5:** `git init && git add -A && git commit -m "catalogue DE3X"`
+- [ ] **Step 5:** `git add -- de3x-boutique && git commit -m "catalogue DE3X" -- de3x-boutique`
 
 ### Task 2: Page and design
 
