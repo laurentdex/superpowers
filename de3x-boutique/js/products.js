@@ -3,7 +3,7 @@
 const SHOP = 'https://de3xofficiel.myspreadshop.fr/';
 const IMG = 'https://image.spreadshirtmedia.net/image-server/v1/products/';
 const img = (code, nom) =>
-  `${IMG}${code}/views/1/${encodeURIComponent(nom)}.png?width=800&height=800&appearanceId=1257&backgroundColor=111111`;
+  `${IMG}${code}/views/1/${encodeURIComponent(nom)}.png?width=800&height=800&appearanceId=1257&backgroundColor=E8E5DF`;
 const HOODIE = 'Sweat à capuche unisexe oversize épais.';
 
 export const products = [
@@ -15,12 +15,12 @@ export const products = [
   {
     id: 'gaza', nom: 'GAZA', prix: 54.99, fournisseur: 'spreadshirt', url: null,
     description: `Gaza — غزة. Rouge sur noir, sans détour. ${HOODIE}`,
-    images: ['images/trio.jpg', 'images/groupe-trone.jpg'],
+    images: ['images/gaza.jpg', 'images/trio.jpg', 'images/groupe-trone.jpg'],
   },
   {
     id: 'palestine-gothique', nom: 'PALESTINE — Gothique', prix: 54.99, fournisseur: 'spreadshirt', url: null,
     description: `Palestine en lettres gothiques blanches. ${HOODIE}`,
-    images: ['images/trio.jpg', 'images/mannequins.jpg'],
+    images: ['images/palestine-gothique.jpg', 'images/trio.jpg', 'images/mannequins.jpg'],
   },
   {
     id: 'alhamdoulillah-gothique', nom: 'Alhamdoulillah — Gothique Blanc', prix: 54.99, fournisseur: 'spreadshirt',

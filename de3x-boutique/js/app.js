@@ -51,7 +51,7 @@ function ouvrir(p) {
   $('#fiche-nom').textContent = p.nom;
   $('#fiche-description').textContent = p.description;
   const lien = orderLink(p);
-  $('#fiche-prix').textContent = formatPrice(p.prix);
+  $('#fiche-prix').textContent = lien ? formatPrice(p.prix) : '';
   const action = $('#fiche-action');
   if (lien) {
     const a = el('a', 'bouton commander', 'Commander sur Spreadshirt');

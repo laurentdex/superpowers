@@ -29,3 +29,8 @@ test('catalogue : 9 articles, 6 commandables, tous valides, ids uniques', () => 
 test('validateProduct signale les champs manquants', () => {
   assert.ok(validateProduct({ id: '', nom: 'x', description: 'x', prix: 0, images: [] }).length >= 3);
 });
+
+test('chaque article a sa propre photo principale', () => {
+  const firsts = products.map(p => p.images[0]);
+  assert.equal(new Set(firsts).size, firsts.length, firsts.join('\n'));
+});

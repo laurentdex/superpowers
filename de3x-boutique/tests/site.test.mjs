@@ -48,6 +48,7 @@ test('article bientôt disponible : pas de bouton commander', async () => {
   await page.click(`.card[data-id="${soon.id}"]`);
   assert.equal(await page.locator('#fiche .commander').count(), 0);
   assert.match(await page.locator('#fiche').innerText(), /Bientôt disponible/i);
+  assert.doesNotMatch(await page.locator('#fiche').innerText(), /€/);
   await page.close();
 });
 
