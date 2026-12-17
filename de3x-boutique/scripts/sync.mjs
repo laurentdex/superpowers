@@ -58,17 +58,27 @@ export function parseTiles(html) {
   return out;
 }
 
+// Total d'articles et taille de page annoncés par la boutique dans sa propre page.
+export function parseListing(html) {
+  const m = /\\?"limit\\?":(\d+),\\?"offset\\?":\d+,\\?"count\\?":(\d+)/.exec(html);
+  return m ? { limit: Number(m[1]), count: Number(m[2]) } : null;
+}
+
 export async function sync({ fetchPage, outFile }) {
+  const premiere = await fetchPage(`${SHOP}all`);
+  const listing = parseListing(premiere);
+  if (!listing || listing.limit <= 0) throw new Error('Total d\'articles introuvable dans la page boutique : fichier conservé.');
+  const nbPages = Math.min(MAX_PAGES, Math.max(1, Math.ceil(listing.count / listing.limit)));
   const byId = new Map();
-  for (let page = 1; page <= MAX_PAGES; page++) {
-    const url = page === 1 ? `${SHOP}all` : `${SHOP}all?page=${page}`;
-    const found = parseTiles(await fetchPage(url));
-    let added = 0;
-    for (const p of found) if (!byId.has(p.id)) { byId.set(p.id, p); added++; }
-    if (added === 0) break;
+  for (let page = 1; page <= nbPages; page++) {
+    const html = page === 1 ? premiere : await fetchPage(`${SHOP}all?page=${page}`);
+    for (const p of parseTiles(html)) if (!byId.has(p.id)) byId.set(p.id, p);
   }
   const products = [...byId.values()];
   if (products.length === 0) throw new Error('Aucun article lu sur la boutique : fichier conservé.');
+  if (products.length < listing.count) {
+    throw new Error(`Seulement ${products.length} article(s) lu(s) sur ${listing.count} annoncés : fichier conservé.`);
+  }
   if (existsSync(outFile)) {
     try {
       const old = JSON.parse(readFileSync(outFile, 'utf8'));

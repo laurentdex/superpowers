@@ -46,3 +46,10 @@ test('chaque article à venir a sa propre photo principale', () => {
   const firsts = aVenir.map(p => p.images[0]);
   assert.equal(new Set(firsts).size, firsts.length);
 });
+
+test('mergeCatalog ignore la ponctuation (tiret simple, sans tiret)', () => {
+  for (const nom of ['Palestine - Rouge', 'PALESTINE ROUGE', 'Palestine – rouge']) {
+    const live = [{ ...synced[0], id: 'x', nom }];
+    assert.ok(!mergeCatalog(live, aVenir).some(p => p.id === 'palestine-rouge'), nom);
+  }
+});

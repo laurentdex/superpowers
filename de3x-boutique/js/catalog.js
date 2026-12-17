@@ -19,7 +19,7 @@ export function orderLink(p) {
   return typeof p.url === 'string' && p.url.startsWith(SHOP) ? p.url : null;
 }
 
-const normalize = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/\s+/g, ' ').trim();
+const normalize = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 
 export function mergeCatalog(synced, aVenir) {
   const noms = synced.map(p => normalize(p.nom));

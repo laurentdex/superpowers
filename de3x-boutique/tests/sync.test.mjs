@@ -43,12 +43,12 @@ test('sync refuse si la boutique est injoignable', async () => {
   assert.equal(readFileSync(out, 'utf8'), 'ANCIEN');
 });
 
-test('sync parcourt les pages, compte chaque article une fois, ne réécrit pas sans changement', async () => {
+test('sync ne demande que les pages qui existent, ne réécrit pas sans changement', async () => {
   const out = tmp();
   const pages = [];
   const fetchPage = async url => { pages.push(url); return html; };
   assert.equal(await sync({ fetchPage, outFile: out }), 6);
-  assert.ok(pages.length >= 2, 'doit essayer la page suivante');
+  assert.deepEqual(pages, ['https://de3xofficiel.myspreadshop.fr/all']);
   const first = readFileSync(out, 'utf8');
   const data = JSON.parse(first);
   assert.equal(data.products.length, 6);
@@ -58,4 +58,41 @@ test('sync parcourt les pages, compte chaque article une fois, ne réécrit pas 
   await sync({ fetchPage, outFile: out });
   assert.equal(readFileSync(out, 'utf8'), first);
   assert.equal(statSync(out).mtimeMs, m1);
+});
+
+const meta = (count, limit) => html.replace(/\\"limit\\":48,\\"offset\\":0,\\"count\\":6/, `\\"limit\\":${limit},\\"offset\\":0,\\"count\\":${count}`);
+
+test('lecture partielle (un article illisible) : refus, fichier conservé', async () => {
+  const out = tmp();
+  writeFileSync(out, 'ANCIEN');
+  const abime = html.replace('<p class="sprd-product-tile__product-info__price">54,99 €</p>', '<p class="autre">?</p>');
+  await assert.rejects(sync({ fetchPage: async () => abime, outFile: out }), /5 article/);
+  assert.equal(readFileSync(out, 'utf8'), 'ANCIEN');
+});
+
+test('total introuvable dans la page : refus, fichier conservé', async () => {
+  const out = tmp();
+  writeFileSync(out, 'ANCIEN');
+  const sansTotal = html.replace(/\\"count\\":6/, '');
+  await assert.rejects(sync({ fetchPage: async () => sansTotal, outFile: out }));
+  assert.equal(readFileSync(out, 'utf8'), 'ANCIEN');
+});
+
+test('boutique sur 2 pages : lit la page 2 et ses nouveaux articles', async () => {
+  const out = tmp();
+  const p1 = meta(7, 6);
+  const tuile = html.split('<div class="sprd-product-tile">')[1];
+  const p2 = '<div class="sprd-product-tile">' + tuile
+    .replaceAll('alhamdoulillah+gothique+blanc-A6b2421a86dbbe86868ce7c84', 'gaza+rouge-A123')
+    .replaceAll('Alhamdoulillah — Gothique Blanc', 'GAZA — Rouge');
+  const vus = [];
+  const n = await sync({ fetchPage: async url => { vus.push(url); return url.endsWith('page=2') ? p2 : p1; }, outFile: out });
+  assert.equal(n, 7);
+  assert.deepEqual(vus, ['https://de3xofficiel.myspreadshop.fr/all', 'https://de3xofficiel.myspreadshop.fr/all?page=2']);
+  assert.ok(JSON.parse(readFileSync(out, 'utf8')).products.some(p => p.nom === 'GAZA — Rouge'));
+});
+
+test('nom contenant une apostrophe encodée', () => {
+  const t = parseTiles(html.replaceAll('Alhamdoulillah — Gothique Blanc', 'L&#x27;Éveil'));
+  assert.equal(t[0].nom, "L'Éveil");
 });
