@@ -1,0 +1,9 @@
+// Réglages Cloudflare : site statique, servi tel quel depuis la racine du dépôt.
+{
+  "name": "de3x",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./",
+    "not_found_handling": "404-page"
+  }
+}
