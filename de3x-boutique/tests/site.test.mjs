@@ -116,3 +116,13 @@ test('fiche : tailles disponibles affichées', async () => {
   assert.match(await page.locator('#fiche .tailles').innerText(), /S.*M.*L.*XL.*XXL/s);
   await page.close();
 });
+
+test('photo Spreadshirt refusée : logo DE3X à la place, pas d’image cassée', async () => {
+  const page = await open({}, p => p.route('**/image.spreadshirtmedia.net/**', r => r.fulfill({ status: 403, body: '' })));
+  await page.waitForFunction(() => [...document.querySelectorAll('#collection .card img')]
+    .every(i => i.complete), null, { timeout: 5000 });
+  const srcs = await page.locator(`.card[data-id="${withUrl.id}"] img`).evaluate(i => [i.getAttribute('src'), i.naturalWidth]);
+  assert.equal(srcs[0], 'images/logo-de3x.png');
+  assert.ok(srcs[1] > 0);
+  await page.close();
+});

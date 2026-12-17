@@ -2,6 +2,15 @@ import { aVenir } from './a-venir.js';
 import { formatPrice, orderLink, mergeCatalog } from './catalog.js';
 
 const $ = (sel, root = document) => root.querySelector(sel);
+// Photo indisponible (ex. design encore en vérification chez Spreadshirt) : logo DE3X à la place.
+const SECOURS = 'images/logo-de3x.png';
+function avecSecours(img) {
+  img.addEventListener('error', () => {
+    if (img.getAttribute('src') !== SECOURS) { img.src = SECOURS; img.classList.add('secours-img'); }
+  });
+  return img;
+}
+
 const el = (tag, cls, text) => {
   const e = document.createElement(tag);
   if (cls) e.className = cls;
@@ -28,7 +37,7 @@ function carte(p) {
   c.type = 'button';
   c.dataset.id = p.id;
   const boite = el('span', 'boite-image');
-  const img = el('img');
+  const img = avecSecours(el('img'));
   img.src = p.images[0];
   img.alt = p.nom;
   img.loading = 'lazy';
@@ -59,8 +68,10 @@ async function chargerCatalogue() {
 /* ---------- Fiche article ---------- */
 const fiche = $('#fiche');
 
+avecSecours($('#fiche-image'));
 function montrer(src, nom) {
   const img = $('#fiche-image');
+  img.classList.remove('secours-img');
   img.src = src;
   img.alt = nom;
 }
@@ -80,7 +91,7 @@ function ouvrir(p) {
     const b = el('button', 'vignette');
     b.type = 'button';
     b.setAttribute('aria-label', `Photo ${i + 1} sur ${p.images.length}`);
-    const im = el('img');
+    const im = avecSecours(el('img'));
     im.src = src; im.alt = ''; im.loading = 'lazy';
     b.append(im);
     b.addEventListener('click', () => montrer(src, p.nom));

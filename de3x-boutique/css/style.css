@@ -161,3 +161,6 @@ dialog#fiche[open] { animation: entree .25s ease-out; }
 .options li { border: 1px solid var(--ligne); border-radius: 8px; padding: 6px 12px; font-size: 14px; min-width: 44px; text-align: center; }
 .note { color: var(--gris-texte); font-size: 13px; margin-top: 12px; }
 .commander { margin-top: 10px; }
+
+/* Logo DE3X affiché quand une photo Spreadshirt est indisponible */
+img.secours-img { object-fit: contain !important; padding: 22%; background: var(--surface-2); }
