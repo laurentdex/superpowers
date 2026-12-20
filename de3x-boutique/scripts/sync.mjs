@@ -199,7 +199,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     // En-têtes exigés par la documentation Spreadshirt : clé + nom de l'application et contact.
     const headers = {
       authorization: `SprdAuth apiKey="${cle}"`,
-      'user-agent': 'DE3X-Boutique/1.0 (https://de3x.kenshiroalfaransy.workers.dev; de3xofficiel@gmail.com)',
+      'user-agent': 'DE3X-Boutique/1.0 (https://de3xwear.fr; de3xofficiel@gmail.com)',
     };
     const fetchJson = async url => {
       const r = await fetch(url, { headers });
