@@ -31,7 +31,9 @@ h1, h2, h3 { font-family: var(--titre); font-weight: 400; letter-spacing: .5px; 
 .entete nav a { text-decoration: none; text-transform: uppercase; letter-spacing: 2px; font-size: 12px; font-weight: 500; color: #dcd8d0; }
 .entete nav a:hover { color: #fff; }
 .nav-boutique { border: 1px solid rgba(255,255,255,.5); padding: 8px 14px; border-radius: 999px; }
-@media (max-width: 640px) { .entete nav a:not(.nav-boutique) { display: none; } }
+@media (max-width: 640px) { .entete nav a:not(.nav-boutique):not(.nav-instagram) { display: none; } }
+.nav-instagram { display: inline-flex; align-items: center; padding: 4px; }
+.nav-instagram svg { display: block; }
 .langues { display: flex; border: 1px solid rgba(255,255,255,.35); border-radius: 999px; overflow: hidden; }
 .langues button { background: none; border: 0; color: #dcd8d0; font: 500 12px/1 var(--texte); letter-spacing: 1.5px;
   padding: 8px 10px; cursor: pointer; min-width: 38px; min-height: 32px; }

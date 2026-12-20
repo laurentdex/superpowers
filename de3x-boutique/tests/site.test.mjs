@@ -224,9 +224,24 @@ test('fond gris des photos, contact et Instagram', async () => {
   const page = await open();
   assert.equal(await page.evaluate(() => getComputedStyle(document.body).backgroundColor), 'rgb(38, 38, 38)');
   assert.equal(await page.locator('footer a[href="mailto:de3xofficiel@gmail.com"]').count(), 1);
-  assert.equal(await page.locator('footer a[href="https://www.instagram.com/dexwearz/"]').count(), 1);
+  assert.equal(await page.locator('footer a[href="https://www.instagram.com/de3xwear.fr/"]').count(), 1);
+  assert.equal(await page.locator('a[href*="dexwearz"]').count(), 0);
   assert.ok(await page.locator('#modeles img').count() >= 2);
   await page.close();
+});
+
+test('logo Instagram cliquable dans l’en-tête, visible sur téléphone', async () => {
+  for (const chemin of ['', 'histoire.html']) {
+    const page = await browser.newPage({ viewport: { width: 375, height: 740 } });
+    await page.goto(URL + chemin);
+    const lien = page.locator('.entete a.nav-instagram');
+    assert.equal(await lien.getAttribute('href'), 'https://www.instagram.com/de3xwear.fr/');
+    assert.equal(await lien.getAttribute('target'), '_blank');
+    assert.match(await lien.getAttribute('rel'), /noopener/);
+    assert.match(await lien.getAttribute('aria-label'), /Instagram/);
+    assert.ok(await lien.locator('svg').isVisible(), chemin || 'accueil');
+    await page.close();
+  }
 });
 
 test('catalogue illisible : articles à venir + lien vers la boutique', async () => {
