@@ -2,12 +2,35 @@ import { test, before, after } from 'node:test';
 import assert from 'node:assert/strict';
 import { spawn } from 'node:child_process';
 import { createRequire } from 'node:module';
-import { readFileSync } from 'node:fs';
 import { aVenir } from '../js/a-venir.js';
-const products = [...JSON.parse(readFileSync(new globalThis.URL('../data/products.json', import.meta.url))).products, ...aVenir];
+import { categorie } from '../js/catalog.js';
 const { chromium } = createRequire(import.meta.url)('playwright');
 
 const PORT = 8765, URL = `http://localhost:${PORT}/`;
+const SHOP = 'https://de3xofficiel.myspreadshop.fr/';
+
+// Catalogue fixe (le vrai change toutes les heures).
+const art = (nom, extra = {}) => ({
+  id: nom.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-'),
+  nom, productTypeId: '2963', produit: 'Sweat à capuche unisexe oversize épais SPREAD',
+  produitEn: 'Unisex Heavyweight Oversize Hoodie SPREAD', description: `${nom}.`, prix: 54.99,
+  images: ['images/trone.jpg', 'images/trio.jpg'], url: `${SHOP}${encodeURIComponent(nom)}?sellable=x`,
+  tailles: ['S', 'M', 'L', 'XL', 'XXL'], couleurs: ['noir'], fournisseur: 'spreadshirt', ...extra,
+});
+const MATIERE = {
+  fr: { resume: 'Sweat oversize épais.', details: ['100 % coton bio'], coupe: 'coupe oversize' },
+  en: { resume: 'Heavy oversize hoodie.', details: ['100% organic cotton'], coupe: 'oversize fit' },
+};
+const catalogue = [
+  art('PALESTINE — Pinceau Rouge', { matiere: MATIERE }), art('GAZA — Pinceau Rouge', { productTypeId: '999' }),
+  art('Alhamdoulillah — Gothique Blanc'), art('IN ALLAH WE TRUST — Lettrage Noir'),
+  art('OTTOMAN EMPIRE — Épines'), art('CONSTANTINOPLE 1453 — Ronces'), art('SALAH AD-DIN — Aigle Ayyoubide 1187'),
+  art('DE3X — Logo', { produitEn: undefined }),
+];
+const COMPLEMENTS = { 2963: { fr: 'Grammage : 350 g/m²', en: 'Weight: 350 g/m²' } };
+const tous = [...catalogue, ...aVenir];
+const publie = catalogue[0], sansMatiere = catalogue[1], soon = aVenir[0];
+
 let server, browser;
 before(async () => {
   server = spawn('python3', ['-m', 'http.server', String(PORT)], { cwd: new globalThis.URL('..', import.meta.url).pathname, stdio: 'ignore' });
@@ -16,29 +39,135 @@ before(async () => {
 });
 after(async () => { await browser?.close(); server?.kill(); });
 
-async function open(opts = {}, setup) {
+async function open(opts = {}, setup, chemin = '') {
   const page = await browser.newPage(opts);
+  await page.route('**/data/products.json', r => r.fulfill({ json: { updated: 'x', products: catalogue } }));
+  await page.route('**/data/complements.json', r => r.fulfill({ json: COMPLEMENTS }));
   if (setup) await setup(page);
-  await page.goto(URL);
-  await page.waitForSelector('#collection .card');
+  await page.goto(URL + chemin);
+  await page.waitForSelector('#collection .card', { state: 'attached' });
   return page;
 }
-const withUrl = products.find(p => p.url);
-const soon = products.find(p => !p.url);
+const carte = id => `#collection .card[data-id="${id}"]`;
 
-test('9 fiches (6 boutique + 3 à venir), prix affiché', async () => {
+test('les incontournables : 4 produits publiés avec prix et bouton ACHETER', async () => {
   const page = await open();
-  assert.equal(await page.locator('#collection .card').count(), 9);
-  assert.match(await page.locator(`.card[data-id="${withUrl.id}"] .prix`).innerText(), /54,99\s€/u);
+  const cartes = page.locator('#phares .card');
+  assert.equal(await cartes.count(), 4);
+  assert.equal(await cartes.first().getAttribute('data-id'), publie.id);
+  for (let i = 0; i < 4; i++) {
+    const c = cartes.nth(i);
+    assert.match(await c.locator('.prix').innerText(), /54,99\s€/u);
+    const a = c.locator('a.acheter');
+    const id = await c.getAttribute('data-id');
+    assert.equal(await a.getAttribute('href'), catalogue.find(x => x.id === id).url);
+    assert.equal(await a.getAttribute('target'), '_blank');
+    assert.match(await a.getAttribute('rel'), /noopener/);
+  }
+  assert.equal(await page.locator('#phares a.acheter').first().getAttribute('href'), publie.url);
+  await page.close();
+});
+
+test('collection : ACHETER sur chaque article publié, jamais sur un article à venir', async () => {
+  const page = await open();
+  for (const p of catalogue) assert.equal(await page.locator(`${carte(p.id)} a.acheter`).getAttribute('href'), p.url, p.id);
+  assert.equal(await page.locator(`${carte(soon.id)} a.acheter`).count(), 0);
+  assert.match(await page.locator(`${carte(soon.id)} .bientot`).innerText(), /Bientôt disponible/i);
+  assert.equal(await page.locator('#collection .card').count(), tous.length);
+  await page.close();
+});
+
+test('5 catégories DE3X, UNDERGROUND vide annoncé', async () => {
+  const page = await open();
+  const titres = await page.locator('#collection .groupe h3').allInnerTexts();
+  assert.deepEqual(titres.map(t => t.trim()),
+    ['DE3X __ RESISTANCE', 'DE3X __ FAITH', 'DE3X __ HERITAGE', 'DE3X __ CORE', 'DE3X __ UNDERGROUND']);
+  for (const p of tous) {
+    assert.equal(await page.locator(carte(p.id)).evaluate(c => c.closest('.groupe').dataset.cat), categorie(p.nom), p.nom);
+  }
+  assert.match(await page.locator('.groupe[data-cat="underground"] .vide').innerText(), /expérimentales/i);
+  await page.close();
+});
+
+test('filtre FAITH puis TOUT', async () => {
+  const page = await open();
+  await page.click('.filtres [data-cat="faith"]');
+  assert.equal(await page.locator('.filtres [data-cat="faith"]').getAttribute('aria-pressed'), 'true');
+  const visibles = await page.locator('#collection .card:visible').evaluateAll(cs => cs.map(c => c.dataset.id));
+  assert.deepEqual(visibles.sort(), tous.filter(p => categorie(p.nom) === 'faith').map(p => p.id).sort());
+  await page.click('.filtres [data-cat="tout"]');
+  assert.equal(await page.locator('#collection .card:visible').count(), tous.length);
+  await page.close();
+});
+
+test('lien #cat-heritage : accueil filtré sur HERITAGE', async () => {
+  const page = await open({}, null, '#cat-heritage');
+  assert.equal(await page.locator('.filtres [data-cat="heritage"]').getAttribute('aria-pressed'), 'true');
+  const cats = await page.locator('#collection .card:visible').evaluateAll(cs => cs.map(c => c.closest('.groupe').dataset.cat));
+  assert.ok(cats.length > 0 && cats.every(c => c === 'heritage'));
+  await page.close();
+});
+
+test('bouton EN : site en anglais, LA RUE PARLE. conservé, choix mémorisé', async () => {
+  const page = await open();
+  assert.equal(await page.locator('.langues [data-lang="fr"]').getAttribute('aria-pressed'), 'true');
+  await page.click('.langues [data-lang="en"]');
+  assert.equal(await page.evaluate(() => document.documentElement.lang), 'en');
+  assert.equal((await page.locator('#phares h2').textContent()).trim(), 'The essentials');
+  assert.equal((await page.locator('.hero h1').textContent()).trim(), 'LA RUE PARLE.');
+  assert.match(await page.locator('#phares .card .prix').first().innerText(), /€54\.99/);
+  assert.match(await page.locator('#phares a.acheter').first().innerText(), /buy/i);
+  assert.match(await page.locator(`${carte(soon.id)} .bientot`).innerText(), /coming soon/i);
+  await page.reload();
+  await page.waitForSelector('#collection .card');
+  assert.equal(await page.evaluate(() => document.documentElement.lang), 'en');
+  assert.equal((await page.locator('#phares h2').textContent()).trim(), 'The essentials');
+  await page.click('.langues [data-lang="fr"]');
+  assert.equal((await page.locator('#phares h2').textContent()).trim(), 'Les incontournables');
+  await page.close();
+});
+
+test('fiche : matière & coupe (complément manuel en tête), absente si inconnue', async () => {
+  const page = await open();
+  await page.click(`${carte(publie.id)} .voir`);
+  const m = await page.locator('#fiche .matiere').innerText();
+  assert.match(m, /Matière & coupe/i);
+  assert.ok(m.indexOf('350 g/m²') >= 0 && m.indexOf('350 g/m²') < m.indexOf('100 % coton bio'), m);
+  assert.match(m, /coupe oversize/);
+  assert.match(await page.locator('#fiche').innerText(), /à la demande/i);
+  await page.click('#fiche .fermer');
+  await page.click(`${carte(sansMatiere.id)} .voir`);
+  assert.equal(await page.locator('#fiche .matiere').count(), 0);
+  await page.close();
+});
+
+test('fiche en anglais : type de vêtement et matière en anglais', async () => {
+  const page = await open();
+  await page.click('.langues [data-lang="en"]');
+  await page.click(`${carte(publie.id)} .voir`);
+  assert.equal(await page.locator('#fiche-produit').textContent(), 'Unisex Heavyweight Oversize Hoodie SPREAD');
+  const m = await page.locator('#fiche .matiere').innerText();
+  assert.match(m, /Fabric & fit/i);
+  assert.match(m, /Weight: 350 g\/m²/);
+  assert.match(m, /100% organic cotton/);
+  assert.match(await page.locator('#fiche .commander').innerText(), /order on spreadshirt/i);
+  await page.close();
+});
+
+test('section fabrication à la demande', async () => {
+  const page = await open();
+  const txt = await page.locator('#fabrication').innerText();
+  assert.match(txt, /à la demande/i);
+  assert.match(txt, /au moment du paiement/i);
   await page.close();
 });
 
 test('la fiche ouvre le bon lien Spreadshirt', async () => {
   const page = await open();
-  await page.click(`.card[data-id="${withUrl.id}"]`);
+  await page.click(carte(publie.id));
   const a = page.locator('#fiche .commander');
   assert.ok(await page.locator('#fiche').evaluate(d => d.open));
-  assert.equal(await a.getAttribute('href'), withUrl.url);
+  assert.equal(await a.getAttribute('href'), publie.url);
   assert.equal(await a.getAttribute('target'), '_blank');
   assert.match(await a.getAttribute('rel'), /noopener/);
   await page.close();
@@ -46,8 +175,7 @@ test('la fiche ouvre le bon lien Spreadshirt', async () => {
 
 test('article bientôt disponible : pas de bouton commander', async () => {
   const page = await open();
-  assert.match(await page.locator(`.card[data-id="${soon.id}"] .bientot`).innerText(), /Bientôt disponible/i);
-  await page.click(`.card[data-id="${soon.id}"]`);
+  await page.click(carte(soon.id));
   assert.equal(await page.locator('#fiche .commander').count(), 0);
   assert.match(await page.locator('#fiche').innerText(), /Bientôt disponible/i);
   assert.doesNotMatch(await page.locator('#fiche').innerText(), /€/);
@@ -57,27 +185,28 @@ test('article bientôt disponible : pas de bouton commander', async () => {
 test('fermeture par ×, Échap et clic à côté ; défilement rétabli', async () => {
   const page = await open();
   const isOpen = () => page.locator('#fiche').evaluate(d => d.open);
-  await page.click(`.card[data-id="${withUrl.id}"]`); await page.click('#fiche .fermer');
+  await page.click(carte(publie.id)); await page.click('#fiche .fermer');
   assert.equal(await isOpen(), false);
-  await page.click(`.card[data-id="${withUrl.id}"]`); await page.keyboard.press('Escape');
+  await page.click(carte(publie.id)); await page.keyboard.press('Escape');
   assert.equal(await isOpen(), false);
-  await page.click(`.card[data-id="${withUrl.id}"]`); await page.mouse.click(5, 5);
+  await page.click(carte(publie.id)); await page.mouse.click(5, 5);
   assert.equal(await isOpen(), false);
   await page.waitForFunction(() => getComputedStyle(document.body).overflow !== 'hidden', null, { timeout: 2000 });
   await page.close();
 });
 
-test('téléphone 375px : pas de défilement horizontal, × accessible', async () => {
+test('téléphone 375px : pas de défilement horizontal, × et FR|EN accessibles', async () => {
   const page = await open({ viewport: { width: 375, height: 740 } });
   assert.ok(await page.evaluate(() => document.documentElement.scrollWidth) <= 375);
-  await page.click(`.card[data-id="${withUrl.id}"]`);
+  assert.ok(await page.locator('.langues [data-lang="en"]').isVisible());
+  await page.click(carte(publie.id));
   const box = await page.locator('#fiche .fermer').boundingBox();
   assert.ok(box && box.y >= 0 && box.x + box.width <= 375);
   await page.close();
 });
 
-test('images Spreadshirt bloquées : fiches de taille égale', async () => {
-  const page = await open({}, p => p.route('**/image.spreadshirtmedia.net/**', r => r.abort()));
+test('images bloquées : cartes de la collection de taille égale', async () => {
+  const page = await open({}, p => p.route('**/images/trone.jpg', r => r.abort()));
   const hs = await page.locator('#collection .card').evaluateAll(cs => cs.map(c => Math.round(c.getBoundingClientRect().height)));
   assert.equal(new Set(hs).size, 1, hs.join(','));
   await page.close();
@@ -105,24 +234,27 @@ test('catalogue illisible : articles à venir + lien vers la boutique', async ()
   await page.route('**/data/products.json', r => r.abort());
   await page.goto(URL);
   await page.waitForSelector('#collection .card');
-  assert.equal(await page.locator('#collection .card').count(), 3);
+  assert.equal(await page.locator('#collection .card').count(), aVenir.length);
+  assert.equal(await page.locator('#phares .card').count(), 0);
   assert.equal(await page.locator('.secours a[href="https://de3xofficiel.myspreadshop.fr/"]').count(), 1);
   await page.close();
 });
 
 test('fiche : tailles disponibles affichées', async () => {
   const page = await open();
-  await page.click(`.card[data-id="${withUrl.id}"]`);
+  await page.click(carte(publie.id));
   assert.match(await page.locator('#fiche .tailles').innerText(), /S.*M.*L.*XL.*XXL/s);
   await page.close();
 });
 
-test('photo Spreadshirt refusée : logo DE3X à la place, pas d’image cassée', async () => {
-  const page = await open({}, p => p.route('**/image.spreadshirtmedia.net/**', r => r.fulfill({ status: 403, body: '' })));
-  await page.waitForFunction(() => [...document.querySelectorAll('#collection .card img')]
-    .every(i => i.complete), null, { timeout: 5000 });
-  const srcs = await page.locator(`.card[data-id="${withUrl.id}"] img`).evaluate(i => [i.getAttribute('src'), i.naturalWidth]);
-  assert.equal(srcs[0], 'images/logo-de3x.png');
-  assert.ok(srcs[1] > 0);
+test('photo refusée : logo DE3X à la place, pas d’image cassée', async () => {
+  const page = await open({}, p => p.route('**/images/trone.jpg', r => r.fulfill({ status: 403, body: '' })));
+  const img = page.locator(`${carte(publie.id)} img`);
+  await img.scrollIntoViewIfNeeded();
+  await page.waitForFunction(s => { const i = document.querySelector(s); return i.complete && i.naturalWidth > 0; },
+    `${carte(publie.id)} img`, { timeout: 5000 });
+  const [src, w] = await img.evaluate(i => [i.getAttribute('src'), i.naturalWidth]);
+  assert.equal(src, 'images/logo-de3x.png');
+  assert.ok(w > 0);
   await page.close();
 });

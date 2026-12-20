@@ -86,11 +86,41 @@ export async function sync({ fetchPage, outFile }) {
 // ---- API officielle Spreadshirt (Public Shop API) ----
 export const SHOP_ID = '100809975';
 const API = `https://api.spreadshirt.net/api/v1/shops/${SHOP_ID}`;
-const apiUrl = (path, params = {}) => {
+const apiUrl = (path, params = {}, locale = 'fr_FR') => {
   const u = new URL(`${API}${path}`);
-  for (const [k, v] of Object.entries({ ...params, mediaType: 'json', locale: 'fr_FR' })) u.searchParams.set(k, v);
+  for (const [k, v] of Object.entries({ ...params, mediaType: 'json', locale })) u.searchParams.set(k, v);
   return u.toString();
 };
+
+// Description HTML Spreadshirt → lignes de texte (listes, retours à la ligne, entités).
+const ENTITES = {
+  amp: '&', quot: '"', apos: "'", lt: '<', gt: '>', nbsp: ' ', sup2: '²', sup3: '³', deg: '°',
+  rsquo: '’', lsquo: '‘', rdquo: '”', ldquo: '“', laquo: '«', raquo: '»', ndash: '–', mdash: '—',
+  bull: '•', hellip: '…', times: '×', eacute: 'é', egrave: 'è', ecirc: 'ê', agrave: 'à', acirc: 'â',
+  ccedil: 'ç', ocirc: 'ô', ucirc: 'û', ugrave: 'ù', icirc: 'î', iuml: 'ï', euml: 'ë', oelig: 'œ',
+};
+// Caractère d'un code numérique ; code invalide → rien (ne doit jamais faire échouer la synchro).
+const car = n => (Number.isInteger(n) && n > 0 && n <= 0x10ffff ? String.fromCodePoint(n) : '');
+export function nettoyer(html) {
+  return String(html || '')
+    .replace(/\\r\\n|\\n|\r?\n/g, '\n')
+    .replace(/<\s*(br|\/li|\/p|\/ul|li|p|ul)\b[^>]*>/gi, '\n')
+    .replace(/<[^>]*>/g, '')
+    .replace(/&#x([0-9a-f]+);/gi, (_, n) => car(parseInt(n, 16)))
+    .replace(/&#(\d+);/g, (_, n) => car(Number(n)))
+    .replace(/&([a-z0-9]+);/gi, (m, e) => ENTITES[e.toLowerCase()] ?? m)
+    .split('\n').map(l => l.replace(/\s+/g, ' ').trim()).filter(Boolean);
+}
+
+function matiereDe(pt) {
+  if (!pt) return null;
+  const m = {};
+  if (pt.shortDescription) m.resume = String(pt.shortDescription).trim();
+  const details = nettoyer(pt.description);
+  if (details.length) m.details = details;
+  if (pt.sizeFitHint) m.coupe = String(pt.sizeFitHint).trim();
+  return Object.keys(m).length ? m : null;
+}
 const slugUrl = nom => normalize(nom).replace(/ /g, '+');
 const normalize = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 
@@ -110,8 +140,14 @@ export async function syncApi({ fetchJson, outFile }) {
   const types = new Map();
   const byId = new Map();
   for (const s of sellables) {
-    if (!types.has(s.productTypeId)) types.set(s.productTypeId, await fetchJson(apiUrl(`/productTypes/${s.productTypeId}`)));
-    const pt = types.get(s.productTypeId);
+    if (!types.has(s.productTypeId)) {
+      const fr = await fetchJson(apiUrl(`/productTypes/${s.productTypeId}`));
+      let en = null;
+      try { en = await fetchJson(apiUrl(`/productTypes/${s.productTypeId}`, {}, 'en_GB')); }
+      catch { /* anglais indisponible : français seulement */ }
+      types.set(s.productTypeId, { fr, en });
+    }
+    const { fr: pt, en: ptEn } = types.get(s.productTypeId);
     const app = s.defaultAppearanceId;
     let detail = null;
     try { detail = await fetchJson(apiUrl(`/sellables/${s.sellableId}`, { appearanceId: app, ideaId: s.ideaId })); }
@@ -128,12 +164,18 @@ export async function syncApi({ fetchJson, outFile }) {
     const id = `${normalize(nom).replace(/ /g, '-')}-${s.productTypeId}`;
     if (!nom || !s.price?.amount || byId.has(id)) continue;
     byId.set(id, {
-      id, nom, produit: pt.name || '',
+      id, nom, productTypeId: String(s.productTypeId), produit: pt.name || '',
+      ...(ptEn?.name ? { produitEn: ptEn.name } : {}),
       description: s.description || (pt.name ? `${pt.name}.` : nom),
       prix: Number(s.price.amount), images,
       url: `${SHOP}${slugUrl(nom)}-A${s.ideaId}?sellable=${s.sellableId}&appearance=${app}`,
       tailles, couleurs, fournisseur: 'spreadshirt',
     });
+    const matiere = {};
+    const mFr = matiereDe(pt), mEn = matiereDe(ptEn);
+    if (mFr) matiere.fr = mFr;
+    if (mEn) matiere.en = mEn;
+    if (Object.keys(matiere).length) byId.get(id).matiere = matiere;
   }
   return ecrire(outFile, [...byId.values()]);
 }

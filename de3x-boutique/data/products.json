@@ -1,20 +1,603 @@
 {
-  "updated": "2026-12-17T23:05:57.899Z",
+  "updated": "2026-12-20T12:14:46.896Z",
   "products": [
+    {
+      "id": "in-allah-we-trust-lettrage-noir-2963",
+      "nom": "IN ALLAH WE TRUST — Lettrage Noir",
+      "productTypeId": "2963",
+      "produit": "Sweat à capuche unisexe oversize épais SPREAD",
+      "produitEn": "Oversized Heavyweight Unisex Hoodie",
+      "description": "In Allah We Trust, lettrage noir sur textile blanc oversize épais. Imprimé à la commande, zéro gaspillage. DE3X WEAR — LA RUE PARLE.",
+      "prix": 54.99,
+      "images": [
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1258PA9736PT17X46Y13D361198824W26700H24400/views/1,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/in-allah-we-trust-lettrage-noir-sur-textile-blanc-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-wear-la-rue-parle.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T2963A1258PA9736PT17X46Y13D361198824W26700H24400/views/1,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/in-allah-we-trust-lettrage-noir-sur-textile-blanc-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-wear-la-rue-parle.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1258PA9736PT17X46Y13D361198824W26700H24400/views/2,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/in-allah-we-trust-lettrage-noir-sur-textile-blanc-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-wear-la-rue-parle.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1258PA9736PT17X46Y13D361198824W26700H24400/views/3,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/in-allah-we-trust-lettrage-noir-sur-textile-blanc-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-wear-la-rue-parle.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1258PA9736PT17X46Y13D361198824W26700H24400/views/4,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/in-allah-we-trust-lettrage-noir-sur-textile-blanc-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-wear-la-rue-parle.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1258PA9736PT17X46Y13D361198824W26700H24400/views/7,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/in-allah-we-trust-lettrage-noir-sur-textile-blanc-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-wear-la-rue-parle.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1258PA9736PT17X46Y13D361198824W26700H24400/views/13,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/in-allah-we-trust-lettrage-noir-sur-textile-blanc-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-wear-la-rue-parle.jpg"
+      ],
+      "url": "https://de3xofficiel.myspreadshop.fr/in+allah+we+trust+lettrage+noir-A6b26b6924eb6c937d54c1cdb?sellable=5wdZdZA2zRc5rXgLaj3X-2963-22&appearance=1258",
+      "tailles": [
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "couleurs": [
+        "gris chiné",
+        "blanc"
+      ],
+      "fournisseur": "spreadshirt",
+      "matiere": {
+        "fr": {
+          "resume": "Sweat à capuche unisexe oversize épais en 70 % coton et 30 % polyester. Marque : SPREAD.",
+          "details": [
+            "Coupe oversize pour un look moderne et décontracté",
+            "Design intemporel pour des styles variés",
+            "Qualité durable pour un confort au quotidien",
+            "Grammage lourd : 400 g/m²",
+            "Composition : 70 % coton, 30 % polyester",
+            "Marque : SPREAD"
+          ],
+          "coupe": "taille normal"
+        },
+        "en": {
+          "resume": "Unisex oversized heavyweight hoodie in 70% cotton and 30% polyester. Brand: SPREAD.",
+          "details": [
+            "Oversized fit for a modern and laid-back look",
+            "Timeless design for versatile styling",
+            "Durable quality for everyday comfort",
+            "Heavy fabric weight: 400 g/m²",
+            "Material: 70% cotton, 30% polyester",
+            "Brand: SPREAD"
+          ],
+          "coupe": "normal fit"
+        }
+      }
+    },
+    {
+      "id": "in-allah-we-trust-lettrage-noir-4231",
+      "nom": "IN ALLAH WE TRUST — Lettrage Noir",
+      "productTypeId": "4231",
+      "produit": "T-shirt unisexe boxy épais biologique Stanley/Stella",
+      "produitEn": "Boxy Heavyweight Unisex Organic T-Shirt by Stanley/Stella",
+      "description": "In Allah We Trust, lettrage noir sur textile blanc oversize épais. Imprimé à la commande, zéro gaspillage. DE3X WEAR — LA RUE PARLE.",
+      "prix": 39.99,
+      "images": [
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T4231A1PA9156PT17X26Y73D361198824W27700H25314/views/1,width=650,height=650,appearanceId=1,backgroundColor=2f2f2f/in-allah-we-trust-lettrage-noir-sur-textile-blanc-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-wear-la-rue-parle.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T4231A1PA9156PT17X26Y73D361198824W27700H25314/views/1,width=650,height=650,appearanceId=1,backgroundColor=2f2f2f/in-allah-we-trust-lettrage-noir-sur-textile-blanc-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-wear-la-rue-parle.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T4231A1PA9156PT17X26Y73D361198824W27700H25314/views/2,width=650,height=650,appearanceId=1,backgroundColor=2f2f2f/in-allah-we-trust-lettrage-noir-sur-textile-blanc-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-wear-la-rue-parle.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T4231A1PA9156PT17X26Y73D361198824W27700H25314/views/3,width=650,height=650,appearanceId=1,backgroundColor=2f2f2f/in-allah-we-trust-lettrage-noir-sur-textile-blanc-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-wear-la-rue-parle.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T4231A1PA9156PT17X26Y73D361198824W27700H25314/views/4,width=650,height=650,appearanceId=1,backgroundColor=2f2f2f/in-allah-we-trust-lettrage-noir-sur-textile-blanc-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-wear-la-rue-parle.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T4231A1PA9156PT17X26Y73D361198824W27700H25314/views/12,width=650,height=650,appearanceId=1,backgroundColor=2f2f2f/in-allah-we-trust-lettrage-noir-sur-textile-blanc-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-wear-la-rue-parle.jpg"
+      ],
+      "url": "https://de3xofficiel.myspreadshop.fr/in+allah+we+trust+lettrage+noir-A6b26b6924eb6c937d54c1cdb?sellable=5wdZdZA2zRc5rXgLaj3X-4231-7&appearance=1",
+      "tailles": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "3XL"
+      ],
+      "couleurs": [
+        "gris brumeux",
+        "blanc"
+      ],
+      "fournisseur": "spreadshirt",
+      "matiere": {
+        "fr": {
+          "resume": "T-shirt unisexe épais à coupe boxy en 100 % coton bio.",
+          "details": [
+            "Coupe boxy avec épaules tombantes pour un look moderne et tendance",
+            "Tissu texturé résistant avec un toucher doux et luxueux",
+            "Col en côtes 1x1 pour un maintien optimal et une bonne tenue",
+            "Surpiqûre invisible aux manches et à l’ourlet inférieur pour une finition durable",
+            "Bande de propreté en tissu principal pour plus de confort",
+            "Grammage : 280 g/m²",
+            "Composition : 100 % coton bio",
+            "Marque : Stanley/Stella"
+          ],
+          "coupe": "taille normal"
+        },
+        "en": {
+          "resume": "Heavyweight unisex boxy T-shirt made from 100% organic cotton.",
+          "details": [
+            "Boxy fit with dropped shoulders for a modern, on-trend look",
+            "Durable textured fabric with a soft, luxurious handfeel",
+            "1x1 ribbed collar for optimal fit and shape retention",
+            "Blind stitching at sleeves and hem for long-lasting durability",
+            "Self-fabric neck tape for added comfort",
+            "Fabric weight: 280 g/m²",
+            "Material: 100% organic cotton",
+            "Brand: Stanley/Stella"
+          ],
+          "coupe": "normal fit"
+        }
+      }
+    },
+    {
+      "id": "barbarossa-hayreddin-lettrage-blanc-2963",
+      "nom": "BARBAROSSA HAYREDDIN — Lettrage Blanc",
+      "productTypeId": "2963",
+      "produit": "Sweat à capuche unisexe oversize épais SPREAD",
+      "produitEn": "Oversized Heavyweight Unisex Hoodie",
+      "description": "Barbarossa Hayreddin, lettrage blanc pointu sur textile noir oversize épais. Imprimé à la commande, zéro gaspillage. DE3X WEAR.",
+      "prix": 54.99,
+      "images": [
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X30Y55D361199270W32000H16000/views/1,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/barbarossa-hayreddin-lettrage-blanc-pointu-sur-textile-noir-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-wear.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T2963A1257PA9736PT17X30Y55D361199270W32000H16000/views/1,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/barbarossa-hayreddin-lettrage-blanc-pointu-sur-textile-noir-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-wear.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X30Y55D361199270W32000H16000/views/2,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/barbarossa-hayreddin-lettrage-blanc-pointu-sur-textile-noir-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-wear.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X30Y55D361199270W32000H16000/views/3,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/barbarossa-hayreddin-lettrage-blanc-pointu-sur-textile-noir-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-wear.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X30Y55D361199270W32000H16000/views/4,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/barbarossa-hayreddin-lettrage-blanc-pointu-sur-textile-noir-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-wear.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X30Y55D361199270W32000H16000/views/7,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/barbarossa-hayreddin-lettrage-blanc-pointu-sur-textile-noir-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-wear.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X30Y55D361199270W32000H16000/views/13,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/barbarossa-hayreddin-lettrage-blanc-pointu-sur-textile-noir-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-wear.jpg"
+      ],
+      "url": "https://de3xofficiel.myspreadshop.fr/barbarossa+hayreddin+lettrage+blanc-A6b26c4454eb6c937d58665d9?sellable=yb0eDMD7MqcAGXvBjAzY-2963-22&appearance=1257",
+      "tailles": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "couleurs": [
+        "noir"
+      ],
+      "fournisseur": "spreadshirt",
+      "matiere": {
+        "fr": {
+          "resume": "Sweat à capuche unisexe oversize épais en 70 % coton et 30 % polyester. Marque : SPREAD.",
+          "details": [
+            "Coupe oversize pour un look moderne et décontracté",
+            "Design intemporel pour des styles variés",
+            "Qualité durable pour un confort au quotidien",
+            "Grammage lourd : 400 g/m²",
+            "Composition : 70 % coton, 30 % polyester",
+            "Marque : SPREAD"
+          ],
+          "coupe": "taille normal"
+        },
+        "en": {
+          "resume": "Unisex oversized heavyweight hoodie in 70% cotton and 30% polyester. Brand: SPREAD.",
+          "details": [
+            "Oversized fit for a modern and laid-back look",
+            "Timeless design for versatile styling",
+            "Durable quality for everyday comfort",
+            "Heavy fabric weight: 400 g/m²",
+            "Material: 70% cotton, 30% polyester",
+            "Brand: SPREAD"
+          ],
+          "coupe": "normal fit"
+        }
+      }
+    },
+    {
+      "id": "barbarossa-hayreddin-lettrage-blanc-4231",
+      "nom": "BARBAROSSA HAYREDDIN — Lettrage Blanc",
+      "productTypeId": "4231",
+      "produit": "T-shirt unisexe boxy épais biologique Stanley/Stella",
+      "produitEn": "Boxy Heavyweight Unisex Organic T-Shirt by Stanley/Stella",
+      "description": "Barbarossa Hayreddin, lettrage blanc pointu sur textile noir oversize épais. Imprimé à la commande, zéro gaspillage. DE3X WEAR.",
+      "prix": 39.99,
+      "images": [
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T4231A2PA9156PT17X0Y51D361199270W32900H16450/views/1,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/barbarossa-hayreddin-lettrage-blanc-pointu-sur-textile-noir-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-wear.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T4231A2PA9156PT17X0Y51D361199270W32900H16450/views/1,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/barbarossa-hayreddin-lettrage-blanc-pointu-sur-textile-noir-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-wear.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T4231A2PA9156PT17X0Y51D361199270W32900H16450/views/2,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/barbarossa-hayreddin-lettrage-blanc-pointu-sur-textile-noir-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-wear.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T4231A2PA9156PT17X0Y51D361199270W32900H16450/views/3,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/barbarossa-hayreddin-lettrage-blanc-pointu-sur-textile-noir-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-wear.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T4231A2PA9156PT17X0Y51D361199270W32900H16450/views/4,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/barbarossa-hayreddin-lettrage-blanc-pointu-sur-textile-noir-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-wear.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T4231A2PA9156PT17X0Y51D361199270W32900H16450/views/12,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/barbarossa-hayreddin-lettrage-blanc-pointu-sur-textile-noir-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-wear.jpg"
+      ],
+      "url": "https://de3xofficiel.myspreadshop.fr/barbarossa+hayreddin+lettrage+blanc-A6b26c4454eb6c937d58665d9?sellable=yb0eDMD7MqcAGXvBjAzY-4231-7&appearance=2",
+      "tailles": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "3XL"
+      ],
+      "couleurs": [
+        "gris brumeux",
+        "noir"
+      ],
+      "fournisseur": "spreadshirt",
+      "matiere": {
+        "fr": {
+          "resume": "T-shirt unisexe épais à coupe boxy en 100 % coton bio.",
+          "details": [
+            "Coupe boxy avec épaules tombantes pour un look moderne et tendance",
+            "Tissu texturé résistant avec un toucher doux et luxueux",
+            "Col en côtes 1x1 pour un maintien optimal et une bonne tenue",
+            "Surpiqûre invisible aux manches et à l’ourlet inférieur pour une finition durable",
+            "Bande de propreté en tissu principal pour plus de confort",
+            "Grammage : 280 g/m²",
+            "Composition : 100 % coton bio",
+            "Marque : Stanley/Stella"
+          ],
+          "coupe": "taille normal"
+        },
+        "en": {
+          "resume": "Heavyweight unisex boxy T-shirt made from 100% organic cotton.",
+          "details": [
+            "Boxy fit with dropped shoulders for a modern, on-trend look",
+            "Durable textured fabric with a soft, luxurious handfeel",
+            "1x1 ribbed collar for optimal fit and shape retention",
+            "Blind stitching at sleeves and hem for long-lasting durability",
+            "Self-fabric neck tape for added comfort",
+            "Fabric weight: 280 g/m²",
+            "Material: 100% organic cotton",
+            "Brand: Stanley/Stella"
+          ],
+          "coupe": "normal fit"
+        }
+      }
+    },
+    {
+      "id": "barbarossa-hayreddin-galere-ottomane-2963",
+      "nom": "BARBAROSSA HAYREDDIN — Galère Ottomane",
+      "productTypeId": "2963",
+      "produit": "Sweat à capuche unisexe oversize épais SPREAD",
+      "produitEn": "Oversized Heavyweight Unisex Hoodie",
+      "description": "Barbarossa Hayreddin, galère ottomane gravée, pavillons à croissants, noir sur textile blanc oversize épais. Imprimé à la commande, zéro gaspillage. DE3X WEAR.",
+      "prix": 54.99,
+      "images": [
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1258PA9736PT17X84Y0D361197793W21199H26960/views/1,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/barbarossa-hayreddin-galere-ottomane-gravee-pavillons-a-croissants-noir-sur-textile-blanc-oversize-epais-imprime-a-la-commande-zero-gaspillage-d.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T2963A1258PA9736PT17X84Y0D361197793W21199H26960/views/1,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/barbarossa-hayreddin-galere-ottomane-gravee-pavillons-a-croissants-noir-sur-textile-blanc-oversize-epais-imprime-a-la-commande-zero-gaspillage-d.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1258PA9736PT17X84Y0D361197793W21199H26960/views/2,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/barbarossa-hayreddin-galere-ottomane-gravee-pavillons-a-croissants-noir-sur-textile-blanc-oversize-epais-imprime-a-la-commande-zero-gaspillage-d.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1258PA9736PT17X84Y0D361197793W21199H26960/views/3,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/barbarossa-hayreddin-galere-ottomane-gravee-pavillons-a-croissants-noir-sur-textile-blanc-oversize-epais-imprime-a-la-commande-zero-gaspillage-d.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1258PA9736PT17X84Y0D361197793W21199H26960/views/4,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/barbarossa-hayreddin-galere-ottomane-gravee-pavillons-a-croissants-noir-sur-textile-blanc-oversize-epais-imprime-a-la-commande-zero-gaspillage-d.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1258PA9736PT17X84Y0D361197793W21199H26960/views/7,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/barbarossa-hayreddin-galere-ottomane-gravee-pavillons-a-croissants-noir-sur-textile-blanc-oversize-epais-imprime-a-la-commande-zero-gaspillage-d.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1258PA9736PT17X84Y0D361197793W21199H26960/views/13,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/barbarossa-hayreddin-galere-ottomane-gravee-pavillons-a-croissants-noir-sur-textile-blanc-oversize-epais-imprime-a-la-commande-zero-gaspillage-d.jpg"
+      ],
+      "url": "https://de3xofficiel.myspreadshop.fr/barbarossa+hayreddin+galere+ottomane-A6b269889eedd245e012ecc22?sellable=lNODd8ZVg3TAzjXrQJMB-2963-22&appearance=1258",
+      "tailles": [
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "couleurs": [
+        "gris chiné",
+        "blanc"
+      ],
+      "fournisseur": "spreadshirt",
+      "matiere": {
+        "fr": {
+          "resume": "Sweat à capuche unisexe oversize épais en 70 % coton et 30 % polyester. Marque : SPREAD.",
+          "details": [
+            "Coupe oversize pour un look moderne et décontracté",
+            "Design intemporel pour des styles variés",
+            "Qualité durable pour un confort au quotidien",
+            "Grammage lourd : 400 g/m²",
+            "Composition : 70 % coton, 30 % polyester",
+            "Marque : SPREAD"
+          ],
+          "coupe": "taille normal"
+        },
+        "en": {
+          "resume": "Unisex oversized heavyweight hoodie in 70% cotton and 30% polyester. Brand: SPREAD.",
+          "details": [
+            "Oversized fit for a modern and laid-back look",
+            "Timeless design for versatile styling",
+            "Durable quality for everyday comfort",
+            "Heavy fabric weight: 400 g/m²",
+            "Material: 70% cotton, 30% polyester",
+            "Brand: SPREAD"
+          ],
+          "coupe": "normal fit"
+        }
+      }
+    },
+    {
+      "id": "barbarossa-hayreddin-galere-ottomane-4231",
+      "nom": "BARBAROSSA HAYREDDIN — Galère Ottomane",
+      "productTypeId": "4231",
+      "produit": "T-shirt unisexe boxy épais biologique Stanley/Stella",
+      "produitEn": "Boxy Heavyweight Unisex Organic T-Shirt by Stanley/Stella",
+      "description": "Barbarossa Hayreddin, galère ottomane gravée, pavillons à croissants, noir sur textile blanc oversize épais. Imprimé à la commande, zéro gaspillage. DE3X WEAR.",
+      "prix": 39.99,
+      "images": [
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T4231A1PA9156PT17X8Y0D361197793W31399H39932/views/1,width=650,height=650,appearanceId=1,backgroundColor=2f2f2f/barbarossa-hayreddin-galere-ottomane-gravee-pavillons-a-croissants-noir-sur-textile-blanc-oversize-epais-imprime-a-la-commande-zero-gaspillage-d.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T4231A1PA9156PT17X8Y0D361197793W31399H39932/views/1,width=650,height=650,appearanceId=1,backgroundColor=2f2f2f/barbarossa-hayreddin-galere-ottomane-gravee-pavillons-a-croissants-noir-sur-textile-blanc-oversize-epais-imprime-a-la-commande-zero-gaspillage-d.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T4231A1PA9156PT17X8Y0D361197793W31399H39932/views/2,width=650,height=650,appearanceId=1,backgroundColor=2f2f2f/barbarossa-hayreddin-galere-ottomane-gravee-pavillons-a-croissants-noir-sur-textile-blanc-oversize-epais-imprime-a-la-commande-zero-gaspillage-d.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T4231A1PA9156PT17X8Y0D361197793W31399H39932/views/3,width=650,height=650,appearanceId=1,backgroundColor=2f2f2f/barbarossa-hayreddin-galere-ottomane-gravee-pavillons-a-croissants-noir-sur-textile-blanc-oversize-epais-imprime-a-la-commande-zero-gaspillage-d.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T4231A1PA9156PT17X8Y0D361197793W31399H39932/views/4,width=650,height=650,appearanceId=1,backgroundColor=2f2f2f/barbarossa-hayreddin-galere-ottomane-gravee-pavillons-a-croissants-noir-sur-textile-blanc-oversize-epais-imprime-a-la-commande-zero-gaspillage-d.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T4231A1PA9156PT17X8Y0D361197793W31399H39932/views/12,width=650,height=650,appearanceId=1,backgroundColor=2f2f2f/barbarossa-hayreddin-galere-ottomane-gravee-pavillons-a-croissants-noir-sur-textile-blanc-oversize-epais-imprime-a-la-commande-zero-gaspillage-d.jpg"
+      ],
+      "url": "https://de3xofficiel.myspreadshop.fr/barbarossa+hayreddin+galere+ottomane-A6b269889eedd245e012ecc22?sellable=lNODd8ZVg3TAzjXrQJMB-4231-7&appearance=1",
+      "tailles": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "3XL"
+      ],
+      "couleurs": [
+        "gris brumeux",
+        "blanc"
+      ],
+      "fournisseur": "spreadshirt",
+      "matiere": {
+        "fr": {
+          "resume": "T-shirt unisexe épais à coupe boxy en 100 % coton bio.",
+          "details": [
+            "Coupe boxy avec épaules tombantes pour un look moderne et tendance",
+            "Tissu texturé résistant avec un toucher doux et luxueux",
+            "Col en côtes 1x1 pour un maintien optimal et une bonne tenue",
+            "Surpiqûre invisible aux manches et à l’ourlet inférieur pour une finition durable",
+            "Bande de propreté en tissu principal pour plus de confort",
+            "Grammage : 280 g/m²",
+            "Composition : 100 % coton bio",
+            "Marque : Stanley/Stella"
+          ],
+          "coupe": "taille normal"
+        },
+        "en": {
+          "resume": "Heavyweight unisex boxy T-shirt made from 100% organic cotton.",
+          "details": [
+            "Boxy fit with dropped shoulders for a modern, on-trend look",
+            "Durable textured fabric with a soft, luxurious handfeel",
+            "1x1 ribbed collar for optimal fit and shape retention",
+            "Blind stitching at sleeves and hem for long-lasting durability",
+            "Self-fabric neck tape for added comfort",
+            "Fabric weight: 280 g/m²",
+            "Material: 100% organic cotton",
+            "Brand: Stanley/Stella"
+          ],
+          "coupe": "normal fit"
+        }
+      }
+    },
+    {
+      "id": "salah-ad-din-aigle-ayyoubide-1187-2963",
+      "nom": "SALAH AD-DIN — Aigle Ayyoubide 1187",
+      "productTypeId": "2963",
+      "produit": "Sweat à capuche unisexe oversize épais SPREAD",
+      "produitEn": "Oversized Heavyweight Unisex Hoodie",
+      "description": "Salah ad-Din 1187, aigle ayyoubide gravé et lettrage death metal, blanc sur hoodie noir oversize épais. Imprimé à la commande, zéro gaspillage. DE3X WEAR.",
+      "prix": 54.99,
+      "images": [
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X80Y65D361197566W28000H14000/views/1,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/salah-ad-din-1187-aigle-ayyoubide-grave-et-lettrage-death-metal-blanc-sur-hoodie-noir-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-w.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T2963A1257PA9736PT17X80Y65D361197566W28000H14000/views/1,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/salah-ad-din-1187-aigle-ayyoubide-grave-et-lettrage-death-metal-blanc-sur-hoodie-noir-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-w.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X80Y65D361197566W28000H14000/views/2,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/salah-ad-din-1187-aigle-ayyoubide-grave-et-lettrage-death-metal-blanc-sur-hoodie-noir-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-w.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X80Y65D361197566W28000H14000/views/3,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/salah-ad-din-1187-aigle-ayyoubide-grave-et-lettrage-death-metal-blanc-sur-hoodie-noir-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-w.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X80Y65D361197566W28000H14000/views/4,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/salah-ad-din-1187-aigle-ayyoubide-grave-et-lettrage-death-metal-blanc-sur-hoodie-noir-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-w.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X80Y65D361197566W28000H14000/views/7,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/salah-ad-din-1187-aigle-ayyoubide-grave-et-lettrage-death-metal-blanc-sur-hoodie-noir-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-w.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X80Y65D361197566W28000H14000/views/13,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/salah-ad-din-1187-aigle-ayyoubide-grave-et-lettrage-death-metal-blanc-sur-hoodie-noir-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-w.jpg"
+      ],
+      "url": "https://de3xofficiel.myspreadshop.fr/salah+ad+din+aigle+ayyoubide+1187-A6b2692faeedd245e01172490?sellable=Emd9EXnBbGhr9xYavg1q-2963-22&appearance=1257",
+      "tailles": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "couleurs": [
+        "noir"
+      ],
+      "fournisseur": "spreadshirt",
+      "matiere": {
+        "fr": {
+          "resume": "Sweat à capuche unisexe oversize épais en 70 % coton et 30 % polyester. Marque : SPREAD.",
+          "details": [
+            "Coupe oversize pour un look moderne et décontracté",
+            "Design intemporel pour des styles variés",
+            "Qualité durable pour un confort au quotidien",
+            "Grammage lourd : 400 g/m²",
+            "Composition : 70 % coton, 30 % polyester",
+            "Marque : SPREAD"
+          ],
+          "coupe": "taille normal"
+        },
+        "en": {
+          "resume": "Unisex oversized heavyweight hoodie in 70% cotton and 30% polyester. Brand: SPREAD.",
+          "details": [
+            "Oversized fit for a modern and laid-back look",
+            "Timeless design for versatile styling",
+            "Durable quality for everyday comfort",
+            "Heavy fabric weight: 400 g/m²",
+            "Material: 70% cotton, 30% polyester",
+            "Brand: SPREAD"
+          ],
+          "coupe": "normal fit"
+        }
+      }
+    },
+    {
+      "id": "salah-ad-din-aigle-ayyoubide-1187-4231",
+      "nom": "SALAH AD-DIN — Aigle Ayyoubide 1187",
+      "productTypeId": "4231",
+      "produit": "T-shirt unisexe boxy épais biologique Stanley/Stella",
+      "produitEn": "Boxy Heavyweight Unisex Organic T-Shirt by Stanley/Stella",
+      "description": "Salah ad-Din 1187, aigle ayyoubide gravé et lettrage death metal, blanc sur textile noir oversize épais. Imprimé à la commande, zéro gaspillage. DE3X WEAR.",
+      "prix": 39.99,
+      "images": [
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T4231A2PA9156PT17X60Y33D361196561W20999H33313/views/1,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/salah-ad-din-1187-aigle-ayyoubide-grave-et-lettrage-death-metal-blanc-sur-textile-noir-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T4231A2PA9156PT17X60Y33D361196561W20999H33313/views/1,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/salah-ad-din-1187-aigle-ayyoubide-grave-et-lettrage-death-metal-blanc-sur-textile-noir-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T4231A2PA9156PT17X60Y33D361196561W20999H33313/views/2,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/salah-ad-din-1187-aigle-ayyoubide-grave-et-lettrage-death-metal-blanc-sur-textile-noir-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T4231A2PA9156PT17X60Y33D361196561W20999H33313/views/3,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/salah-ad-din-1187-aigle-ayyoubide-grave-et-lettrage-death-metal-blanc-sur-textile-noir-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T4231A2PA9156PT17X60Y33D361196561W20999H33313/views/4,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/salah-ad-din-1187-aigle-ayyoubide-grave-et-lettrage-death-metal-blanc-sur-textile-noir-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T4231A2PA9156PT17X60Y33D361196561W20999H33313/views/12,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/salah-ad-din-1187-aigle-ayyoubide-grave-et-lettrage-death-metal-blanc-sur-textile-noir-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x.jpg"
+      ],
+      "url": "https://de3xofficiel.myspreadshop.fr/salah+ad+din+aigle+ayyoubide+1187-A6b267a3f4eb6c937d543ca9b?sellable=2ndmGNM2BdfG91dLx43j-4231-7&appearance=2",
+      "tailles": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "3XL"
+      ],
+      "couleurs": [
+        "noir"
+      ],
+      "fournisseur": "spreadshirt",
+      "matiere": {
+        "fr": {
+          "resume": "T-shirt unisexe épais à coupe boxy en 100 % coton bio.",
+          "details": [
+            "Coupe boxy avec épaules tombantes pour un look moderne et tendance",
+            "Tissu texturé résistant avec un toucher doux et luxueux",
+            "Col en côtes 1x1 pour un maintien optimal et une bonne tenue",
+            "Surpiqûre invisible aux manches et à l’ourlet inférieur pour une finition durable",
+            "Bande de propreté en tissu principal pour plus de confort",
+            "Grammage : 280 g/m²",
+            "Composition : 100 % coton bio",
+            "Marque : Stanley/Stella"
+          ],
+          "coupe": "taille normal"
+        },
+        "en": {
+          "resume": "Heavyweight unisex boxy T-shirt made from 100% organic cotton.",
+          "details": [
+            "Boxy fit with dropped shoulders for a modern, on-trend look",
+            "Durable textured fabric with a soft, luxurious handfeel",
+            "1x1 ribbed collar for optimal fit and shape retention",
+            "Blind stitching at sleeves and hem for long-lasting durability",
+            "Self-fabric neck tape for added comfort",
+            "Fabric weight: 280 g/m²",
+            "Material: 100% organic cotton",
+            "Brand: Stanley/Stella"
+          ],
+          "coupe": "normal fit"
+        }
+      }
+    },
+    {
+      "id": "constantinople-1453-chiffres-arabes-coulures-2963",
+      "nom": "CONSTANTINOPLE 1453 — Chiffres Arabes Coulures",
+      "productTypeId": "2963",
+      "produit": "Sweat à capuche unisexe oversize épais SPREAD",
+      "produitEn": "Oversized Heavyweight Unisex Hoodie",
+      "description": "Lettrage blanc ١٤٥٣ en coulures pointues, hommage à Constantinople et à l’histoire ottomane. Impression à la demande, sans surproduction : une pièce pensée pour durer.",
+      "prix": 54.99,
+      "images": [
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X50Y16D361185044W28000H18657/views/1,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/lettrage-blanc-en-coulures-pointues-hommage-a-constantinople-et-a-lhistoire-ottomane-impression-a-la-demande-sans-surproduction-une-piece-p.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T2963A1257PA9736PT17X50Y16D361185044W28000H18657/views/1,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/lettrage-blanc-en-coulures-pointues-hommage-a-constantinople-et-a-lhistoire-ottomane-impression-a-la-demande-sans-surproduction-une-piece-p.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X50Y16D361185044W28000H18657/views/2,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/lettrage-blanc-en-coulures-pointues-hommage-a-constantinople-et-a-lhistoire-ottomane-impression-a-la-demande-sans-surproduction-une-piece-p.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X50Y16D361185044W28000H18657/views/3,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/lettrage-blanc-en-coulures-pointues-hommage-a-constantinople-et-a-lhistoire-ottomane-impression-a-la-demande-sans-surproduction-une-piece-p.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X50Y16D361185044W28000H18657/views/4,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/lettrage-blanc-en-coulures-pointues-hommage-a-constantinople-et-a-lhistoire-ottomane-impression-a-la-demande-sans-surproduction-une-piece-p.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X50Y16D361185044W28000H18657/views/7,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/lettrage-blanc-en-coulures-pointues-hommage-a-constantinople-et-a-lhistoire-ottomane-impression-a-la-demande-sans-surproduction-une-piece-p.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X50Y16D361185044W28000H18657/views/13,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/lettrage-blanc-en-coulures-pointues-hommage-a-constantinople-et-a-lhistoire-ottomane-impression-a-la-demande-sans-surproduction-une-piece-p.jpg"
+      ],
+      "url": "https://de3xofficiel.myspreadshop.fr/constantinople+1453+chiffres+arabes+coulures-A6b25118deedd245e01a9ad27?sellable=84grVprgBBhnRJDXD5Yg-2963-22&appearance=1257",
+      "tailles": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "couleurs": [
+        "noir"
+      ],
+      "fournisseur": "spreadshirt",
+      "matiere": {
+        "fr": {
+          "resume": "Sweat à capuche unisexe oversize épais en 70 % coton et 30 % polyester. Marque : SPREAD.",
+          "details": [
+            "Coupe oversize pour un look moderne et décontracté",
+            "Design intemporel pour des styles variés",
+            "Qualité durable pour un confort au quotidien",
+            "Grammage lourd : 400 g/m²",
+            "Composition : 70 % coton, 30 % polyester",
+            "Marque : SPREAD"
+          ],
+          "coupe": "taille normal"
+        },
+        "en": {
+          "resume": "Unisex oversized heavyweight hoodie in 70% cotton and 30% polyester. Brand: SPREAD.",
+          "details": [
+            "Oversized fit for a modern and laid-back look",
+            "Timeless design for versatile styling",
+            "Durable quality for everyday comfort",
+            "Heavy fabric weight: 400 g/m²",
+            "Material: 70% cotton, 30% polyester",
+            "Brand: SPREAD"
+          ],
+          "coupe": "normal fit"
+        }
+      }
+    },
+    {
+      "id": "palestine-metal-blanc-2963",
+      "nom": "PALESTINE — Metal Blanc",
+      "productTypeId": "2963",
+      "produit": "Sweat à capuche unisexe oversize épais SPREAD",
+      "produitEn": "Oversized Heavyweight Unisex Hoodie",
+      "description": "PALESTINE en lettrage metal blanc, cornes et pointes. Streetwear, culture, héritage, identité qui ne s'excuse pas. Fabriqué à la demande, pas de surproduction.",
+      "prix": 54.99,
+      "images": [
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X40Y29D361177376W30000H21170/views/1,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/palestine-en-lettrage-metal-blanc-cornes-et-pointes-streetwear-culture-heritage-identite-qui-ne-sexcuse-pas-fabrique-a-la-demande-pas-de-surpr.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T2963A1257PA9736PT17X40Y29D361177376W30000H21170/views/1,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/palestine-en-lettrage-metal-blanc-cornes-et-pointes-streetwear-culture-heritage-identite-qui-ne-sexcuse-pas-fabrique-a-la-demande-pas-de-surpr.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X40Y29D361177376W30000H21170/views/2,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/palestine-en-lettrage-metal-blanc-cornes-et-pointes-streetwear-culture-heritage-identite-qui-ne-sexcuse-pas-fabrique-a-la-demande-pas-de-surpr.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X40Y29D361177376W30000H21170/views/3,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/palestine-en-lettrage-metal-blanc-cornes-et-pointes-streetwear-culture-heritage-identite-qui-ne-sexcuse-pas-fabrique-a-la-demande-pas-de-surpr.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X40Y29D361177376W30000H21170/views/4,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/palestine-en-lettrage-metal-blanc-cornes-et-pointes-streetwear-culture-heritage-identite-qui-ne-sexcuse-pas-fabrique-a-la-demande-pas-de-surpr.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X40Y29D361177376W30000H21170/views/7,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/palestine-en-lettrage-metal-blanc-cornes-et-pointes-streetwear-culture-heritage-identite-qui-ne-sexcuse-pas-fabrique-a-la-demande-pas-de-surpr.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X40Y29D361177376W30000H21170/views/13,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/palestine-en-lettrage-metal-blanc-cornes-et-pointes-streetwear-culture-heritage-identite-qui-ne-sexcuse-pas-fabrique-a-la-demande-pas-de-surpr.jpg"
+      ],
+      "url": "https://de3xofficiel.myspreadshop.fr/palestine+metal+blanc-A6b2421a86dbbe86868ce7c82?sellable=Nn8qvQ2JgEu5EOXZL9gb-2963-22&appearance=1257",
+      "tailles": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "couleurs": [
+        "noir"
+      ],
+      "fournisseur": "spreadshirt",
+      "matiere": {
+        "fr": {
+          "resume": "Sweat à capuche unisexe oversize épais en 70 % coton et 30 % polyester. Marque : SPREAD.",
+          "details": [
+            "Coupe oversize pour un look moderne et décontracté",
+            "Design intemporel pour des styles variés",
+            "Qualité durable pour un confort au quotidien",
+            "Grammage lourd : 400 g/m²",
+            "Composition : 70 % coton, 30 % polyester",
+            "Marque : SPREAD"
+          ],
+          "coupe": "taille normal"
+        },
+        "en": {
+          "resume": "Unisex oversized heavyweight hoodie in 70% cotton and 30% polyester. Brand: SPREAD.",
+          "details": [
+            "Oversized fit for a modern and laid-back look",
+            "Timeless design for versatile styling",
+            "Durable quality for everyday comfort",
+            "Heavy fabric weight: 400 g/m²",
+            "Material: 70% cotton, 30% polyester",
+            "Brand: SPREAD"
+          ],
+          "coupe": "normal fit"
+        }
+      }
+    },
     {
       "id": "alhamdoulillah-gothique-blanc-2963",
       "nom": "Alhamdoulillah — Gothique Blanc",
+      "productTypeId": "2963",
       "produit": "Sweat à capuche unisexe oversize épais SPREAD",
-      "description": "Alhamdoulillah, louange à Dieu, en lettrage gothique blanc. Foi, culture et streetwear sombre. Imprimé à la commande, qualité vérifiée. Sans stock.",
+      "produitEn": "Oversized Heavyweight Unisex Hoodie",
+      "description": "Alhamdoulillah, louange à Dieu, en lettrage gothique blanc. Foi, culture et streetwear sombre. Produit seulement quand tu le commandes, rien de gaspillé.",
       "prix": 54.99,
       "images": [
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X39Y77D361177378W30100H11608/views/1,width=650,height=650,appearanceId=1257,backgroundColor=e8e5df/alhamdoulillah-louange-a-dieu-en-lettrage-gothique-blanc-foi-culture-et-streetwear-sombre-imprime-a-la-commande-qualite-verifiee-sans-stock.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T2963A1257PA9736PT17X39Y77D361177378W30100H11608/views/1,width=650,height=650,appearanceId=1257,backgroundColor=e8e5df/alhamdoulillah-louange-a-dieu-en-lettrage-gothique-blanc-foi-culture-et-streetwear-sombre-imprime-a-la-commande-qualite-verifiee-sans-stock.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X39Y77D361177378W30100H11608/views/2,width=650,height=650,appearanceId=1257,backgroundColor=e8e5df/alhamdoulillah-louange-a-dieu-en-lettrage-gothique-blanc-foi-culture-et-streetwear-sombre-imprime-a-la-commande-qualite-verifiee-sans-stock.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X39Y77D361177378W30100H11608/views/3,width=650,height=650,appearanceId=1257,backgroundColor=e8e5df/alhamdoulillah-louange-a-dieu-en-lettrage-gothique-blanc-foi-culture-et-streetwear-sombre-imprime-a-la-commande-qualite-verifiee-sans-stock.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X39Y77D361177378W30100H11608/views/4,width=650,height=650,appearanceId=1257,backgroundColor=e8e5df/alhamdoulillah-louange-a-dieu-en-lettrage-gothique-blanc-foi-culture-et-streetwear-sombre-imprime-a-la-commande-qualite-verifiee-sans-stock.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X39Y77D361177378W30100H11608/views/7,width=650,height=650,appearanceId=1257,backgroundColor=e8e5df/alhamdoulillah-louange-a-dieu-en-lettrage-gothique-blanc-foi-culture-et-streetwear-sombre-imprime-a-la-commande-qualite-verifiee-sans-stock.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X39Y77D361177378W30100H11608/views/13,width=650,height=650,appearanceId=1257,backgroundColor=e8e5df/alhamdoulillah-louange-a-dieu-en-lettrage-gothique-blanc-foi-culture-et-streetwear-sombre-imprime-a-la-commande-qualite-verifiee-sans-stock.jpg"
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X39Y77D361177378W30100H11608/views/1,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/alhamdoulillah-louange-a-dieu-en-lettrage-gothique-blanc-foi-culture-et-streetwear-sombre-produit-seulement-quand-tu-le-commandes-rien-de-gaspil.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T2963A1257PA9736PT17X39Y77D361177378W30100H11608/views/1,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/alhamdoulillah-louange-a-dieu-en-lettrage-gothique-blanc-foi-culture-et-streetwear-sombre-produit-seulement-quand-tu-le-commandes-rien-de-gaspil.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X39Y77D361177378W30100H11608/views/2,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/alhamdoulillah-louange-a-dieu-en-lettrage-gothique-blanc-foi-culture-et-streetwear-sombre-produit-seulement-quand-tu-le-commandes-rien-de-gaspil.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X39Y77D361177378W30100H11608/views/3,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/alhamdoulillah-louange-a-dieu-en-lettrage-gothique-blanc-foi-culture-et-streetwear-sombre-produit-seulement-quand-tu-le-commandes-rien-de-gaspil.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X39Y77D361177378W30100H11608/views/4,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/alhamdoulillah-louange-a-dieu-en-lettrage-gothique-blanc-foi-culture-et-streetwear-sombre-produit-seulement-quand-tu-le-commandes-rien-de-gaspil.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X39Y77D361177378W30100H11608/views/7,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/alhamdoulillah-louange-a-dieu-en-lettrage-gothique-blanc-foi-culture-et-streetwear-sombre-produit-seulement-quand-tu-le-commandes-rien-de-gaspil.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X39Y77D361177378W30100H11608/views/13,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/alhamdoulillah-louange-a-dieu-en-lettrage-gothique-blanc-foi-culture-et-streetwear-sombre-produit-seulement-quand-tu-le-commandes-rien-de-gaspil.jpg"
       ],
       "url": "https://de3xofficiel.myspreadshop.fr/alhamdoulillah+gothique+blanc-A6b2421a86dbbe86868ce7c84?sellable=gNOJDL4R8yF7a3zAwm0N-2963-22&appearance=1257",
       "tailles": [
@@ -27,22 +610,50 @@
       "couleurs": [
         "noir"
       ],
-      "fournisseur": "spreadshirt"
+      "fournisseur": "spreadshirt",
+      "matiere": {
+        "fr": {
+          "resume": "Sweat à capuche unisexe oversize épais en 70 % coton et 30 % polyester. Marque : SPREAD.",
+          "details": [
+            "Coupe oversize pour un look moderne et décontracté",
+            "Design intemporel pour des styles variés",
+            "Qualité durable pour un confort au quotidien",
+            "Grammage lourd : 400 g/m²",
+            "Composition : 70 % coton, 30 % polyester",
+            "Marque : SPREAD"
+          ],
+          "coupe": "taille normal"
+        },
+        "en": {
+          "resume": "Unisex oversized heavyweight hoodie in 70% cotton and 30% polyester. Brand: SPREAD.",
+          "details": [
+            "Oversized fit for a modern and laid-back look",
+            "Timeless design for versatile styling",
+            "Durable quality for everyday comfort",
+            "Heavy fabric weight: 400 g/m²",
+            "Material: 70% cotton, 30% polyester",
+            "Brand: SPREAD"
+          ],
+          "coupe": "normal fit"
+        }
+      }
     },
     {
       "id": "ottoman-empire-epines-2963",
       "nom": "OTTOMAN EMPIRE — Épines",
+      "productTypeId": "2963",
       "produit": "Sweat à capuche unisexe oversize épais SPREAD",
-      "description": "OTTOMAN EMPIRE en lettrage épineux blanc, black metal et histoire ottomane. Pièce forte pour hoodie noir. Imprimé à la commande. Sans stock.",
+      "produitEn": "Oversized Heavyweight Unisex Hoodie",
+      "description": "OTTOMAN EMPIRE en lettrage épineux blanc, black metal et histoire ottomane. Pièce forte pour hoodie noir. Imprimé à la commande, zéro gaspillage.",
       "prix": 54.99,
       "images": [
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X45Y19D361177338W29000H23190/views/1,width=650,height=650,appearanceId=1257,backgroundColor=e8e5df/ottoman-empire-en-lettrage-epineux-blanc-black-metal-et-histoire-ottomane-piece-forte-pour-hoodie-noir-imprime-a-la-commande-sans-stock.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T2963A1257PA9736PT17X45Y19D361177338W29000H23190/views/1,width=650,height=650,appearanceId=1257,backgroundColor=e8e5df/ottoman-empire-en-lettrage-epineux-blanc-black-metal-et-histoire-ottomane-piece-forte-pour-hoodie-noir-imprime-a-la-commande-sans-stock.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X45Y19D361177338W29000H23190/views/2,width=650,height=650,appearanceId=1257,backgroundColor=e8e5df/ottoman-empire-en-lettrage-epineux-blanc-black-metal-et-histoire-ottomane-piece-forte-pour-hoodie-noir-imprime-a-la-commande-sans-stock.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X45Y19D361177338W29000H23190/views/3,width=650,height=650,appearanceId=1257,backgroundColor=e8e5df/ottoman-empire-en-lettrage-epineux-blanc-black-metal-et-histoire-ottomane-piece-forte-pour-hoodie-noir-imprime-a-la-commande-sans-stock.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X45Y19D361177338W29000H23190/views/4,width=650,height=650,appearanceId=1257,backgroundColor=e8e5df/ottoman-empire-en-lettrage-epineux-blanc-black-metal-et-histoire-ottomane-piece-forte-pour-hoodie-noir-imprime-a-la-commande-sans-stock.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X45Y19D361177338W29000H23190/views/7,width=650,height=650,appearanceId=1257,backgroundColor=e8e5df/ottoman-empire-en-lettrage-epineux-blanc-black-metal-et-histoire-ottomane-piece-forte-pour-hoodie-noir-imprime-a-la-commande-sans-stock.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X45Y19D361177338W29000H23190/views/13,width=650,height=650,appearanceId=1257,backgroundColor=e8e5df/ottoman-empire-en-lettrage-epineux-blanc-black-metal-et-histoire-ottomane-piece-forte-pour-hoodie-noir-imprime-a-la-commande-sans-stock.jpg"
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X45Y19D361177338W29000H23190/views/1,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/ottoman-empire-en-lettrage-epineux-blanc-black-metal-et-histoire-ottomane-piece-forte-pour-hoodie-noir-imprime-a-la-commande-zero-gaspillage.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T2963A1257PA9736PT17X45Y19D361177338W29000H23190/views/1,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/ottoman-empire-en-lettrage-epineux-blanc-black-metal-et-histoire-ottomane-piece-forte-pour-hoodie-noir-imprime-a-la-commande-zero-gaspillage.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X45Y19D361177338W29000H23190/views/2,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/ottoman-empire-en-lettrage-epineux-blanc-black-metal-et-histoire-ottomane-piece-forte-pour-hoodie-noir-imprime-a-la-commande-zero-gaspillage.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X45Y19D361177338W29000H23190/views/3,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/ottoman-empire-en-lettrage-epineux-blanc-black-metal-et-histoire-ottomane-piece-forte-pour-hoodie-noir-imprime-a-la-commande-zero-gaspillage.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X45Y19D361177338W29000H23190/views/4,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/ottoman-empire-en-lettrage-epineux-blanc-black-metal-et-histoire-ottomane-piece-forte-pour-hoodie-noir-imprime-a-la-commande-zero-gaspillage.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X45Y19D361177338W29000H23190/views/7,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/ottoman-empire-en-lettrage-epineux-blanc-black-metal-et-histoire-ottomane-piece-forte-pour-hoodie-noir-imprime-a-la-commande-zero-gaspillage.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X45Y19D361177338W29000H23190/views/13,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/ottoman-empire-en-lettrage-epineux-blanc-black-metal-et-histoire-ottomane-piece-forte-pour-hoodie-noir-imprime-a-la-commande-zero-gaspillage.jpg"
       ],
       "url": "https://de3xofficiel.myspreadshop.fr/ottoman+empire+epines-A6b2421a84eb6c937d56b62f3?sellable=DqgAQ5aBoRH9zmXLXQyq-2963-22&appearance=1257",
       "tailles": [
@@ -55,22 +666,50 @@
       "couleurs": [
         "noir"
       ],
-      "fournisseur": "spreadshirt"
+      "fournisseur": "spreadshirt",
+      "matiere": {
+        "fr": {
+          "resume": "Sweat à capuche unisexe oversize épais en 70 % coton et 30 % polyester. Marque : SPREAD.",
+          "details": [
+            "Coupe oversize pour un look moderne et décontracté",
+            "Design intemporel pour des styles variés",
+            "Qualité durable pour un confort au quotidien",
+            "Grammage lourd : 400 g/m²",
+            "Composition : 70 % coton, 30 % polyester",
+            "Marque : SPREAD"
+          ],
+          "coupe": "taille normal"
+        },
+        "en": {
+          "resume": "Unisex oversized heavyweight hoodie in 70% cotton and 30% polyester. Brand: SPREAD.",
+          "details": [
+            "Oversized fit for a modern and laid-back look",
+            "Timeless design for versatile styling",
+            "Durable quality for everyday comfort",
+            "Heavy fabric weight: 400 g/m²",
+            "Material: 70% cotton, 30% polyester",
+            "Brand: SPREAD"
+          ],
+          "coupe": "normal fit"
+        }
+      }
     },
     {
       "id": "ottoman-empire-2963",
       "nom": "OTTOMAN — Empire",
+      "productTypeId": "2963",
       "produit": "Sweat à capuche unisexe oversize épais SPREAD",
-      "description": "OTTOMAN en lettrage blanc aux ailes déployées, empire et histoire ottomane. Streetwear sombre, héritage et identité. Imprimé à la commande. Sans stock.",
+      "produitEn": "Oversized Heavyweight Unisex Hoodie",
+      "description": "OTTOMAN en lettrage blanc aux ailes déployées, empire et histoire ottomane. Streetwear sombre, héritage et identité. Créé pour toi à la commande, zéro invendu.",
       "prix": 54.99,
       "images": [
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X39Y50D361177580W30100H17002/views/1,width=650,height=650,appearanceId=1257,backgroundColor=e8e5df/ottoman-en-lettrage-blanc-aux-ailes-deployees-empire-et-histoire-ottomane-streetwear-sombre-heritage-et-identite-imprime-a-la-commande-sans-stock.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T2963A1257PA9736PT17X39Y50D361177580W30100H17002/views/1,width=650,height=650,appearanceId=1257,backgroundColor=e8e5df/ottoman-en-lettrage-blanc-aux-ailes-deployees-empire-et-histoire-ottomane-streetwear-sombre-heritage-et-identite-imprime-a-la-commande-sans-stock.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X39Y50D361177580W30100H17002/views/2,width=650,height=650,appearanceId=1257,backgroundColor=e8e5df/ottoman-en-lettrage-blanc-aux-ailes-deployees-empire-et-histoire-ottomane-streetwear-sombre-heritage-et-identite-imprime-a-la-commande-sans-stock.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X39Y50D361177580W30100H17002/views/3,width=650,height=650,appearanceId=1257,backgroundColor=e8e5df/ottoman-en-lettrage-blanc-aux-ailes-deployees-empire-et-histoire-ottomane-streetwear-sombre-heritage-et-identite-imprime-a-la-commande-sans-stock.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X39Y50D361177580W30100H17002/views/4,width=650,height=650,appearanceId=1257,backgroundColor=e8e5df/ottoman-en-lettrage-blanc-aux-ailes-deployees-empire-et-histoire-ottomane-streetwear-sombre-heritage-et-identite-imprime-a-la-commande-sans-stock.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X39Y50D361177580W30100H17002/views/7,width=650,height=650,appearanceId=1257,backgroundColor=e8e5df/ottoman-en-lettrage-blanc-aux-ailes-deployees-empire-et-histoire-ottomane-streetwear-sombre-heritage-et-identite-imprime-a-la-commande-sans-stock.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X39Y50D361177580W30100H17002/views/13,width=650,height=650,appearanceId=1257,backgroundColor=e8e5df/ottoman-en-lettrage-blanc-aux-ailes-deployees-empire-et-histoire-ottomane-streetwear-sombre-heritage-et-identite-imprime-a-la-commande-sans-stock.jpg"
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X39Y50D361177580W30100H17002/views/1,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/ottoman-en-lettrage-blanc-aux-ailes-deployees-empire-et-histoire-ottomane-streetwear-sombre-heritage-et-identite-cree-pour-toi-a-la-commande-zero.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T2963A1257PA9736PT17X39Y50D361177580W30100H17002/views/1,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/ottoman-en-lettrage-blanc-aux-ailes-deployees-empire-et-histoire-ottomane-streetwear-sombre-heritage-et-identite-cree-pour-toi-a-la-commande-zero.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X39Y50D361177580W30100H17002/views/2,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/ottoman-en-lettrage-blanc-aux-ailes-deployees-empire-et-histoire-ottomane-streetwear-sombre-heritage-et-identite-cree-pour-toi-a-la-commande-zero.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X39Y50D361177580W30100H17002/views/3,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/ottoman-en-lettrage-blanc-aux-ailes-deployees-empire-et-histoire-ottomane-streetwear-sombre-heritage-et-identite-cree-pour-toi-a-la-commande-zero.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X39Y50D361177580W30100H17002/views/4,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/ottoman-en-lettrage-blanc-aux-ailes-deployees-empire-et-histoire-ottomane-streetwear-sombre-heritage-et-identite-cree-pour-toi-a-la-commande-zero.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X39Y50D361177580W30100H17002/views/7,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/ottoman-en-lettrage-blanc-aux-ailes-deployees-empire-et-histoire-ottomane-streetwear-sombre-heritage-et-identite-cree-pour-toi-a-la-commande-zero.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X39Y50D361177580W30100H17002/views/13,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/ottoman-en-lettrage-blanc-aux-ailes-deployees-empire-et-histoire-ottomane-streetwear-sombre-heritage-et-identite-cree-pour-toi-a-la-commande-zero.jpg"
       ],
       "url": "https://de3xofficiel.myspreadshop.fr/ottoman+empire-A6b2421a8eedd245e01b43106?sellable=DqgAQ5aAOnfVrgXLE18d-2963-22&appearance=1257",
       "tailles": [
@@ -83,22 +722,50 @@
       "couleurs": [
         "noir"
       ],
-      "fournisseur": "spreadshirt"
+      "fournisseur": "spreadshirt",
+      "matiere": {
+        "fr": {
+          "resume": "Sweat à capuche unisexe oversize épais en 70 % coton et 30 % polyester. Marque : SPREAD.",
+          "details": [
+            "Coupe oversize pour un look moderne et décontracté",
+            "Design intemporel pour des styles variés",
+            "Qualité durable pour un confort au quotidien",
+            "Grammage lourd : 400 g/m²",
+            "Composition : 70 % coton, 30 % polyester",
+            "Marque : SPREAD"
+          ],
+          "coupe": "taille normal"
+        },
+        "en": {
+          "resume": "Unisex oversized heavyweight hoodie in 70% cotton and 30% polyester. Brand: SPREAD.",
+          "details": [
+            "Oversized fit for a modern and laid-back look",
+            "Timeless design for versatile styling",
+            "Durable quality for everyday comfort",
+            "Heavy fabric weight: 400 g/m²",
+            "Material: 70% cotton, 30% polyester",
+            "Brand: SPREAD"
+          ],
+          "coupe": "normal fit"
+        }
+      }
     },
     {
       "id": "constantinople-1453-ronces-2963",
       "nom": "CONSTANTINOPLE 1453 — Ronces",
+      "productTypeId": "2963",
       "produit": "Sweat à capuche unisexe oversize épais SPREAD",
-      "description": "CONSTANTINOPLE 1453 en lettrage blanc envahi de ronces, black metal et histoire ottomane. Imprimé à la commande. Sans stock.",
+      "produitEn": "Oversized Heavyweight Unisex Hoodie",
+      "description": "CONSTANTINOPLE 1453 en lettrage blanc envahi de ronces, black metal et histoire ottomane. Impression à la commande, plus responsable pour la planète.",
       "prix": 54.99,
       "images": [
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X40Y34D361177337W30000H20260/views/1,width=650,height=650,appearanceId=1257,backgroundColor=e8e5df/constantinople-1453-en-lettrage-blanc-envahi-de-ronces-black-metal-et-histoire-ottomane-imprime-a-la-commande-sans-stock.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T2963A1257PA9736PT17X40Y34D361177337W30000H20260/views/1,width=650,height=650,appearanceId=1257,backgroundColor=e8e5df/constantinople-1453-en-lettrage-blanc-envahi-de-ronces-black-metal-et-histoire-ottomane-imprime-a-la-commande-sans-stock.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X40Y34D361177337W30000H20260/views/2,width=650,height=650,appearanceId=1257,backgroundColor=e8e5df/constantinople-1453-en-lettrage-blanc-envahi-de-ronces-black-metal-et-histoire-ottomane-imprime-a-la-commande-sans-stock.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X40Y34D361177337W30000H20260/views/3,width=650,height=650,appearanceId=1257,backgroundColor=e8e5df/constantinople-1453-en-lettrage-blanc-envahi-de-ronces-black-metal-et-histoire-ottomane-imprime-a-la-commande-sans-stock.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X40Y34D361177337W30000H20260/views/4,width=650,height=650,appearanceId=1257,backgroundColor=e8e5df/constantinople-1453-en-lettrage-blanc-envahi-de-ronces-black-metal-et-histoire-ottomane-imprime-a-la-commande-sans-stock.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X40Y34D361177337W30000H20260/views/7,width=650,height=650,appearanceId=1257,backgroundColor=e8e5df/constantinople-1453-en-lettrage-blanc-envahi-de-ronces-black-metal-et-histoire-ottomane-imprime-a-la-commande-sans-stock.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X40Y34D361177337W30000H20260/views/13,width=650,height=650,appearanceId=1257,backgroundColor=e8e5df/constantinople-1453-en-lettrage-blanc-envahi-de-ronces-black-metal-et-histoire-ottomane-imprime-a-la-commande-sans-stock.jpg"
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X40Y34D361177337W30000H20260/views/1,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/constantinople-1453-en-lettrage-blanc-envahi-de-ronces-black-metal-et-histoire-ottomane-impression-a-la-commande-plus-responsable-pour-la-planete.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T2963A1257PA9736PT17X40Y34D361177337W30000H20260/views/1,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/constantinople-1453-en-lettrage-blanc-envahi-de-ronces-black-metal-et-histoire-ottomane-impression-a-la-commande-plus-responsable-pour-la-planete.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X40Y34D361177337W30000H20260/views/2,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/constantinople-1453-en-lettrage-blanc-envahi-de-ronces-black-metal-et-histoire-ottomane-impression-a-la-commande-plus-responsable-pour-la-planete.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X40Y34D361177337W30000H20260/views/3,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/constantinople-1453-en-lettrage-blanc-envahi-de-ronces-black-metal-et-histoire-ottomane-impression-a-la-commande-plus-responsable-pour-la-planete.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X40Y34D361177337W30000H20260/views/4,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/constantinople-1453-en-lettrage-blanc-envahi-de-ronces-black-metal-et-histoire-ottomane-impression-a-la-commande-plus-responsable-pour-la-planete.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X40Y34D361177337W30000H20260/views/7,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/constantinople-1453-en-lettrage-blanc-envahi-de-ronces-black-metal-et-histoire-ottomane-impression-a-la-commande-plus-responsable-pour-la-planete.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X40Y34D361177337W30000H20260/views/13,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/constantinople-1453-en-lettrage-blanc-envahi-de-ronces-black-metal-et-histoire-ottomane-impression-a-la-commande-plus-responsable-pour-la-planete.jpg"
       ],
       "url": "https://de3xofficiel.myspreadshop.fr/constantinople+1453+ronces-A6b2421a86dbbe86868ce7c83?sellable=3Le4n9bDJQhvn4kLyreO-2963-22&appearance=1257",
       "tailles": [
@@ -111,22 +778,50 @@
       "couleurs": [
         "noir"
       ],
-      "fournisseur": "spreadshirt"
+      "fournisseur": "spreadshirt",
+      "matiere": {
+        "fr": {
+          "resume": "Sweat à capuche unisexe oversize épais en 70 % coton et 30 % polyester. Marque : SPREAD.",
+          "details": [
+            "Coupe oversize pour un look moderne et décontracté",
+            "Design intemporel pour des styles variés",
+            "Qualité durable pour un confort au quotidien",
+            "Grammage lourd : 400 g/m²",
+            "Composition : 70 % coton, 30 % polyester",
+            "Marque : SPREAD"
+          ],
+          "coupe": "taille normal"
+        },
+        "en": {
+          "resume": "Unisex oversized heavyweight hoodie in 70% cotton and 30% polyester. Brand: SPREAD.",
+          "details": [
+            "Oversized fit for a modern and laid-back look",
+            "Timeless design for versatile styling",
+            "Durable quality for everyday comfort",
+            "Heavy fabric weight: 400 g/m²",
+            "Material: 70% cotton, 30% polyester",
+            "Brand: SPREAD"
+          ],
+          "coupe": "normal fit"
+        }
+      }
     },
     {
       "id": "constantinople-1453-chiffres-arabes-2963",
       "nom": "CONSTANTINOPLE 1453 — Chiffres Arabes",
+      "productTypeId": "2963",
       "produit": "Sweat à capuche unisexe oversize épais SPREAD",
-      "description": "CONSTANTINOPLE en lettrage blanc net, 1453 en chiffres arabes. Histoire ottomane, héritage, streetwear sombre. Imprimé à la commande. Sans stock.",
+      "produitEn": "Oversized Heavyweight Unisex Hoodie",
+      "description": "CONSTANTINOPLE en lettrage blanc net, 1453 en chiffres arabes. Histoire ottomane, héritage, streetwear sombre. Fabriqué à la demande, pas de surproduction.",
       "prix": 54.99,
       "images": [
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X40Y34D361177375W30000H20260/views/1,width=650,height=650,appearanceId=1257,backgroundColor=e8e5df/constantinople-en-lettrage-blanc-net-1453-en-chiffres-arabes-histoire-ottomane-heritage-streetwear-sombre-imprime-a-la-commande-sans-stock.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T2963A1257PA9736PT17X40Y34D361177375W30000H20260/views/1,width=650,height=650,appearanceId=1257,backgroundColor=e8e5df/constantinople-en-lettrage-blanc-net-1453-en-chiffres-arabes-histoire-ottomane-heritage-streetwear-sombre-imprime-a-la-commande-sans-stock.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X40Y34D361177375W30000H20260/views/2,width=650,height=650,appearanceId=1257,backgroundColor=e8e5df/constantinople-en-lettrage-blanc-net-1453-en-chiffres-arabes-histoire-ottomane-heritage-streetwear-sombre-imprime-a-la-commande-sans-stock.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X40Y34D361177375W30000H20260/views/3,width=650,height=650,appearanceId=1257,backgroundColor=e8e5df/constantinople-en-lettrage-blanc-net-1453-en-chiffres-arabes-histoire-ottomane-heritage-streetwear-sombre-imprime-a-la-commande-sans-stock.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X40Y34D361177375W30000H20260/views/4,width=650,height=650,appearanceId=1257,backgroundColor=e8e5df/constantinople-en-lettrage-blanc-net-1453-en-chiffres-arabes-histoire-ottomane-heritage-streetwear-sombre-imprime-a-la-commande-sans-stock.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X40Y34D361177375W30000H20260/views/7,width=650,height=650,appearanceId=1257,backgroundColor=e8e5df/constantinople-en-lettrage-blanc-net-1453-en-chiffres-arabes-histoire-ottomane-heritage-streetwear-sombre-imprime-a-la-commande-sans-stock.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X40Y34D361177375W30000H20260/views/13,width=650,height=650,appearanceId=1257,backgroundColor=e8e5df/constantinople-en-lettrage-blanc-net-1453-en-chiffres-arabes-histoire-ottomane-heritage-streetwear-sombre-imprime-a-la-commande-sans-stock.jpg"
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X40Y34D361177375W30000H20260/views/1,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/constantinople-en-lettrage-blanc-net-1453-en-chiffres-arabes-histoire-ottomane-heritage-streetwear-sombre-fabrique-a-la-demande-pas-de-surproduc.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T2963A1257PA9736PT17X40Y34D361177375W30000H20260/views/1,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/constantinople-en-lettrage-blanc-net-1453-en-chiffres-arabes-histoire-ottomane-heritage-streetwear-sombre-fabrique-a-la-demande-pas-de-surproduc.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X40Y34D361177375W30000H20260/views/2,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/constantinople-en-lettrage-blanc-net-1453-en-chiffres-arabes-histoire-ottomane-heritage-streetwear-sombre-fabrique-a-la-demande-pas-de-surproduc.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X40Y34D361177375W30000H20260/views/3,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/constantinople-en-lettrage-blanc-net-1453-en-chiffres-arabes-histoire-ottomane-heritage-streetwear-sombre-fabrique-a-la-demande-pas-de-surproduc.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X40Y34D361177375W30000H20260/views/4,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/constantinople-en-lettrage-blanc-net-1453-en-chiffres-arabes-histoire-ottomane-heritage-streetwear-sombre-fabrique-a-la-demande-pas-de-surproduc.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X40Y34D361177375W30000H20260/views/7,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/constantinople-en-lettrage-blanc-net-1453-en-chiffres-arabes-histoire-ottomane-heritage-streetwear-sombre-fabrique-a-la-demande-pas-de-surproduc.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X40Y34D361177375W30000H20260/views/13,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/constantinople-en-lettrage-blanc-net-1453-en-chiffres-arabes-histoire-ottomane-heritage-streetwear-sombre-fabrique-a-la-demande-pas-de-surproduc.jpg"
       ],
       "url": "https://de3xofficiel.myspreadshop.fr/constantinople+1453+chiffres+arabes-A6b2421a7eedd245e01b42af9?sellable=bNOJMYbRY3t8y7B4M1qz-2963-22&appearance=1257",
       "tailles": [
@@ -139,22 +834,50 @@
       "couleurs": [
         "noir"
       ],
-      "fournisseur": "spreadshirt"
+      "fournisseur": "spreadshirt",
+      "matiere": {
+        "fr": {
+          "resume": "Sweat à capuche unisexe oversize épais en 70 % coton et 30 % polyester. Marque : SPREAD.",
+          "details": [
+            "Coupe oversize pour un look moderne et décontracté",
+            "Design intemporel pour des styles variés",
+            "Qualité durable pour un confort au quotidien",
+            "Grammage lourd : 400 g/m²",
+            "Composition : 70 % coton, 30 % polyester",
+            "Marque : SPREAD"
+          ],
+          "coupe": "taille normal"
+        },
+        "en": {
+          "resume": "Unisex oversized heavyweight hoodie in 70% cotton and 30% polyester. Brand: SPREAD.",
+          "details": [
+            "Oversized fit for a modern and laid-back look",
+            "Timeless design for versatile styling",
+            "Durable quality for everyday comfort",
+            "Heavy fabric weight: 400 g/m²",
+            "Material: 70% cotton, 30% polyester",
+            "Brand: SPREAD"
+          ],
+          "coupe": "normal fit"
+        }
+      }
     },
     {
       "id": "constantinople-1453-empire-2963",
       "nom": "CONSTANTINOPLE 1453 — Empire",
+      "productTypeId": "2963",
       "produit": "Sweat à capuche unisexe oversize épais SPREAD",
-      "description": "CONSTANTINOPLE 1453 en lettrage blanc aux ailes déployées, histoire ottomane et streetwear sombre. Imprimé à la commande, qualité vérifiée. Sans stock.",
+      "produitEn": "Oversized Heavyweight Unisex Hoodie",
+      "description": "CONSTANTINOPLE 1453 en lettrage blanc aux ailes déployées, histoire ottomane et streetwear sombre. Produit seulement quand tu le commandes, rien de gaspillé.",
       "prix": 54.99,
       "images": [
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X40Y34D361177377W30000H20260/views/1,width=650,height=650,appearanceId=1257,backgroundColor=e8e5df/constantinople-1453-en-lettrage-blanc-aux-ailes-deployees-histoire-ottomane-et-streetwear-sombre-imprime-a-la-commande-qualite-verifiee-sans-stock.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T2963A1257PA9736PT17X40Y34D361177377W30000H20260/views/1,width=650,height=650,appearanceId=1257,backgroundColor=e8e5df/constantinople-1453-en-lettrage-blanc-aux-ailes-deployees-histoire-ottomane-et-streetwear-sombre-imprime-a-la-commande-qualite-verifiee-sans-stock.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X40Y34D361177377W30000H20260/views/2,width=650,height=650,appearanceId=1257,backgroundColor=e8e5df/constantinople-1453-en-lettrage-blanc-aux-ailes-deployees-histoire-ottomane-et-streetwear-sombre-imprime-a-la-commande-qualite-verifiee-sans-stock.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X40Y34D361177377W30000H20260/views/3,width=650,height=650,appearanceId=1257,backgroundColor=e8e5df/constantinople-1453-en-lettrage-blanc-aux-ailes-deployees-histoire-ottomane-et-streetwear-sombre-imprime-a-la-commande-qualite-verifiee-sans-stock.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X40Y34D361177377W30000H20260/views/4,width=650,height=650,appearanceId=1257,backgroundColor=e8e5df/constantinople-1453-en-lettrage-blanc-aux-ailes-deployees-histoire-ottomane-et-streetwear-sombre-imprime-a-la-commande-qualite-verifiee-sans-stock.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X40Y34D361177377W30000H20260/views/7,width=650,height=650,appearanceId=1257,backgroundColor=e8e5df/constantinople-1453-en-lettrage-blanc-aux-ailes-deployees-histoire-ottomane-et-streetwear-sombre-imprime-a-la-commande-qualite-verifiee-sans-stock.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X40Y34D361177377W30000H20260/views/13,width=650,height=650,appearanceId=1257,backgroundColor=e8e5df/constantinople-1453-en-lettrage-blanc-aux-ailes-deployees-histoire-ottomane-et-streetwear-sombre-imprime-a-la-commande-qualite-verifiee-sans-stock.jpg"
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X40Y34D361177377W30000H20260/views/1,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/constantinople-1453-en-lettrage-blanc-aux-ailes-deployees-histoire-ottomane-et-streetwear-sombre-produit-seulement-quand-tu-le-commandes-rien-de-ga.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T2963A1257PA9736PT17X40Y34D361177377W30000H20260/views/1,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/constantinople-1453-en-lettrage-blanc-aux-ailes-deployees-histoire-ottomane-et-streetwear-sombre-produit-seulement-quand-tu-le-commandes-rien-de-ga.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X40Y34D361177377W30000H20260/views/2,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/constantinople-1453-en-lettrage-blanc-aux-ailes-deployees-histoire-ottomane-et-streetwear-sombre-produit-seulement-quand-tu-le-commandes-rien-de-ga.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X40Y34D361177377W30000H20260/views/3,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/constantinople-1453-en-lettrage-blanc-aux-ailes-deployees-histoire-ottomane-et-streetwear-sombre-produit-seulement-quand-tu-le-commandes-rien-de-ga.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X40Y34D361177377W30000H20260/views/4,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/constantinople-1453-en-lettrage-blanc-aux-ailes-deployees-histoire-ottomane-et-streetwear-sombre-produit-seulement-quand-tu-le-commandes-rien-de-ga.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X40Y34D361177377W30000H20260/views/7,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/constantinople-1453-en-lettrage-blanc-aux-ailes-deployees-histoire-ottomane-et-streetwear-sombre-produit-seulement-quand-tu-le-commandes-rien-de-ga.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X40Y34D361177377W30000H20260/views/13,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/constantinople-1453-en-lettrage-blanc-aux-ailes-deployees-histoire-ottomane-et-streetwear-sombre-produit-seulement-quand-tu-le-commandes-rien-de-ga.jpg"
       ],
       "url": "https://de3xofficiel.myspreadshop.fr/constantinople+1453+empire-A6b2421a84eb6c937d56b62f4?sellable=rNeJ8d97RDcqeOLvLpVy-2963-22&appearance=1257",
       "tailles": [
@@ -167,7 +890,397 @@
       "couleurs": [
         "noir"
       ],
-      "fournisseur": "spreadshirt"
+      "fournisseur": "spreadshirt",
+      "matiere": {
+        "fr": {
+          "resume": "Sweat à capuche unisexe oversize épais en 70 % coton et 30 % polyester. Marque : SPREAD.",
+          "details": [
+            "Coupe oversize pour un look moderne et décontracté",
+            "Design intemporel pour des styles variés",
+            "Qualité durable pour un confort au quotidien",
+            "Grammage lourd : 400 g/m²",
+            "Composition : 70 % coton, 30 % polyester",
+            "Marque : SPREAD"
+          ],
+          "coupe": "taille normal"
+        },
+        "en": {
+          "resume": "Unisex oversized heavyweight hoodie in 70% cotton and 30% polyester. Brand: SPREAD.",
+          "details": [
+            "Oversized fit for a modern and laid-back look",
+            "Timeless design for versatile styling",
+            "Durable quality for everyday comfort",
+            "Heavy fabric weight: 400 g/m²",
+            "Material: 70% cotton, 30% polyester",
+            "Brand: SPREAD"
+          ],
+          "coupe": "normal fit"
+        }
+      }
+    },
+    {
+      "id": "palestine-pinceau-rouge-2963",
+      "nom": "PALESTINE — Pinceau Rouge",
+      "productTypeId": "2963",
+      "produit": "Sweat à capuche unisexe oversize épais SPREAD",
+      "produitEn": "Oversized Heavyweight Unisex Hoodie",
+      "description": "PALESTINE en coup de pinceau rouge, arabe sous le lettrage, éclaboussures d'encre. Streetwear engagé, identité qui ne s'excuse pas. Créé pour toi à la commande, zéro invendu.",
+      "prix": 54.99,
+      "images": [
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X46Y53D361177470W28700H16316/views/1,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/palestine-en-coup-de-pinceau-rouge-arabe-sous-le-lettrage-eclaboussures-dencre-streetwear-engage-identite-qui-ne-sexcuse-pas-cree-pour-toi-a-la.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T2963A1257PA9736PT17X46Y53D361177470W28700H16316/views/1,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/palestine-en-coup-de-pinceau-rouge-arabe-sous-le-lettrage-eclaboussures-dencre-streetwear-engage-identite-qui-ne-sexcuse-pas-cree-pour-toi-a-la.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X46Y53D361177470W28700H16316/views/2,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/palestine-en-coup-de-pinceau-rouge-arabe-sous-le-lettrage-eclaboussures-dencre-streetwear-engage-identite-qui-ne-sexcuse-pas-cree-pour-toi-a-la.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X46Y53D361177470W28700H16316/views/3,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/palestine-en-coup-de-pinceau-rouge-arabe-sous-le-lettrage-eclaboussures-dencre-streetwear-engage-identite-qui-ne-sexcuse-pas-cree-pour-toi-a-la.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X46Y53D361177470W28700H16316/views/4,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/palestine-en-coup-de-pinceau-rouge-arabe-sous-le-lettrage-eclaboussures-dencre-streetwear-engage-identite-qui-ne-sexcuse-pas-cree-pour-toi-a-la.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X46Y53D361177470W28700H16316/views/7,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/palestine-en-coup-de-pinceau-rouge-arabe-sous-le-lettrage-eclaboussures-dencre-streetwear-engage-identite-qui-ne-sexcuse-pas-cree-pour-toi-a-la.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X46Y53D361177470W28700H16316/views/13,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/palestine-en-coup-de-pinceau-rouge-arabe-sous-le-lettrage-eclaboussures-dencre-streetwear-engage-identite-qui-ne-sexcuse-pas-cree-pour-toi-a-la.jpg"
+      ],
+      "url": "https://de3xofficiel.myspreadshop.fr/palestine+pinceau+rouge-A6b2421a7eedd245e01b42afb?sellable=lNOJedY7djtAzjXya7B5-2963-22&appearance=1257",
+      "tailles": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "couleurs": [
+        "noir"
+      ],
+      "fournisseur": "spreadshirt",
+      "matiere": {
+        "fr": {
+          "resume": "Sweat à capuche unisexe oversize épais en 70 % coton et 30 % polyester. Marque : SPREAD.",
+          "details": [
+            "Coupe oversize pour un look moderne et décontracté",
+            "Design intemporel pour des styles variés",
+            "Qualité durable pour un confort au quotidien",
+            "Grammage lourd : 400 g/m²",
+            "Composition : 70 % coton, 30 % polyester",
+            "Marque : SPREAD"
+          ],
+          "coupe": "taille normal"
+        },
+        "en": {
+          "resume": "Unisex oversized heavyweight hoodie in 70% cotton and 30% polyester. Brand: SPREAD.",
+          "details": [
+            "Oversized fit for a modern and laid-back look",
+            "Timeless design for versatile styling",
+            "Durable quality for everyday comfort",
+            "Heavy fabric weight: 400 g/m²",
+            "Material: 70% cotton, 30% polyester",
+            "Brand: SPREAD"
+          ],
+          "coupe": "normal fit"
+        }
+      }
+    },
+    {
+      "id": "gaza-pinceau-rouge-2963",
+      "nom": "GAZA — Pinceau Rouge",
+      "productTypeId": "2963",
+      "produit": "Sweat à capuche unisexe oversize épais SPREAD",
+      "produitEn": "Oversized Heavyweight Unisex Hoodie",
+      "description": "GAZA en coup de pinceau rouge vif, éclaboussures, arabe sous le lettrage. Streetwear engagé, culture et identité qui ne s'excuse pas. Impression à la commande, plus responsable pour la planète.",
+      "prix": 54.99,
+      "images": [
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X48Y40D361177298W28300H18866/views/1,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/gaza-en-coup-de-pinceau-rouge-vif-eclaboussures-arabe-sous-le-lettrage-streetwear-engage-culture-et-identite-qui-ne-sexcuse-pas-impression-a-la.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T2963A1257PA9736PT17X48Y40D361177298W28300H18866/views/1,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/gaza-en-coup-de-pinceau-rouge-vif-eclaboussures-arabe-sous-le-lettrage-streetwear-engage-culture-et-identite-qui-ne-sexcuse-pas-impression-a-la.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X48Y40D361177298W28300H18866/views/2,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/gaza-en-coup-de-pinceau-rouge-vif-eclaboussures-arabe-sous-le-lettrage-streetwear-engage-culture-et-identite-qui-ne-sexcuse-pas-impression-a-la.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X48Y40D361177298W28300H18866/views/3,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/gaza-en-coup-de-pinceau-rouge-vif-eclaboussures-arabe-sous-le-lettrage-streetwear-engage-culture-et-identite-qui-ne-sexcuse-pas-impression-a-la.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X48Y40D361177298W28300H18866/views/4,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/gaza-en-coup-de-pinceau-rouge-vif-eclaboussures-arabe-sous-le-lettrage-streetwear-engage-culture-et-identite-qui-ne-sexcuse-pas-impression-a-la.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X48Y40D361177298W28300H18866/views/7,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/gaza-en-coup-de-pinceau-rouge-vif-eclaboussures-arabe-sous-le-lettrage-streetwear-engage-culture-et-identite-qui-ne-sexcuse-pas-impression-a-la.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X48Y40D361177298W28300H18866/views/13,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/gaza-en-coup-de-pinceau-rouge-vif-eclaboussures-arabe-sous-le-lettrage-streetwear-engage-culture-et-identite-qui-ne-sexcuse-pas-impression-a-la.jpg"
+      ],
+      "url": "https://de3xofficiel.myspreadshop.fr/gaza+pinceau+rouge-A6b2421a64eb6c937d56b5ce9?sellable=Nn8qvQwNkZf1GLJgJDmN-2963-22&appearance=1257",
+      "tailles": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "couleurs": [
+        "noir"
+      ],
+      "fournisseur": "spreadshirt",
+      "matiere": {
+        "fr": {
+          "resume": "Sweat à capuche unisexe oversize épais en 70 % coton et 30 % polyester. Marque : SPREAD.",
+          "details": [
+            "Coupe oversize pour un look moderne et décontracté",
+            "Design intemporel pour des styles variés",
+            "Qualité durable pour un confort au quotidien",
+            "Grammage lourd : 400 g/m²",
+            "Composition : 70 % coton, 30 % polyester",
+            "Marque : SPREAD"
+          ],
+          "coupe": "taille normal"
+        },
+        "en": {
+          "resume": "Unisex oversized heavyweight hoodie in 70% cotton and 30% polyester. Brand: SPREAD.",
+          "details": [
+            "Oversized fit for a modern and laid-back look",
+            "Timeless design for versatile styling",
+            "Durable quality for everyday comfort",
+            "Heavy fabric weight: 400 g/m²",
+            "Material: 70% cotton, 30% polyester",
+            "Brand: SPREAD"
+          ],
+          "coupe": "normal fit"
+        }
+      }
+    },
+    {
+      "id": "palestine-lettrage-death-metal-cyan-20",
+      "nom": "PALESTINE — Lettrage Death Metal Cyan",
+      "productTypeId": "20",
+      "produit": "Sweat à capuche Premium bio Homme",
+      "produitEn": "Men’s Premium Organic Hoodie",
+      "description": "PALESTINE en lettrage death metal blanc au liseré cyan glacé, cornes et dégoulinures. Streetwear sombre, culture et héritage, une identité qui ne s'excuse pas. Imprimé à la commande, zéro gaspillage.",
+      "prix": 60.99,
+      "images": [
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T20A2PA8410PT17X55Y10D361177056W28000H21681/views/1,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/palestine-en-lettrage-death-metal-blanc-au-lisere-cyan-glace-cornes-et-degoulinures-streetwear-sombre-culture-et-heritage-une-identite-qui-ne-sex.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T20A2PA8410PT17X55Y10D361177056W28000H21681/views/1,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/palestine-en-lettrage-death-metal-blanc-au-lisere-cyan-glace-cornes-et-degoulinures-streetwear-sombre-culture-et-heritage-une-identite-qui-ne-sex.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T20A2PA8410PT17X55Y10D361177056W28000H21681/views/2,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/palestine-en-lettrage-death-metal-blanc-au-lisere-cyan-glace-cornes-et-degoulinures-streetwear-sombre-culture-et-heritage-une-identite-qui-ne-sex.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T20A2PA8410PT17X55Y10D361177056W28000H21681/views/3,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/palestine-en-lettrage-death-metal-blanc-au-lisere-cyan-glace-cornes-et-degoulinures-streetwear-sombre-culture-et-heritage-une-identite-qui-ne-sex.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T20A2PA8410PT17X55Y10D361177056W28000H21681/views/4,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/palestine-en-lettrage-death-metal-blanc-au-lisere-cyan-glace-cornes-et-degoulinures-streetwear-sombre-culture-et-heritage-une-identite-qui-ne-sex.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T20A2PA8410PT17X55Y10D361177056W28000H21681/views/5,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/palestine-en-lettrage-death-metal-blanc-au-lisere-cyan-glace-cornes-et-degoulinures-streetwear-sombre-culture-et-heritage-une-identite-qui-ne-sex.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T20A2PA8410PT17X55Y10D361177056W28000H21681/views/6,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/palestine-en-lettrage-death-metal-blanc-au-lisere-cyan-glace-cornes-et-degoulinures-streetwear-sombre-culture-et-heritage-une-identite-qui-ne-sex.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T20A2PA8410PT17X55Y10D361177056W28000H21681/views/7,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/palestine-en-lettrage-death-metal-blanc-au-lisere-cyan-glace-cornes-et-degoulinures-streetwear-sombre-culture-et-heritage-une-identite-qui-ne-sex.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T20A2PA8410PT17X55Y10D361177056W28000H21681/views/13,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/palestine-en-lettrage-death-metal-blanc-au-lisere-cyan-glace-cornes-et-degoulinures-streetwear-sombre-culture-et-heritage-une-identite-qui-ne-sex.jpg"
+      ],
+      "url": "https://de3xofficiel.myspreadshop.fr/palestine+lettrage+death+metal+cyan-A6b241c6deedd245e019e04bd?sellable=3Le4lG9qqbsXvxgGYDQ4-20-22&appearance=2",
+      "tailles": [
+        "XS",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "3XL",
+        "4XL",
+        "5XL"
+      ],
+      "couleurs": [
+        "noir"
+      ],
+      "fournisseur": "spreadshirt",
+      "matiere": {
+        "fr": {
+          "resume": "Sweat à capuche Premium chaud et douillet pour hommes de la collection SPREAD. 70 % coton biologique, 30% polyester recyclé. Marque : SPREAD.",
+          "details": [
+            "La collection SPREAD est synonyme de produits de qualité, garantissant les meilleurs résultats d’impression. Le large choix de tailles convient parfaitement aux besoins des grands comme des plus petits. Notre sweat à capuche Premium est particulièrement épais et moelleux, ce qui vous confère chaleur et confort en toute occasion.",
+            "Poche kangourou",
+            "Bords côtelés élastiques aux poignets et à la taille ton sur ton",
+            "Capuche avec cordon de serrage de couleur assortie et œillets brodés",
+            "Coupe normale pour un ajustement optimal",
+            "Tissu épais de grande qualité : 300 g/m²",
+            "Composition : 70 % coton bio, 30 % polyester recyclé",
+            "Polaire douce avec intérieur gratté pour une sensation agréable",
+            "Petite étiquette plate noire latérale avec un contour blanc en forme de cœur",
+            "Marque : SPREAD"
+          ],
+          "coupe": "taille normal"
+        },
+        "en": {
+          "resume": "Warm and cosy premium hoodie for men from the SPREAD Collection. 70% organic cotton, 30% recycled polyester. Brand: SPREAD.",
+          "details": [
+            "The SPREAD Collection stands for best-possible print results on top-quality products. A huge range of sizes makes sure that our gear fits everyone, big and small alike. Our premium hoodie is especially thick and fleecy for warmth and cosiness whatever you’re up to.",
+            "Kangaroo pouch on front",
+            "Elastic rib cuffs on the sleeves and bottom hem in colour matching hoodie",
+            "Hood with matching-coloured drawstring and embroidered eyelets",
+            "Regular fit",
+            "High-quality, heavyweight fabric: 300 g/m²",
+            "Material: 70% organic cotton, 30% recycled polyester",
+            "Material type: soft fleece with brushed inner lining for comfort",
+            "Branding: small black flag label with white heart outline in side seam",
+            "Please note: the fit may vary slightly in white & black",
+            "Brand: SPREAD"
+          ],
+          "coupe": "normal fit"
+        }
+      }
+    },
+    {
+      "id": "palestine-lettrage-death-metal-cyan-2372",
+      "nom": "PALESTINE — Lettrage Death Metal Cyan",
+      "productTypeId": "2372",
+      "produit": "T-shirt bio Blaster 2.0 coupe oversize Stanley/Stella Unisexe",
+      "produitEn": "Stanley/Stella Oversized Unisex Organic T-shirt Blaster 2.0",
+      "description": "PALESTINE en lettrage death metal blanc au liseré cyan glacé, cornes et dégoulinures. Streetwear sombre, culture et héritage, une identité qui ne s'excuse pas. Imprimé à la commande, zéro gaspillage.",
+      "prix": 39.99,
+      "images": [
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2372A2PA10945PT17X50Y49D361177056W28000H21681/views/1,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/palestine-en-lettrage-death-metal-blanc-au-lisere-cyan-glace-cornes-et-degoulinures-streetwear-sombre-culture-et-heritage-une-identite-qui-ne-sex.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T2372A2PA10945PT17X50Y49D361177056W28000H21681/views/1,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/palestine-en-lettrage-death-metal-blanc-au-lisere-cyan-glace-cornes-et-degoulinures-streetwear-sombre-culture-et-heritage-une-identite-qui-ne-sex.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2372A2PA10945PT17X50Y49D361177056W28000H21681/views/2,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/palestine-en-lettrage-death-metal-blanc-au-lisere-cyan-glace-cornes-et-degoulinures-streetwear-sombre-culture-et-heritage-une-identite-qui-ne-sex.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2372A2PA10945PT17X50Y49D361177056W28000H21681/views/3,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/palestine-en-lettrage-death-metal-blanc-au-lisere-cyan-glace-cornes-et-degoulinures-streetwear-sombre-culture-et-heritage-une-identite-qui-ne-sex.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2372A2PA10945PT17X50Y49D361177056W28000H21681/views/4,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/palestine-en-lettrage-death-metal-blanc-au-lisere-cyan-glace-cornes-et-degoulinures-streetwear-sombre-culture-et-heritage-une-identite-qui-ne-sex.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2372A2PA10945PT17X50Y49D361177056W28000H21681/views/13,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/palestine-en-lettrage-death-metal-blanc-au-lisere-cyan-glace-cornes-et-degoulinures-streetwear-sombre-culture-et-heritage-une-identite-qui-ne-sex.jpg"
+      ],
+      "url": "https://de3xofficiel.myspreadshop.fr/palestine+lettrage+death+metal+cyan-A6b241c6deedd245e019e04bd?sellable=3Le4lG9qqbsXvxgGYDQ4-2372-7&appearance=2",
+      "tailles": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "3XL"
+      ],
+      "couleurs": [
+        "noir"
+      ],
+      "fournisseur": "spreadshirt",
+      "matiere": {
+        "fr": {
+          "resume": "Unisexe bio T-shirt. Marque : Stanley/Stella",
+          "details": [
+            "La couleur « écru doux » a un effet chiné",
+            "Coupe oversize",
+            "À col rond",
+            "Manches amples",
+            "Tissu doux : 200 g/m²",
+            "Composition : 100 % coton bio",
+            "Marque : Stanley/Stella",
+            "Modèle : Blaster 2.0"
+          ],
+          "coupe": "taille normal"
+        },
+        "en": {
+          "resume": "Unisex Organic T-shirt. Brand: Stanley/Stella",
+          "details": [
+            "The color “soft ecru” has a heathered effect",
+            "Oversized fit",
+            "With round neck",
+            "Wide fit sleeves",
+            "Soft fabric: 200 g/m²",
+            "Material: 100% cotton (from organic production)",
+            "Brand: Stanley/Stella",
+            "Model: Blaster 2.0"
+          ],
+          "coupe": "normal fit"
+        }
+      }
+    },
+    {
+      "id": "palestine-lettrage-death-metal-cyan-2940",
+      "nom": "PALESTINE — Lettrage Death Metal Cyan",
+      "productTypeId": "2940",
+      "produit": "T-shirt Premium bio oversize Unisexe",
+      "produitEn": "Unisex Premium Oversized Organic T-Shirt",
+      "description": "PALESTINE en lettrage death metal blanc au liseré cyan glacé, cornes et dégoulinures. Streetwear sombre, culture et héritage, une identité qui ne s'excuse pas. Imprimé à la commande, zéro gaspillage.",
+      "prix": 45.99,
+      "images": [
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2940A1257PA8490PT17X55Y53D361177056W28000H21681/views/1,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/palestine-en-lettrage-death-metal-blanc-au-lisere-cyan-glace-cornes-et-degoulinures-streetwear-sombre-culture-et-heritage-une-identite-qui-ne-sex.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T2940A1257PA8490PT17X55Y53D361177056W28000H21681/views/1,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/palestine-en-lettrage-death-metal-blanc-au-lisere-cyan-glace-cornes-et-degoulinures-streetwear-sombre-culture-et-heritage-une-identite-qui-ne-sex.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2940A1257PA8490PT17X55Y53D361177056W28000H21681/views/2,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/palestine-en-lettrage-death-metal-blanc-au-lisere-cyan-glace-cornes-et-degoulinures-streetwear-sombre-culture-et-heritage-une-identite-qui-ne-sex.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2940A1257PA8490PT17X55Y53D361177056W28000H21681/views/3,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/palestine-en-lettrage-death-metal-blanc-au-lisere-cyan-glace-cornes-et-degoulinures-streetwear-sombre-culture-et-heritage-une-identite-qui-ne-sex.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2940A1257PA8490PT17X55Y53D361177056W28000H21681/views/4,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/palestine-en-lettrage-death-metal-blanc-au-lisere-cyan-glace-cornes-et-degoulinures-streetwear-sombre-culture-et-heritage-une-identite-qui-ne-sex.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2940A1257PA8490PT17X55Y53D361177056W28000H21681/views/13,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/palestine-en-lettrage-death-metal-blanc-au-lisere-cyan-glace-cornes-et-degoulinures-streetwear-sombre-culture-et-heritage-une-identite-qui-ne-sex.jpg"
+      ],
+      "url": "https://de3xofficiel.myspreadshop.fr/palestine+lettrage+death+metal+cyan-A6b241c6deedd245e019e04bd?sellable=3Le4lG9qqbsXvxgGYDQ4-2940-7&appearance=1257",
+      "tailles": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "3XL"
+      ],
+      "couleurs": [
+        "noir"
+      ],
+      "fournisseur": "spreadshirt",
+      "matiere": {
+        "fr": {
+          "resume": "T-shirt Oversize Unisexe, 100 % coton bio. Marque : SPREAD.",
+          "details": [
+            "T-shirt oversize à coupe large pour un look moderne",
+            "Coupe généreuse pour un confort maximal",
+            "Bande de propreté en jersey assortie",
+            "Couture double à l’ourlet et aux manches",
+            "Col élastique en maille côtelée 2x1",
+            "Étiquette en satin latérale",
+            "Étiquette indiquant la taille neutre",
+            "Tissu épais : 240 g/m²",
+            "Composition : 100 % coton bio",
+            "Marque : SPREAD"
+          ],
+          "coupe": "taille normal"
+        },
+        "en": {
+          "resume": "Oversized Unisex T-shirt made from 100% organic cotton. Brand: SPREAD.",
+          "details": [
+            "Wide-cut oversized T-shirt for a modern look",
+            "Generous fit for maximum comfort",
+            "Color-matched jersey neck tape",
+            "Double stitching on hem and sleeves",
+            "Elastic 2x1 rib knit collar",
+            "Satin label sewn in on the side",
+            "Neutral size label",
+            "Heavyweight fabric: 240 g/m²",
+            "Material: 100% organic cotton",
+            "Brand: SPREAD"
+          ],
+          "coupe": "normal fit"
+        }
+      }
+    },
+    {
+      "id": "palestine-lettrage-death-metal-cyan-2963",
+      "nom": "PALESTINE — Lettrage Death Metal Cyan",
+      "productTypeId": "2963",
+      "produit": "Sweat à capuche unisexe oversize épais SPREAD",
+      "produitEn": "Oversized Heavyweight Unisex Hoodie",
+      "description": "PALESTINE en lettrage death metal blanc au liseré cyan glacé, cornes et dégoulinures. Streetwear sombre, culture et héritage, une identité qui ne s'excuse pas. Imprimé à la commande, zéro gaspillage.",
+      "prix": 54.99,
+      "images": [
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X53Y10D361177056W27300H21139/views/1,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/palestine-en-lettrage-death-metal-blanc-au-lisere-cyan-glace-cornes-et-degoulinures-streetwear-sombre-culture-et-heritage-une-identite-qui-ne-sex.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T2963A1257PA9736PT17X53Y10D361177056W27300H21139/views/1,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/palestine-en-lettrage-death-metal-blanc-au-lisere-cyan-glace-cornes-et-degoulinures-streetwear-sombre-culture-et-heritage-une-identite-qui-ne-sex.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X53Y10D361177056W27300H21139/views/2,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/palestine-en-lettrage-death-metal-blanc-au-lisere-cyan-glace-cornes-et-degoulinures-streetwear-sombre-culture-et-heritage-une-identite-qui-ne-sex.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X53Y10D361177056W27300H21139/views/3,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/palestine-en-lettrage-death-metal-blanc-au-lisere-cyan-glace-cornes-et-degoulinures-streetwear-sombre-culture-et-heritage-une-identite-qui-ne-sex.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X53Y10D361177056W27300H21139/views/4,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/palestine-en-lettrage-death-metal-blanc-au-lisere-cyan-glace-cornes-et-degoulinures-streetwear-sombre-culture-et-heritage-une-identite-qui-ne-sex.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X53Y10D361177056W27300H21139/views/7,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/palestine-en-lettrage-death-metal-blanc-au-lisere-cyan-glace-cornes-et-degoulinures-streetwear-sombre-culture-et-heritage-une-identite-qui-ne-sex.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X53Y10D361177056W27300H21139/views/13,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/palestine-en-lettrage-death-metal-blanc-au-lisere-cyan-glace-cornes-et-degoulinures-streetwear-sombre-culture-et-heritage-une-identite-qui-ne-sex.jpg"
+      ],
+      "url": "https://de3xofficiel.myspreadshop.fr/palestine+lettrage+death+metal+cyan-A6b241c6deedd245e019e04bd?sellable=3Le4lG9qqbsXvxgGYDQ4-2963-22&appearance=1257",
+      "tailles": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "couleurs": [
+        "noir"
+      ],
+      "fournisseur": "spreadshirt",
+      "matiere": {
+        "fr": {
+          "resume": "Sweat à capuche unisexe oversize épais en 70 % coton et 30 % polyester. Marque : SPREAD.",
+          "details": [
+            "Coupe oversize pour un look moderne et décontracté",
+            "Design intemporel pour des styles variés",
+            "Qualité durable pour un confort au quotidien",
+            "Grammage lourd : 400 g/m²",
+            "Composition : 70 % coton, 30 % polyester",
+            "Marque : SPREAD"
+          ],
+          "coupe": "taille normal"
+        },
+        "en": {
+          "resume": "Unisex oversized heavyweight hoodie in 70% cotton and 30% polyester. Brand: SPREAD.",
+          "details": [
+            "Oversized fit for a modern and laid-back look",
+            "Timeless design for versatile styling",
+            "Durable quality for everyday comfort",
+            "Heavy fabric weight: 400 g/m²",
+            "Material: 70% cotton, 30% polyester",
+            "Brand: SPREAD"
+          ],
+          "coupe": "normal fit"
+        }
+      }
     }
   ]
 }

@@ -20,10 +20,14 @@
   <header class="entete">
     <a class="marque" href="#haut" aria-label="DE3X, retour en haut"><img src="images/logo-de3x.png" alt="DE3X" width="40" height="40"></a>
     <nav>
-      <a href="#collection-titre">Collection</a>
-      <a href="#modeles">Modèles</a>
-      <a href="#manifeste">Manifeste</a>
-      <a class="nav-boutique" href="https://de3xofficiel.myspreadshop.fr/" target="_blank" rel="noopener">Boutique</a>
+      <a href="#collection-titre" data-i18n="nav.collection">Collection</a>
+      <a href="#modeles" data-i18n="nav.modeles">Modèles</a>
+      <a href="#manifeste" data-i18n="nav.manifeste">Manifeste</a>
+      <div class="langues" role="group" aria-label="Langue du site" data-i18n-aria="lang.aria">
+        <button type="button" data-lang="fr" aria-pressed="true">FR</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <a class="nav-boutique" href="https://de3xofficiel.myspreadshop.fr/" target="_blank" rel="noopener" data-i18n="nav.boutique">Boutique</a>
     </nav>
   </header>
 
@@ -33,10 +37,18 @@
     <div class="hero-texte">
       <img class="logo-hero" src="images/logo-de3x.png" alt="DE3X" width="120" height="121">
       <h1>LA RUE PARLE.</h1>
-      <p>Des mots qui ont un sens.<br>Des vêtements qui prennent position.</p>
-      <a class="bouton" href="#collection-titre">Découvrir la collection</a>
+      <p><span data-i18n="hero.l1">Des mots qui ont un sens.</span><br><span data-i18n="hero.l2">Des vêtements qui prennent position.</span></p>
+      <a class="bouton" href="#collection-titre" data-i18n="hero.bouton">Découvrir la collection</a>
     </div>
     <div class="points" aria-hidden="true"><span class="actif"></span><span></span></div>
+  </section>
+
+  <section id="phares" class="phares">
+    <div class="entete-section">
+      <h2 data-i18n="phares.titre">Les incontournables</h2>
+      <p data-i18n="phares.texte">Les pièces phares DE3X, prêtes à commander.</p>
+    </div>
+    <div id="phares-grille" class="grille grille-phares"></div>
   </section>
 
   <div class="bandeau" aria-hidden="true">
@@ -48,17 +60,30 @@
 
   <main class="collection">
     <div class="entete-section">
-      <h2 id="collection-titre">La collection</h2>
-      <p>Hoodies &amp; tee-shirts. Paiement et livraison par Spreadshirt.</p>
+      <h2 id="collection-titre" data-i18n="collection.titre">La collection</h2>
+      <p data-i18n="collection.texte">Hoodies &amp; tee-shirts. Paiement et livraison par Spreadshirt.</p>
     </div>
-    <div id="collection" class="grille"></div>
-    <p class="secours" hidden>Retrouvez tous les articles sur <a href="https://de3xofficiel.myspreadshop.fr/" target="_blank" rel="noopener">la boutique officielle DE3X</a>.</p>
+    <div class="filtres" role="group" aria-label="Filtrer par catégorie" data-i18n-aria="filtres.aria"></div>
+    <div id="collection"></div>
+    <p class="secours" hidden><span data-i18n="secours.texte">Retrouvez tous les articles sur</span> <a href="https://de3xofficiel.myspreadshop.fr/" target="_blank" rel="noopener" data-i18n="secours.lien">la boutique officielle DE3X</a>.</p>
   </main>
+
+  <section id="fabrication" class="fabrication">
+    <div>
+      <p class="sur-titre" data-i18n="fabrication.sur">Fabrication</p>
+      <h2 data-i18n="fabrication.titre">Fabriqué à la demande</h2>
+    </div>
+    <ul>
+      <li data-i18n="fabrication.l1">Chaque pièce DE3X est imprimée par Spreadshirt après votre commande, dans votre taille.</li>
+      <li data-i18n="fabrication.l2">Pas de stock qui dort, pas d’invendus jetés : on ne produit que ce qui sera porté.</li>
+      <li data-i18n="fabrication.l3">Les délais et frais de livraison sont indiqués par Spreadshirt au moment du paiement.</li>
+    </ul>
+  </section>
 
   <section id="modeles" class="modeles">
     <div class="entete-section">
-      <h2>Les modèles</h2>
-      <p>Une identité qui ne s'excuse pas.</p>
+      <h2 data-i18n="modeles.titre">Les modèles</h2>
+      <p data-i18n="modeles.texte">Une identité qui ne s’excuse pas.</p>
     </div>
     <div class="galerie-modeles">
       <figure class="large"><img src="images/mannequins.jpg" alt="Cinq hommes en sweats DE3X : Alhamdoulillah, Gaza, Palestine, Palestine metal, Constantinople" loading="lazy"></figure>
@@ -69,9 +94,9 @@
 
   <section id="manifeste" class="manifeste">
     <div class="manifeste-texte">
-      <p class="sur-titre">Manifeste</p>
+      <p class="sur-titre" data-i18n="manifeste.sur">Manifeste</p>
       <h2>BEFORE THE NOISE.</h2>
-      <p>Des mots qui ont un sens.<br>Des vêtements qui prennent position.<br>Une identité qui ne s'excuse pas.</p>
+      <p><span data-i18n="hero.l1">Des mots qui ont un sens.</span><br><span data-i18n="hero.l2">Des vêtements qui prennent position.</span><br><span data-i18n="manifeste.l3">Une identité qui ne s’excuse pas.</span></p>
       <p class="fort">L'ÉVEIL EST TERMINÉ.</p>
     </div>
     <figure class="coeur"><img src="images/coeur-keffieh.jpg" alt="Cœur dessiné enveloppé d'un keffieh" loading="lazy"></figure>
@@ -87,7 +112,7 @@
     <img src="images/imprime-gros-plan.jpg" alt="Gros plan d'un imprimé DE3X sur un sweat noir" loading="lazy">
     <div>
       <h2>LA RUE PARLE.</h2>
-      <a class="bouton" href="#collection-titre">Voir la collection</a>
+      <a class="bouton" href="#collection-titre" data-i18n="detail.bouton">Voir la collection</a>
     </div>
   </section>
 
@@ -97,14 +122,14 @@
     <ul>
       <li><a href="mailto:de3xofficiel@gmail.com">de3xofficiel@gmail.com</a></li>
       <li><a href="https://www.instagram.com/dexwearz/" target="_blank" rel="noopener">Instagram @dexwearz</a></li>
-      <li><a href="https://de3xofficiel.myspreadshop.fr/" target="_blank" rel="noopener">Boutique Spreadshirt</a></li>
+      <li><a href="https://de3xofficiel.myspreadshop.fr/" target="_blank" rel="noopener" data-i18n="pied.boutique">Boutique Spreadshirt</a></li>
     </ul>
-    <p class="petit">Paiement, impression et livraison sécurisés par Spreadshirt. © DE3X</p>
+    <p class="petit" data-i18n="pied.petit">Paiement, impression et livraison sécurisés par Spreadshirt. © DE3X</p>
   </footer>
 
   <dialog id="fiche" aria-labelledby="fiche-nom">
     <div class="fiche-contenu">
-      <button class="fermer" type="button" aria-label="Fermer">×</button>
+      <button class="fermer" type="button" aria-label="Fermer" data-i18n-aria="fiche.fermer">×</button>
       <div class="galerie">
         <div class="image-principale"><img id="fiche-image" alt=""></div>
         <div class="vignettes" id="fiche-vignettes"></div>
