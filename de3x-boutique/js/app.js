@@ -1,5 +1,5 @@
 import { aVenir } from './a-venir.js';
-import { formatPrice, orderLink, mergeCatalog, categorie, CATEGORIES, phares } from './catalog.js';
+import { formatPrice, orderLink, mergeCatalog, categorie, CATEGORIES, phares, avecHoodie } from './catalog.js';
 import { t, langue, brancherBascule } from './i18n.js';
 
 const $ = (sel, root = document) => root.querySelector(sel);
@@ -25,7 +25,7 @@ const lienExterne = (href, cls, text) => {
   a.rel = 'noopener';
   return a;
 };
-const produitDe = p => (langue() === 'en' && p.produitEn) || p.produit || '';
+const produitDe = p => avecHoodie((langue() === 'en' && p.produitEn) || p.produit);
 
 /* ---------- Bannière : alternance des deux visuels du trône ---------- */
 const slides = [...document.querySelectorAll('.hero .slide')];
@@ -108,7 +108,7 @@ function dessinerFiltres() {
   tout.type = 'button';
   tout.dataset.cat = 'tout';
   const boutons = [tout, ...CATEGORIES.map(c => {
-    const b = el('button', 'filtre', c.titre.replace('DE3X __ ', ''));
+    const b = el('button', 'filtre', c.titre.replace('DE3X — ', ''));
     b.type = 'button';
     b.dataset.cat = c.id;
     return b;
@@ -155,10 +155,10 @@ function blocMatiere(p) {
   const bloc = el('div', 'matiere');
   bloc.append(el('p', 'options-titre', t('fiche.matiere')));
   if (extra) bloc.append(el('p', 'fort', extra));
-  if (m?.resume) bloc.append(el('p', null, m.resume));
+  if (m?.resume) bloc.append(el('p', null, avecHoodie(m.resume)));
   if (m?.details?.length) {
     const ul = el('ul');
-    for (const d of m.details) ul.append(el('li', null, d));
+    for (const d of m.details) ul.append(el('li', null, avecHoodie(d)));
     bloc.append(ul);
   }
   if (m?.coupe) bloc.append(el('p', null, `${t('fiche.coupe')} ${m.coupe}`));
@@ -180,7 +180,7 @@ function ouvrir(p) {
   }) : []));
   $('#fiche-produit').textContent = produitDe(p);
   $('#fiche-nom').textContent = p.nom;
-  $('#fiche-description').textContent = p.description;
+  $('#fiche-description').textContent = avecHoodie(p.description);
   const lien = orderLink(p);
   $('#fiche-prix').textContent = lien ? formatPrice(p.prix, langue()) : '';
   const opts = [];

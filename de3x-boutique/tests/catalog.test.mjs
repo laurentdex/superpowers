@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { aVenir } from '../js/a-venir.js';
 import {
-  formatPrice, validateProduct, orderLink, mergeCatalog, categorie, CATEGORIES, phares, PHARES,
+  formatPrice, validateProduct, orderLink, mergeCatalog, categorie, CATEGORIES, phares, PHARES, avecHoodie,
 } from '../js/catalog.js';
 
 const SHOP = 'https://de3xofficiel.myspreadshop.fr/';
@@ -22,6 +22,14 @@ test('formatPrice en euros, selon la langue', () => {
   assert.match(formatPrice(54.99), /^54,99\s€$/u);
   assert.match(formatPrice(54.99, 'fr'), /^54,99\s€$/u);
   assert.match(formatPrice(54.99, 'en'), /^€54\.99$/u);
+});
+
+test('avecHoodie : « Hoodie (sweat à capuche) », casse gardée, jamais doublé', () => {
+  assert.equal(avecHoodie('Sweat à capuche unisexe'), 'Hoodie (sweat à capuche) unisexe');
+  assert.equal(avecHoodie('Notre sweat à capuche Premium'), 'Notre hoodie (sweat à capuche) Premium');
+  assert.equal(avecHoodie('Hoodie (sweat à capuche) unisexe'), 'Hoodie (sweat à capuche) unisexe');
+  assert.equal(avecHoodie('Sweat unisexe oversize'), 'Sweat unisexe oversize');
+  assert.equal(avecHoodie(undefined), '');
 });
 
 test('orderLink refuse null et les domaines étrangers', () => {
@@ -57,10 +65,10 @@ test('mergeCatalog cache un article à venir dès qu’il est en boutique (accen
   assert.ok(mergeCatalog([], aVenir).some(p => p.id === 'palestine-gothique'));
 });
 
-test('5 catégories, dans l’ordre, titres DE3X __', () => {
+test('5 catégories, dans l’ordre, titres DE3X —', () => {
   assert.deepEqual(CATEGORIES.map(c => c.id), ['resistance', 'faith', 'heritage', 'core', 'underground']);
   assert.deepEqual(CATEGORIES.map(c => c.titre),
-    ['DE3X __ RESISTANCE', 'DE3X __ FAITH', 'DE3X __ HERITAGE', 'DE3X __ CORE', 'DE3X __ UNDERGROUND']);
+    ['DE3X — RESISTANCE', 'DE3X — FAITH', 'DE3X — HERITAGE', 'DE3X — CORE', 'DE3X — UNDERGROUND']);
 });
 
 test('categorie classe par mot du nom', () => {
@@ -74,20 +82,25 @@ test('categorie classe par mot du nom', () => {
   for (const [nom, cat] of Object.entries(cas)) assert.equal(categorie(nom), cat, nom);
 });
 
-test('phares : 4 articles publiés, noms distincts, ordre des mots-clés', () => {
-  assert.equal(PHARES[0], 'palestine pinceau rouge');
-  const ps = phares(boutique);
-  assert.equal(ps.length, 4);
-  assert.deepEqual(ps.map(p => p.nom), [
-    'PALESTINE — Pinceau Rouge', 'Alhamdoulillah — Gothique Blanc', 'OTTOMAN EMPIRE — Épines', 'CONSTANTINOPLE 1453 — Ronces',
-  ]);
+test('phares : les 6 articles choisis, dans l’ordre, en sweat à capuche même si le t-shirt vient avant', () => {
+  const noms = [
+    'PALESTINE — Pinceau Rouge', 'Palestine — Lettrage Gothique', 'PALESTINE — Lettrage Death Metal Cyan',
+    'GAZA — Pinceau Rouge', 'IN ALLAH WE TRUST — Lettrage Noir', 'ALLAH THE GREATEST — Noir | DE3X FAITH',
+  ];
+  assert.equal(PHARES.length, 6);
+  const catalogue = [...boutique, ...[...noms].reverse().flatMap(nom => [
+    art(nom, { id: `${nom}-tee`, productTypeId: '2372' }), art(nom, { id: `${nom}-sweat`, productTypeId: '2963' }),
+  ])];
+  const ps = phares(catalogue);
+  assert.deepEqual(ps.map(p => p.nom), noms);
+  assert.ok(ps.every(p => p.productTypeId === '2963'), ps.map(p => p.id).join());
   assert.ok(ps.every(p => orderLink(p)));
 });
 
 test('phares complète avec les premiers publiés, sans doublon ni article à venir', () => {
   const ps = phares([...aVenir, ...boutique], ['introuvable']);
-  assert.equal(ps.length, 4);
-  assert.equal(new Set(ps.map(p => p.nom)).size, 4);
+  assert.equal(ps.length, 6);
+  assert.equal(new Set(ps.map(p => p.nom)).size, 6);
   assert.ok(ps.every(p => orderLink(p)));
   assert.equal(ps[0].nom, 'IN ALLAH WE TRUST — Lettrage Noir');
   assert.deepEqual(phares([]), []);

@@ -108,7 +108,7 @@ h1, h2, h3 { font-family: var(--titre); font-weight: 400; letter-spacing: .5px; 
 
 /* ---------- Les incontournables ---------- */
 .phares { padding: clamp(48px, 7vw, 96px) var(--marge) clamp(40px, 6vw, 72px); max-width: 1400px; margin: 0 auto; }
-.grille-phares { grid-template-columns: repeat(4, 1fr); }
+.grille-phares { grid-template-columns: repeat(3, 1fr); }
 @media (max-width: 1000px) { .grille-phares { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 560px) { .grille-phares { grid-template-columns: 1fr; } }
 

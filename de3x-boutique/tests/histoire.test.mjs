@@ -80,9 +80,16 @@ test('page Histoire : téléphone 375px sans défilement horizontal', async () =
   await page.close();
 });
 
-test('page Histoire non liée dans le menu de l’accueil (en attente de relecture)', async () => {
+test('page Histoire dans le menu (accueil et Histoire) et en bas de page', async () => {
   const page = await browser.newPage();
   await page.goto(URL);
-  assert.equal(await page.locator('.entete a[href*="histoire"]').count(), 0);
+  assert.equal(await page.locator('.entete nav a[href="histoire.html"]').innerText(), 'HISTOIRE');
+  assert.equal(await page.locator('footer a[href="histoire.html"]').count(), 1);
+  await page.click('.langues [data-lang="en"]');
+  assert.equal(await page.locator('.entete nav a[href="histoire.html"]').innerText(), 'STORY');
+  await page.click('.langues [data-lang="fr"]');
+  await page.click('.entete nav a[href="histoire.html"]');
+  await page.waitForSelector('.bloc-histoire');
+  assert.equal(await page.locator('.entete nav a[href="histoire.html"]').getAttribute('aria-current'), 'page');
   await page.close();
 });

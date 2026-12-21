@@ -18,6 +18,12 @@ export function validateProduct(p) {
   return problems;
 }
 
+// « Sweat à capuche » (texte Spreadshirt) devient « Hoodie (sweat à capuche) » à l'affichage.
+export function avecHoodie(texte) {
+  return (texte || '').replace(/(hoodie \()?(s)weat à capuche/gi,
+    (tout, deja, s) => (deja ? tout : `${s === 'S' ? 'H' : 'h'}oodie (sweat à capuche)`));
+}
+
 export function orderLink(p) {
   return typeof p.url === 'string' && p.url.startsWith(SHOP) ? p.url : null;
 }
@@ -31,11 +37,11 @@ export function mergeCatalog(synced, aVenir) {
 
 // ---- Les 5 catégories DE3X : classement automatique par mot du nom ----
 export const CATEGORIES = [
-  { id: 'resistance', titre: 'DE3X __ RESISTANCE', mots: ['palestine', 'gaza', 'keffieh', 'coeur'] },
-  { id: 'faith', titre: 'DE3X __ FAITH', mots: ['alhamdoulillah', 'allah'] },
-  { id: 'heritage', titre: 'DE3X __ HERITAGE', mots: ['constantinople', 'ottoman', 'barbarossa', 'salah'] },
-  { id: 'core', titre: 'DE3X __ CORE', mots: ['de3x', 'kouffik'] },
-  { id: 'underground', titre: 'DE3X __ UNDERGROUND', mots: [] },
+  { id: 'resistance', titre: 'DE3X — RESISTANCE', mots: ['palestine', 'gaza', 'keffieh', 'coeur'] },
+  { id: 'faith', titre: 'DE3X — FAITH', mots: ['alhamdoulillah', 'allah'] },
+  { id: 'heritage', titre: 'DE3X — HERITAGE', mots: ['constantinople', 'ottoman', 'barbarossa', 'salah'] },
+  { id: 'core', titre: 'DE3X — CORE', mots: ['de3x', 'kouffik'] },
+  { id: 'underground', titre: 'DE3X — UNDERGROUND', mots: [] },
 ];
 
 const mots = s => normalize(s.replace(/œ/gi, 'oe')).split(' ');
@@ -45,15 +51,27 @@ export function categorie(nom) {
   return (CATEGORIES.find(c => c.mots.some(w => m.has(w))) || CATEGORIES.at(-1)).id;
 }
 
-// ---- Produits phares : mots-clés du nom, dans l'ordre (une ligne à changer) ----
-export const PHARES = ['palestine pinceau rouge', 'alhamdoulillah', 'ottoman empire epines', 'constantinople 1453 ronces'];
+// ---- Produits phares : mots-clés du nom, dans l'ordre (une ligne par produit) ----
+export const PHARES = [
+  'palestine pinceau rouge',
+  'palestine lettrage gothique',
+  'palestine lettrage death metal cyan',
+  'gaza pinceau rouge',
+  'in allah we trust lettrage noir',
+  'allah the greatest noir',
+];
+// Un même design existe en t-shirt et en sweat : on montre d'abord le sweat à capuche oversize.
+const SWEAT_CAPUCHE = '2963';
 
-export function phares(produits, motcles = PHARES, n = 4) {
+export function phares(produits, motcles = PHARES, n = PHARES.length) {
   const publies = produits.filter(p => orderLink(p));
   const choisis = [];
   const noms = new Set();
   const prendre = p => { if (p && !noms.has(p.nom) && choisis.length < n) { noms.add(p.nom); choisis.push(p); } };
-  for (const m of motcles) prendre(publies.find(p => !noms.has(p.nom) && normalize(p.nom).includes(normalize(m))));
+  for (const m of motcles) {
+    const trouves = publies.filter(p => !noms.has(p.nom) && normalize(p.nom).includes(normalize(m)));
+    prendre(trouves.find(p => String(p.productTypeId) === SWEAT_CAPUCHE) || trouves[0]);
+  }
   for (const p of publies) prendre(p);
   return choisis;
 }

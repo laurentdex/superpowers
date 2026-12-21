@@ -18,7 +18,7 @@ const art = (nom, extra = {}) => ({
   tailles: ['S', 'M', 'L', 'XL', 'XXL'], couleurs: ['noir'], fournisseur: 'spreadshirt', ...extra,
 });
 const MATIERE = {
-  fr: { resume: 'Sweat oversize épais.', details: ['100 % coton bio'], coupe: 'coupe oversize' },
+  fr: { resume: 'Sweat à capuche oversize épais.', details: ['100 % coton bio'], coupe: 'coupe oversize' },
   en: { resume: 'Heavy oversize hoodie.', details: ['100% organic cotton'], coupe: 'oversize fit' },
 };
 const catalogue = [
@@ -50,12 +50,12 @@ async function open(opts = {}, setup, chemin = '') {
 }
 const carte = id => `#collection .card[data-id="${id}"]`;
 
-test('les incontournables : 4 produits publiés avec prix et bouton ACHETER', async () => {
+test('les incontournables : 6 produits publiés avec prix et bouton ACHETER', async () => {
   const page = await open();
   const cartes = page.locator('#phares .card');
-  assert.equal(await cartes.count(), 4);
+  assert.equal(await cartes.count(), 6);
   assert.equal(await cartes.first().getAttribute('data-id'), publie.id);
-  for (let i = 0; i < 4; i++) {
+  for (let i = 0; i < 6; i++) {
     const c = cartes.nth(i);
     assert.match(await c.locator('.prix').innerText(), /54,99\s€/u);
     const a = c.locator('a.acheter');
@@ -81,7 +81,7 @@ test('5 catégories DE3X, UNDERGROUND vide annoncé', async () => {
   const page = await open();
   const titres = await page.locator('#collection .groupe h3').allInnerTexts();
   assert.deepEqual(titres.map(t => t.trim()),
-    ['DE3X __ RESISTANCE', 'DE3X __ FAITH', 'DE3X __ HERITAGE', 'DE3X __ CORE', 'DE3X __ UNDERGROUND']);
+    ['DE3X — RESISTANCE', 'DE3X — FAITH', 'DE3X — HERITAGE', 'DE3X — CORE', 'DE3X — UNDERGROUND']);
   for (const p of tous) {
     assert.equal(await page.locator(carte(p.id)).evaluate(c => c.closest('.groupe').dataset.cat), categorie(p.nom), p.nom);
   }
@@ -151,6 +151,16 @@ test('fiche en anglais : type de vêtement et matière en anglais', async () => 
   assert.match(m, /Weight: 350 g\/m²/);
   assert.match(m, /100% organic cotton/);
   assert.match(await page.locator('#fiche .commander').innerText(), /order on spreadshirt/i);
+  await page.close();
+});
+
+test('hoodie (sweat à capuche) sur les cartes et dans la fiche', async () => {
+  const page = await open();
+  const attendu = 'Hoodie (sweat à capuche) unisexe oversize épais SPREAD';
+  assert.equal(await page.locator(`${carte(publie.id)} .produit`).textContent(), attendu);
+  await page.click(`${carte(publie.id)} .voir`);
+  assert.equal(await page.locator('#fiche-produit').textContent(), attendu);
+  assert.match(await page.locator('#fiche .matiere').textContent(), /Hoodie \(sweat à capuche\) oversize épais/);
   await page.close();
 });
 

@@ -1,5 +1,5 @@
 // Textes du site en français et en anglais + bouton FR | EN.
-// Jamais traduits : « LA RUE PARLE. », les noms des designs, les titres « DE3X __ … »,
+// Jamais traduits : « LA RUE PARLE. », les noms des designs, les titres « DE3X — … »,
 // et les slogans de marque (BEFORE THE NOISE., L'ÉVEIL EST TERMINÉ., la ligne STREETWEAR · CULTURE …).
 export const TEXTES = {
   fr: {
