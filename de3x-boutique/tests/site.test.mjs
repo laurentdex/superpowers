@@ -215,6 +215,56 @@ test('téléphone 375px : pas de défilement horizontal, × et FR|EN accessibles
   await page.close();
 });
 
+for (const largeur of [320, 360, 390]) {
+  test(`téléphone ${largeur}px : menu complet visible, 2 articles par ligne, rien ne dépasse`, async () => {
+    const page = await open({ viewport: { width: largeur, height: 780 } });
+    assert.ok(await page.evaluate(() => document.documentElement.scrollWidth) <= largeur, 'défilement horizontal');
+    const zones = [];
+    for (const sel of ['a[href="#collection-titre"]', 'a[href="#modeles"]', 'a[href="#manifeste"]', 'a[href="histoire.html"]',
+      'a.nav-instagram', '.langues', 'a.nav-boutique', '.marque']) {
+      const b = await page.locator(`.entete ${sel}`).boundingBox();
+      assert.ok(b && b.width > 0 && b.x >= 0 && b.x + b.width <= largeur && b.y >= 0, `${sel} visible`);
+      zones.push([sel, b]);
+    }
+    for (let i = 0; i < zones.length; i++) for (let j = i + 1; j < zones.length; j++) {
+      const [na, a] = zones[i], [nb, b] = zones[j];
+      const chevauche = a.x < b.x + b.width && b.x < a.x + a.width && a.y < b.y + b.height && b.y < a.y + a.height;
+      assert.ok(!chevauche, `${na} chevauche ${nb}`);
+    }
+    for (const grille of ['#phares-grille', '#collection .grille']) {
+      const xs = await page.locator(`${grille} > .card`).evaluateAll(cs => cs.slice(0, 4).map(c => Math.round(c.getBoundingClientRect().left)));
+      assert.equal(new Set(xs).size, 2, `${grille} : 2 colonnes (${xs})`);
+    }
+    for (const sel of ['#phares-grille .card .acheter', '#phares-grille .card .prix', '#phares-grille .card .nom']) {
+      const ok = await page.locator(sel).first().evaluate(e => { const r = e.getBoundingClientRect(), c = e.closest('.card').getBoundingClientRect();
+        return r.width > 0 && r.left >= c.left - 1 && r.right <= c.right + 1 && e.scrollWidth <= e.clientWidth + 1; });
+      assert.ok(ok, `${sel} tient dans la carte`);
+    }
+    // Un clic dans le menu amène la section sous l’en-tête, sans la cacher.
+    await page.locator('.entete a[href="#manifeste"]').click();
+    await page.waitForTimeout(900);
+    const haut = await page.evaluate(() => document.querySelector('.entete').getBoundingClientRect().bottom);
+    const sec = await page.evaluate(() => document.getElementById('manifeste').getBoundingClientRect().top);
+    assert.ok(sec >= haut - 2, `section cachée sous l’en-tête (${sec} < ${haut})`);
+    await page.close();
+  });
+}
+
+test('page Histoire sur téléphone 360px : menu complet visible, titre non caché', async () => {
+  const page = await browser.newPage({ viewport: { width: 360, height: 780 } });
+  await page.route('**/data/products.json', r => r.fulfill({ json: { products: [] } }));
+  await page.goto(URL + 'histoire.html');
+  await page.waitForSelector('.bloc-histoire');
+  assert.ok(await page.evaluate(() => document.documentElement.scrollWidth) <= 360);
+  for (const sel of ['a[href="index.html#collection-titre"]', 'a[href="index.html#manifeste"]', 'a[href="histoire.html"]']) {
+    assert.ok(await page.locator(`.entete ${sel}`).isVisible(), sel);
+  }
+  const haut = await page.evaluate(() => document.querySelector('.entete').getBoundingClientRect().bottom);
+  const h1 = await page.evaluate(() => document.querySelector('h1').getBoundingClientRect().top);
+  assert.ok(h1 >= haut, `titre caché (${h1} < ${haut})`);
+  await page.close();
+});
+
 test('images bloquées : cartes de la collection de taille égale', async () => {
   const page = await open({}, p => p.route('**/images/trone.jpg', r => r.abort()));
   const hs = await page.locator('#collection .card').evaluateAll(cs => cs.map(c => Math.round(c.getBoundingClientRect().height)));
