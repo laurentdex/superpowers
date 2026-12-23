@@ -1,6 +1,7 @@
 import { aVenir } from './a-venir.js';
 import { formatPrice, orderLink, mergeCatalog, categorie, CATEGORIES, phares, avecHoodie } from './catalog.js';
 import { t, langue, brancherBascule } from './i18n.js';
+import { creerSlider } from './slider3d.js';
 
 const $ = (sel, root = document) => root.querySelector(sel);
 // Photo indisponible (ex. design encore en vérification chez Spreadshirt) : logo DE3X à la place.
@@ -214,8 +215,9 @@ const synced = Array.isArray(data?.products) ? data.products : [];
 complements = await chargerJson('data/complements.json', {}) || {};
 const articles = mergeCatalog(synced, aVenir);
 
+const slider = creerSlider($('#phares .s3d'));
 function dessiner() {
-  $('#phares-grille').replaceChildren(...phares(synced).map(carte));
+  slider.maj(phares(synced).map(carte));
   $('#phares').hidden = !synced.length;
   dessinerFiltres();
   dessinerCollection(articles);

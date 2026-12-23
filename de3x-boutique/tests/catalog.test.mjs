@@ -82,13 +82,14 @@ test('categorie classe par mot du nom', () => {
   for (const [nom, cat] of Object.entries(cas)) assert.equal(categorie(nom), cat, nom);
 });
 
-test('phares : les 6 articles choisis, dans l’ordre, en sweat à capuche même si le t-shirt vient avant', () => {
+test('phares : les 8 articles choisis, dans l’ordre, en sweat à capuche même si le t-shirt vient avant', () => {
   const noms = [
-    'PALESTINE — Pinceau Rouge', 'Palestine — Lettrage Gothique', 'PALESTINE — Lettrage Death Metal Cyan',
+    'PALESTINE — Pinceau Rouge', 'PALESTINE — Lettrage Gothique Noir', 'PALESTINE — Lettrage Death Metal Cyan',
     'GAZA — Pinceau Rouge', 'IN ALLAH WE TRUST — Lettrage Noir', 'ALLAH THE GREATEST — Noir | DE3X FAITH',
+    'ALHAMDOULILLAH — gothique blanc', 'CONSTANTINOPLE 1453 — Nouveau',
   ];
-  assert.equal(PHARES.length, 6);
-  const catalogue = [...boutique, ...[...noms].reverse().flatMap(nom => [
+  assert.equal(PHARES.length, 8);
+  const catalogue = [art('PALESTINE — lettrage gothique', { id: 'leurre' }), ...boutique, ...[...noms].reverse().flatMap(nom => [
     art(nom, { id: `${nom}-tee`, productTypeId: '2372' }), art(nom, { id: `${nom}-sweat`, productTypeId: '2963' }),
   ])];
   const ps = phares(catalogue);
@@ -99,8 +100,8 @@ test('phares : les 6 articles choisis, dans l’ordre, en sweat à capuche même
 
 test('phares complète avec les premiers publiés, sans doublon ni article à venir', () => {
   const ps = phares([...aVenir, ...boutique], ['introuvable']);
-  assert.equal(ps.length, 6);
-  assert.equal(new Set(ps.map(p => p.nom)).size, 6);
+  assert.equal(ps.length, Math.min(8, new Set(boutique.filter(p => orderLink(p)).map(p => p.nom)).size));
+  assert.equal(new Set(ps.map(p => p.nom)).size, ps.length);
   assert.ok(ps.every(p => orderLink(p)));
   assert.equal(ps[0].nom, 'IN ALLAH WE TRUST — Lettrage Noir');
   assert.deepEqual(phares([]), []);

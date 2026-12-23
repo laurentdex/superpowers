@@ -1,5 +1,5 @@
 // Textes du site en français et en anglais + bouton FR | EN.
-// Jamais traduits : « LA RUE PARLE. », les noms des designs, les titres « DE3X — … »,
+// Jamais traduits : le slogan « STREET TALK », les noms des designs, les titres « DE3X — … »,
 // et les slogans de marque (BEFORE THE NOISE., L'ÉVEIL EST TERMINÉ., la ligne STREETWEAR · CULTURE …).
 export const TEXTES = {
   fr: {
@@ -9,6 +9,8 @@ export const TEXTES = {
     'hero.l1': 'Des mots qui ont un sens.', 'hero.l2': 'Des vêtements qui prennent position.',
     'hero.bouton': 'Découvrir la collection',
     'phares.titre': 'Les incontournables', 'phares.texte': 'Les pièces phares DE3X, prêtes à commander.',
+    'phares.slider': 'Carrousel des incontournables', 'phares.prec': 'Pièce précédente', 'phares.suiv': 'Pièce suivante',
+    'phares.aller': 'Voir la pièce {n} : {nom}', 'phares.statut': '{nom}, pièce {n} sur {total}',
     'collection.titre': 'La collection', 'collection.texte': 'Hoodies & tee-shirts. Paiement et livraison par Spreadshirt.',
     'filtres.aria': 'Filtrer par catégorie', 'filtres.tout': 'Tout',
     'bientot': 'Bientôt disponible', 'categorie.vide': 'De nouvelles pièces arrivent bientôt.',
@@ -39,6 +41,8 @@ export const TEXTES = {
     'hero.l1': 'Words that mean something.', 'hero.l2': 'Clothes that take a stand.',
     'hero.bouton': 'Discover the collection',
     'phares.titre': 'The essentials', 'phares.texte': 'DE3X signature pieces, ready to order.',
+    'phares.slider': 'Essentials carousel', 'phares.prec': 'Previous piece', 'phares.suiv': 'Next piece',
+    'phares.aller': 'Show piece {n}: {nom}', 'phares.statut': '{nom}, piece {n} of {total}',
     'collection.titre': 'The collection', 'collection.texte': 'Hoodies & tees. Payment and delivery by Spreadshirt.',
     'filtres.aria': 'Filter by category', 'filtres.tout': 'All',
     'bientot': 'Coming soon', 'categorie.vide': 'New pieces are on their way.',

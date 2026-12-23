@@ -58,7 +58,7 @@ export const BLOCS = [
   {
     id: 'de3x', cat: 'core', motcle: 'de3x', image: 'images/logo-de3x.png',
     titre: { fr: 'DE3X', en: 'DE3X' },
-    fr: 'DE3X, c’est le cœur de la marque : streetwear, culture, héritage, identité. Des mots qui ont un sens. Des vêtements qui prennent position. Une identité qui ne s’excuse pas. Chaque pièce raconte une histoire, et chaque histoire mérite d’être portée. Ici, la rue parle, et on l’écoute.',
-    en: 'DE3X is the heart of the brand: streetwear, culture, heritage, identity. Words that mean something. Clothes that take a stand. An identity that makes no apology. Every piece tells a story, and every story deserves to be worn. Here, LA RUE PARLE. And we listen.',
+    fr: 'DE3X, c’est le cœur de la marque : streetwear, culture, héritage, identité. Des mots qui ont un sens. Des vêtements qui prennent position. Une identité qui ne s’excuse pas. Chaque pièce raconte une histoire, et chaque histoire mérite d’être portée. Ici, c’est STREET TALK : la rue parle, et on l’écoute.',
+    en: 'DE3X is the heart of the brand: streetwear, culture, heritage, identity. Words that mean something. Clothes that take a stand. An identity that makes no apology. Every piece tells a story, and every story deserves to be worn. Here, it’s STREET TALK. And we listen.',
   },
 ];

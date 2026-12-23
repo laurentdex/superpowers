@@ -50,21 +50,133 @@ async function open(opts = {}, setup, chemin = '') {
 }
 const carte = id => `#collection .card[data-id="${id}"]`;
 
-test('les incontournables : 6 produits publiés avec prix et bouton ACHETER', async () => {
-  const page = await open();
-  const cartes = page.locator('#phares .card');
-  assert.equal(await cartes.count(), 6);
-  assert.equal(await cartes.first().getAttribute('data-id'), publie.id);
-  for (let i = 0; i < 6; i++) {
+// Les 8 incontournables, dans l’ordre voulu (avec des leurres : t-shirt listé avant, nom voisin).
+const HUIT = [
+  'PALESTINE — Pinceau Rouge', 'PALESTINE — Lettrage Gothique Noir', 'PALESTINE — Lettrage Death Metal Cyan',
+  'GAZA — Pinceau Rouge', 'IN ALLAH WE TRUST — Lettrage Noir', 'ALLAH THE GREATEST — Noir | DE3X FAITH',
+  'ALHAMDOULILLAH — gothique blanc', 'CONSTANTINOPLE 1453 — Nouveau',
+];
+const catalogueHuit = [
+  art('PALESTINE — lettrage gothique'), art('ALLAH THE GREATEST — Blanc | DE3X FAITH'),
+  ...HUIT.map(n => art(n, { id: art(n).id + '-tee', productTypeId: '2372', prix: 39.99 })),
+  ...[...HUIT].reverse().map(n => art(n)),
+  art('OTTOMAN EMPIRE — Épines'),
+];
+const openHuit = (opts = {}) => open(opts, p => p.route('**/data/products.json', r => r.fulfill({ json: { products: catalogueHuit } })));
+const centre = page => page.locator('#phares .s3d-piste > .card.centre');
+const nomCentre = async page => (await centre(page).locator('.nom').textContent()).trim();
+const attendreCentre = (page, nom) => page.waitForFunction(n => document.querySelector('#phares .card.centre .nom')?.textContent.trim() === n, nom);
+
+test('incontournables : slider 3D avec les 8 hoodies dans l’ordre, 54,99 € et ACHETER vers Spreadshirt', async () => {
+  const page = await openHuit();
+  const cartes = page.locator('#phares .s3d-piste > .card');
+  assert.deepEqual(await cartes.locator('.nom').allTextContents(), HUIT);
+  for (let i = 0; i < 8; i++) {
     const c = cartes.nth(i);
-    assert.match(await c.locator('.prix').innerText(), /54,99\s€/u);
-    const a = c.locator('a.acheter');
+    assert.match(await c.locator('.prix').textContent(), /54,99\s€/u);
     const id = await c.getAttribute('data-id');
-    assert.equal(await a.getAttribute('href'), catalogue.find(x => x.id === id).url);
+    assert.equal(id, art(HUIT[i]).id, 'sweat à capuche, pas le t-shirt');
+    const a = c.locator('a.acheter');
+    assert.equal(await a.getAttribute('href'), art(HUIT[i]).url);
     assert.equal(await a.getAttribute('target'), '_blank');
     assert.match(await a.getAttribute('rel'), /noopener/);
   }
-  assert.equal(await page.locator('#phares a.acheter').first().getAttribute('href'), publie.url);
+  assert.equal(await page.locator('#phares h2').textContent(), 'Les incontournables');
+  assert.equal(await page.locator('#phares .entete-section p').textContent(), 'Les pièces phares DE3X, prêtes à commander.');
+  await page.close();
+});
+
+for (const [nom, vp] of [['ordinateur', { width: 1280, height: 860 }], ['téléphone', { width: 360, height: 780 }]]) {
+  test(`slider (${nom}) : flèches en boucle, les 8 liens ACHETER au centre, pas de défilement automatique`, async () => {
+    const page = await openHuit({ viewport: vp });
+    assert.equal(await nomCentre(page), HUIT[0]);
+    await page.waitForTimeout(1500);
+    assert.equal(await nomCentre(page), HUIT[0], 'défilement automatique');
+    for (let i = 1; i <= 8; i++) {
+      await page.locator('#phares .s3d-suiv').click();
+      await attendreCentre(page, HUIT[i % 8]);
+      const a = centre(page).locator('a.acheter');
+      assert.equal(await a.getAttribute('href'), art(HUIT[i % 8]).url);
+      assert.ok(await a.isVisible());
+    }
+    await page.locator('#phares .s3d-prec').click();
+    await attendreCentre(page, HUIT[7]);
+    assert.ok(await page.evaluate(() => document.documentElement.scrollWidth) <= vp.width, 'défilement horizontal');
+    // Voisines visibles en partie, plus petites, derrière la carte centrale.
+    await page.waitForTimeout(900); // fin de l’animation
+    const c = await centre(page).boundingBox();
+    const voisine = page.locator('#phares .s3d-piste > .card[data-pos="1"]');
+    const v = await voisine.boundingBox();
+    assert.ok(v.x > c.x && v.x < c.x + c.width + 40 && v.x < vp.width, 'voisine visible en partie');
+    assert.ok(v.height < c.height, 'voisine plus petite');
+    assert.ok(Number(await voisine.evaluate(e => getComputedStyle(e).zIndex)) < Number(await centre(page).evaluate(e => getComputedStyle(e).zIndex)));
+    await page.close();
+  });
+}
+
+test('slider : clavier, glisser à la souris, clic sur une voisine, clic photo = fiche produit', async () => {
+  const page = await openHuit({ viewport: { width: 1280, height: 860 } });
+  await page.locator('#phares .s3d').focus();
+  await page.keyboard.press('ArrowRight');
+  await attendreCentre(page, HUIT[1]);
+  await page.keyboard.press('ArrowLeft');
+  await page.keyboard.press('ArrowLeft');
+  await attendreCentre(page, HUIT[7]);
+  await page.keyboard.press('ArrowRight');
+  await attendreCentre(page, HUIT[0]);
+  // Glisser vers la gauche = pièce suivante, sans ouvrir la fiche ni suivre un lien.
+  await centre(page).scrollIntoViewIfNeeded();
+  const b = await centre(page).boundingBox();
+  const y = b.y + b.height * 0.35;
+  await page.mouse.move(b.x + b.width * 0.7, y);
+  await page.mouse.down();
+  for (let i = 1; i <= 10; i++) await page.mouse.move(b.x + b.width * 0.7 - i * 22, y);
+  await page.mouse.up();
+  await attendreCentre(page, HUIT[1]);
+  assert.equal(await page.evaluate(() => document.getElementById('fiche').open), false, 'glisser a ouvert la fiche');
+  assert.equal(page.url().startsWith('http://localhost'), true);
+  // Clic sur une voisine : elle vient au centre.
+  await page.waitForTimeout(900);
+  const vb = await page.locator('#phares .s3d-piste > .card[data-pos="1"]').boundingBox();
+  await page.mouse.click(vb.x + vb.width - 25, vb.y + vb.height / 2);
+  await attendreCentre(page, HUIT[2]);
+  assert.equal(await page.evaluate(() => document.getElementById('fiche').open), false);
+  // Clic sur la photo centrale : la fiche produit actuelle s’ouvre.
+  await centre(page).locator('.boite-image').click();
+  await page.waitForFunction(() => document.getElementById('fiche').open);
+  assert.equal((await page.locator('#fiche-nom').textContent()).trim(), HUIT[2]);
+  await page.close();
+});
+
+test('slider : indicateurs 28 × 3 px (actif rouge), libellés FR/EN, glisser vertical laissé à la page', async () => {
+  const page = await openHuit();
+  const traits = page.locator('#phares .s3d-traits button');
+  assert.equal(await traits.count(), 8);
+  await page.waitForFunction(() => getComputedStyle(document.querySelector('#phares .s3d-traits button span')).backgroundColor === 'rgb(215, 38, 30)');
+  const t = await traits.nth(0).locator('span').evaluate(e => { const s = getComputedStyle(e); return [s.width, s.height]; });
+  assert.deepEqual(t, ['28px', '3px']);
+  assert.notEqual(await traits.nth(1).locator('span').evaluate(e => getComputedStyle(e).backgroundColor), 'rgb(215, 38, 30)');
+  await traits.nth(4).click();
+  await attendreCentre(page, HUIT[4]);
+  assert.equal(await traits.nth(4).getAttribute('aria-current'), 'true');
+  assert.equal(await page.locator('#phares .s3d-scene').evaluate(e => getComputedStyle(e).touchAction), 'pan-y');
+  assert.equal(await page.locator('#phares .s3d-suiv').getAttribute('aria-label'), 'Pièce suivante');
+  assert.match(await page.locator('#phares .s3d-statut').textContent(), /5 sur 8/);
+  await page.click('.langues [data-lang="en"]');
+  assert.equal(await page.locator('#phares .s3d-suiv').getAttribute('aria-label'), 'Next piece');
+  assert.equal(await page.locator('#phares .s3d-prec').getAttribute('aria-label'), 'Previous piece');
+  assert.match(await page.locator('#phares .s3d-statut').textContent(), /5 of 8/);
+  assert.equal(await nomCentre(page), HUIT[4], 'la langue ne doit pas changer la pièce centrale');
+  assert.match(await centre(page).locator('a.acheter').innerText(), /buy/i);
+  await page.close();
+});
+
+test('slider : mouvement réduit respecté, seule la carte centrale est atteignable au clavier', async () => {
+  const page = await openHuit({ reducedMotion: 'reduce' });
+  assert.equal(await centre(page).evaluate(e => getComputedStyle(e).transitionDuration.split(',').every(d => parseFloat(d) === 0)), true);
+  const focusables = await page.locator('#phares .s3d-piste > .card:not(.centre) :is(a,button)').evaluateAll(es => es.filter(e => e.tabIndex >= 0).length);
+  assert.equal(focusables, 0);
+  assert.ok(await centre(page).locator('a.acheter').evaluate(e => e.tabIndex >= 0));
   await page.close();
 });
 
@@ -108,15 +220,16 @@ test('lien #cat-heritage : accueil filtré sur HERITAGE', async () => {
   await page.close();
 });
 
-test('bouton EN : site en anglais, LA RUE PARLE. conservé, choix mémorisé', async () => {
+test('bouton EN : site en anglais, STREET TALK conservé, choix mémorisé', async () => {
   const page = await open();
   assert.equal(await page.locator('.langues [data-lang="fr"]').getAttribute('aria-pressed'), 'true');
   await page.click('.langues [data-lang="en"]');
   assert.equal(await page.evaluate(() => document.documentElement.lang), 'en');
   assert.equal((await page.locator('#phares h2').textContent()).trim(), 'The essentials');
-  assert.equal((await page.locator('.hero h1').textContent()).trim(), 'LA RUE PARLE.');
-  assert.match(await page.locator('#phares .card .prix').first().innerText(), /€54\.99/);
-  assert.match(await page.locator('#phares a.acheter').first().innerText(), /buy/i);
+  assert.equal((await page.locator('.hero h1').textContent()).trim(), 'STREET TALK');
+  assert.doesNotMatch(await page.locator('body').innerText(), /LA RUE PARLE/i);
+  assert.match(await page.locator('#phares .card.centre .prix').innerText(), /€54\.99/);
+  assert.match(await page.locator('#phares .card.centre a.acheter').innerText(), /buy/i);
   assert.match(await page.locator(`${carte(soon.id)} .bientot`).innerText(), /coming soon/i);
   await page.reload();
   await page.waitForSelector('#collection .card');
@@ -231,11 +344,11 @@ for (const largeur of [320, 360, 390]) {
       const chevauche = a.x < b.x + b.width && b.x < a.x + a.width && a.y < b.y + b.height && b.y < a.y + a.height;
       assert.ok(!chevauche, `${na} chevauche ${nb}`);
     }
-    for (const grille of ['#phares-grille', '#collection .grille']) {
+    for (const grille of ['#collection .grille']) {
       const xs = await page.locator(`${grille} > .card`).evaluateAll(cs => cs.slice(0, 4).map(c => Math.round(c.getBoundingClientRect().left)));
       assert.equal(new Set(xs).size, 2, `${grille} : 2 colonnes (${xs})`);
     }
-    for (const sel of ['#phares-grille .card .acheter', '#phares-grille .card .prix', '#phares-grille .card .nom']) {
+    for (const sel of ['#phares .card.centre .acheter', '#phares .card.centre .prix', '#phares .card.centre .nom', '#collection .card .acheter']) {
       const ok = await page.locator(sel).first().evaluate(e => { const r = e.getBoundingClientRect(), c = e.closest('.card').getBoundingClientRect();
         return r.width > 0 && r.left >= c.left - 1 && r.right <= c.right + 1 && e.scrollWidth <= e.clientWidth + 1; });
       assert.ok(ok, `${sel} tient dans la carte`);

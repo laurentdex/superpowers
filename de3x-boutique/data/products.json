@@ -1,6 +1,414 @@
 {
-  "updated": "2026-12-21T16:52:33.782Z",
+  "updated": "2026-12-23T20:46:06.647Z",
   "products": [
+    {
+      "id": "palestine-c-ur-noir-812",
+      "nom": "Palestine Cœur Noir",
+      "productTypeId": "812",
+      "produit": "T-shirt Premium bio Homme",
+      "produitEn": "Men's Premium Organic T-Shirt",
+      "description": "Palestine gothique noir devant, grand cœur keffieh au dos. T-shirt et hoodie blancs.",
+      "prix": 45.99,
+      "images": [
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T812A1PA8516PT17X48Y20D361185041W29299H44934PA8515PT17X45Y63D361197605W30000H13539/views/1,width=650,height=650,appearanceId=1,backgroundColor=2f2f2f/palestine-gothique-noir-devant-grand-coeur-keffieh-au-dos-t-shirt-et-hoodie-blancs.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T812A1PA8516PT17X48Y20D361185041W29299H44934PA8515PT17X45Y63D361197605W30000H13539/views/2,width=650,height=650,appearanceId=1,backgroundColor=2f2f2f/palestine-gothique-noir-devant-grand-coeur-keffieh-au-dos-t-shirt-et-hoodie-blancs.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T812A1PA8516PT17X48Y20D361185041W29299H44934PA8515PT17X45Y63D361197605W30000H13539/views/1,width=650,height=650,appearanceId=1,backgroundColor=2f2f2f/palestine-gothique-noir-devant-grand-coeur-keffieh-au-dos-t-shirt-et-hoodie-blancs.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T812A1PA8516PT17X48Y20D361185041W29299H44934PA8515PT17X45Y63D361197605W30000H13539/views/2,width=650,height=650,appearanceId=1,backgroundColor=2f2f2f/palestine-gothique-noir-devant-grand-coeur-keffieh-au-dos-t-shirt-et-hoodie-blancs.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T812A1PA8516PT17X48Y20D361185041W29299H44934PA8515PT17X45Y63D361197605W30000H13539/views/3,width=650,height=650,appearanceId=1,backgroundColor=2f2f2f/palestine-gothique-noir-devant-grand-coeur-keffieh-au-dos-t-shirt-et-hoodie-blancs.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T812A1PA8516PT17X48Y20D361185041W29299H44934PA8515PT17X45Y63D361197605W30000H13539/views/4,width=650,height=650,appearanceId=1,backgroundColor=2f2f2f/palestine-gothique-noir-devant-grand-coeur-keffieh-au-dos-t-shirt-et-hoodie-blancs.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T812A1PA8516PT17X48Y20D361185041W29299H44934PA8515PT17X45Y63D361197605W30000H13539/views/13,width=650,height=650,appearanceId=1,backgroundColor=2f2f2f/palestine-gothique-noir-devant-grand-coeur-keffieh-au-dos-t-shirt-et-hoodie-blancs.jpg"
+      ],
+      "url": "https://de3xofficiel.myspreadshop.fr/palestine+c+ur+noir-A6b2a93904eb6c937d5ea4198?sellable=aVoVmLEbMRSJ7YD031b3-812-7&appearance=1",
+      "tailles": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "3XL",
+        "4XL",
+        "5XL"
+      ],
+      "couleurs": [
+        "taupe",
+        "mauve",
+        "menthe ",
+        "gris chiné",
+        "blanc cassé",
+        "beige",
+        "bourgogne",
+        "rouge",
+        "lavande",
+        "bleu clair",
+        "bleu marine",
+        "vert",
+        "blanc"
+      ],
+      "fournisseur": "spreadshirt",
+      "matiere": {
+        "fr": {
+          "resume": "T-shirt 100 % coton bio peigné. Marque : SPREAD.",
+          "details": [
+            "Coupe normale pour un ajustement optimal",
+            "Bande de propreté en jersey assortie",
+            "Couture double à l’ourlet et aux manches",
+            "Col élastique en maille côtelée 1x1",
+            "Étiquette en satin latérale",
+            "Étiquette indiquant la taille neutre",
+            "Grammage moyen : 200 g/m²",
+            "Composition : 100 % coton bio peigné (bleu jeans & anthracite chiné: 60 % coton bio, 40 % polyester; gris chiné: 90 % coton bio, 10 % viscose)",
+            "Marque : SPREAD",
+            "Remarque : en blanc, la coupe peut légèrement varier"
+          ],
+          "coupe": "taille normal"
+        },
+        "en": {
+          "resume": "T-Shirt made from 100% combed organic cotton. Brand: SPREAD.",
+          "details": [
+            "Regular fit",
+            "Color-matched jersey neck tape",
+            "Double stitching on hem and sleeves",
+            "Elastic 1x1 rib knit collar",
+            "Satin label sewn in on the side",
+            "Neutral size label",
+            "Medium fabric quality: 200g/m²",
+            "Material: 100% combed organic cotton (heather denim & heather anthracite: 60% organic cotton, 40% polyester; heather grey: 90% organic cotton, 10% viscose)",
+            "Brand: SPREAD",
+            "Please note: the fit may vary slightly in white & black"
+          ],
+          "coupe": "normal fit"
+        }
+      }
+    },
+    {
+      "id": "palestine-c-ur-noir-2963",
+      "nom": "Palestine Cœur Noir",
+      "productTypeId": "2963",
+      "produit": "Sweat à capuche unisexe oversize épais SPREAD",
+      "produitEn": "Oversized Heavyweight Unisex Hoodie",
+      "description": "Palestine gothique noir devant, grand cœur keffieh au dos. T-shirt et hoodie blancs.",
+      "prix": 60.99,
+      "images": [
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1258PA9737PT17X57Y7D361185041W22999H35273PA9736PT17X65Y32D361197605W25000H11283/views/1,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/palestine-gothique-noir-devant-grand-coeur-keffieh-au-dos-t-shirt-et-hoodie-blancs.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1258PA9737PT17X57Y7D361185041W22999H35273PA9736PT17X65Y32D361197605W25000H11283/views/2,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/palestine-gothique-noir-devant-grand-coeur-keffieh-au-dos-t-shirt-et-hoodie-blancs.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T2963A1258PA9737PT17X57Y7D361185041W22999H35273PA9736PT17X65Y32D361197605W25000H11283/views/1,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/palestine-gothique-noir-devant-grand-coeur-keffieh-au-dos-t-shirt-et-hoodie-blancs.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T2963A1258PA9737PT17X57Y7D361185041W22999H35273PA9736PT17X65Y32D361197605W25000H11283/views/2,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/palestine-gothique-noir-devant-grand-coeur-keffieh-au-dos-t-shirt-et-hoodie-blancs.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1258PA9737PT17X57Y7D361185041W22999H35273PA9736PT17X65Y32D361197605W25000H11283/views/3,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/palestine-gothique-noir-devant-grand-coeur-keffieh-au-dos-t-shirt-et-hoodie-blancs.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1258PA9737PT17X57Y7D361185041W22999H35273PA9736PT17X65Y32D361197605W25000H11283/views/4,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/palestine-gothique-noir-devant-grand-coeur-keffieh-au-dos-t-shirt-et-hoodie-blancs.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1258PA9737PT17X57Y7D361185041W22999H35273PA9736PT17X65Y32D361197605W25000H11283/views/7,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/palestine-gothique-noir-devant-grand-coeur-keffieh-au-dos-t-shirt-et-hoodie-blancs.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1258PA9737PT17X57Y7D361185041W22999H35273PA9736PT17X65Y32D361197605W25000H11283/views/13,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/palestine-gothique-noir-devant-grand-coeur-keffieh-au-dos-t-shirt-et-hoodie-blancs.jpg"
+      ],
+      "url": "https://de3xofficiel.myspreadshop.fr/palestine+c+ur+noir-A6b2a93904eb6c937d5ea4198?sellable=aVoVmLEbMRSJ7YD031b3-2963-22&appearance=1258",
+      "tailles": [
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "couleurs": [
+        "blanc"
+      ],
+      "fournisseur": "spreadshirt",
+      "matiere": {
+        "fr": {
+          "resume": "Sweat à capuche unisexe oversize épais en 70 % coton et 30 % polyester. Marque : SPREAD.",
+          "details": [
+            "Coupe oversize pour un look moderne et décontracté",
+            "Design intemporel pour des styles variés",
+            "Qualité durable pour un confort au quotidien",
+            "Grammage lourd : 400 g/m²",
+            "Composition : 70 % coton, 30 % polyester",
+            "Marque : SPREAD"
+          ],
+          "coupe": "taille normal"
+        },
+        "en": {
+          "resume": "Unisex oversized heavyweight hoodie in 70% cotton and 30% polyester. Brand: SPREAD.",
+          "details": [
+            "Oversized fit for a modern and laid-back look",
+            "Timeless design for versatile styling",
+            "Durable quality for everyday comfort",
+            "Heavy fabric weight: 400 g/m²",
+            "Material: 70% cotton, 30% polyester",
+            "Brand: SPREAD"
+          ],
+          "coupe": "normal fit"
+        }
+      }
+    },
+    {
+      "id": "palestine-c-ur-blanc-812",
+      "nom": "Palestine Cœur Blanc",
+      "productTypeId": "812",
+      "produit": "T-shirt Premium bio Homme",
+      "produitEn": "Men's Premium Organic T-Shirt",
+      "description": "Palestine gothique blanc devant, grand cœur keffieh au dos. T-shirt et hoodie noirs.",
+      "prix": 45.99,
+      "images": [
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T812A2PA8516PT17X48Y20D361185041W29299H44934PA8515PT17X45Y63D361185070W30000H13539/views/1,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/palestine-gothique-blanc-devant-grand-coeur-keffieh-au-dos-t-shirt-et-hoodie-noirs.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T812A2PA8516PT17X48Y20D361185041W29299H44934PA8515PT17X45Y63D361185070W30000H13539/views/2,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/palestine-gothique-blanc-devant-grand-coeur-keffieh-au-dos-t-shirt-et-hoodie-noirs.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T812A2PA8516PT17X48Y20D361185041W29299H44934PA8515PT17X45Y63D361185070W30000H13539/views/1,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/palestine-gothique-blanc-devant-grand-coeur-keffieh-au-dos-t-shirt-et-hoodie-noirs.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T812A2PA8516PT17X48Y20D361185041W29299H44934PA8515PT17X45Y63D361185070W30000H13539/views/2,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/palestine-gothique-blanc-devant-grand-coeur-keffieh-au-dos-t-shirt-et-hoodie-noirs.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T812A2PA8516PT17X48Y20D361185041W29299H44934PA8515PT17X45Y63D361185070W30000H13539/views/3,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/palestine-gothique-blanc-devant-grand-coeur-keffieh-au-dos-t-shirt-et-hoodie-noirs.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T812A2PA8516PT17X48Y20D361185041W29299H44934PA8515PT17X45Y63D361185070W30000H13539/views/4,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/palestine-gothique-blanc-devant-grand-coeur-keffieh-au-dos-t-shirt-et-hoodie-noirs.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T812A2PA8516PT17X48Y20D361185041W29299H44934PA8515PT17X45Y63D361185070W30000H13539/views/13,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/palestine-gothique-blanc-devant-grand-coeur-keffieh-au-dos-t-shirt-et-hoodie-noirs.jpg"
+      ],
+      "url": "https://de3xofficiel.myspreadshop.fr/palestine+c+ur+blanc-A6b2a91fb4eb6c937d5e3d3c0?sellable=doOoZ7vBpVsYrng7oRMA-812-7&appearance=2",
+      "tailles": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "3XL",
+        "4XL",
+        "5XL"
+      ],
+      "couleurs": [
+        "taupe",
+        "vert bouteille",
+        "anthracite chiné",
+        "beige",
+        "marron noisette",
+        "rouge",
+        "bleu jeans ",
+        "bleu pigeon",
+        "vert",
+        "kaki",
+        "jaune pastel",
+        "orange ",
+        "bleu roi",
+        "bleu pétrole",
+        "noir"
+      ],
+      "fournisseur": "spreadshirt",
+      "matiere": {
+        "fr": {
+          "resume": "T-shirt 100 % coton bio peigné. Marque : SPREAD.",
+          "details": [
+            "Coupe normale pour un ajustement optimal",
+            "Bande de propreté en jersey assortie",
+            "Couture double à l’ourlet et aux manches",
+            "Col élastique en maille côtelée 1x1",
+            "Étiquette en satin latérale",
+            "Étiquette indiquant la taille neutre",
+            "Grammage moyen : 200 g/m²",
+            "Composition : 100 % coton bio peigné (bleu jeans & anthracite chiné: 60 % coton bio, 40 % polyester; gris chiné: 90 % coton bio, 10 % viscose)",
+            "Marque : SPREAD",
+            "Remarque : en blanc, la coupe peut légèrement varier"
+          ],
+          "coupe": "taille normal"
+        },
+        "en": {
+          "resume": "T-Shirt made from 100% combed organic cotton. Brand: SPREAD.",
+          "details": [
+            "Regular fit",
+            "Color-matched jersey neck tape",
+            "Double stitching on hem and sleeves",
+            "Elastic 1x1 rib knit collar",
+            "Satin label sewn in on the side",
+            "Neutral size label",
+            "Medium fabric quality: 200g/m²",
+            "Material: 100% combed organic cotton (heather denim & heather anthracite: 60% organic cotton, 40% polyester; heather grey: 90% organic cotton, 10% viscose)",
+            "Brand: SPREAD",
+            "Please note: the fit may vary slightly in white & black"
+          ],
+          "coupe": "normal fit"
+        }
+      }
+    },
+    {
+      "id": "palestine-c-ur-blanc-2963",
+      "nom": "Palestine Cœur Blanc",
+      "productTypeId": "2963",
+      "produit": "Sweat à capuche unisexe oversize épais SPREAD",
+      "produitEn": "Oversized Heavyweight Unisex Hoodie",
+      "description": "Palestine gothique blanc devant, grand cœur keffieh au dos. T-shirt et hoodie noirs.",
+      "prix": 60.99,
+      "images": [
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9737PT17X72Y3D361185041W23499H36039PA9736PT17X65Y32D361185070W25000H11283/views/1,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/palestine-gothique-blanc-devant-grand-coeur-keffieh-au-dos-t-shirt-et-hoodie-noirs.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9737PT17X72Y3D361185041W23499H36039PA9736PT17X65Y32D361185070W25000H11283/views/2,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/palestine-gothique-blanc-devant-grand-coeur-keffieh-au-dos-t-shirt-et-hoodie-noirs.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T2963A1257PA9737PT17X72Y3D361185041W23499H36039PA9736PT17X65Y32D361185070W25000H11283/views/1,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/palestine-gothique-blanc-devant-grand-coeur-keffieh-au-dos-t-shirt-et-hoodie-noirs.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T2963A1257PA9737PT17X72Y3D361185041W23499H36039PA9736PT17X65Y32D361185070W25000H11283/views/2,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/palestine-gothique-blanc-devant-grand-coeur-keffieh-au-dos-t-shirt-et-hoodie-noirs.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9737PT17X72Y3D361185041W23499H36039PA9736PT17X65Y32D361185070W25000H11283/views/3,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/palestine-gothique-blanc-devant-grand-coeur-keffieh-au-dos-t-shirt-et-hoodie-noirs.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9737PT17X72Y3D361185041W23499H36039PA9736PT17X65Y32D361185070W25000H11283/views/4,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/palestine-gothique-blanc-devant-grand-coeur-keffieh-au-dos-t-shirt-et-hoodie-noirs.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9737PT17X72Y3D361185041W23499H36039PA9736PT17X65Y32D361185070W25000H11283/views/7,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/palestine-gothique-blanc-devant-grand-coeur-keffieh-au-dos-t-shirt-et-hoodie-noirs.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9737PT17X72Y3D361185041W23499H36039PA9736PT17X65Y32D361185070W25000H11283/views/13,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/palestine-gothique-blanc-devant-grand-coeur-keffieh-au-dos-t-shirt-et-hoodie-noirs.jpg"
+      ],
+      "url": "https://de3xofficiel.myspreadshop.fr/palestine+c+ur+blanc-A6b2a91fb4eb6c937d5e3d3c0?sellable=doOoZ7vBpVsYrng7oRMA-2963-22&appearance=1257",
+      "tailles": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "couleurs": [
+        "noir"
+      ],
+      "fournisseur": "spreadshirt",
+      "matiere": {
+        "fr": {
+          "resume": "Sweat à capuche unisexe oversize épais en 70 % coton et 30 % polyester. Marque : SPREAD.",
+          "details": [
+            "Coupe oversize pour un look moderne et décontracté",
+            "Design intemporel pour des styles variés",
+            "Qualité durable pour un confort au quotidien",
+            "Grammage lourd : 400 g/m²",
+            "Composition : 70 % coton, 30 % polyester",
+            "Marque : SPREAD"
+          ],
+          "coupe": "taille normal"
+        },
+        "en": {
+          "resume": "Unisex oversized heavyweight hoodie in 70% cotton and 30% polyester. Brand: SPREAD.",
+          "details": [
+            "Oversized fit for a modern and laid-back look",
+            "Timeless design for versatile styling",
+            "Durable quality for everyday comfort",
+            "Heavy fabric weight: 400 g/m²",
+            "Material: 70% cotton, 30% polyester",
+            "Brand: SPREAD"
+          ],
+          "coupe": "normal fit"
+        }
+      }
+    },
+    {
+      "id": "palestine-gothique-noir-812",
+      "nom": "Palestine Gothique Noir",
+      "productTypeId": "812",
+      "produit": "T-shirt Premium bio Homme",
+      "produitEn": "Men's Premium Organic T-Shirt",
+      "description": "Lettrage Palestine gothique noir, grand logo devant et au dos. T-shirt et hoodie.",
+      "prix": 45.99,
+      "images": [
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T812A1PA8516PT17X21Y52D361198826W34900H15751PA8515PT17X45Y63D361199919W30000H13539/views/1,width=650,height=650,appearanceId=1,backgroundColor=2f2f2f/lettrage-palestine-gothique-noir-grand-logo-devant-et-au-dos-t-shirt-et-hoodie.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T812A1PA8516PT17X21Y52D361198826W34900H15751PA8515PT17X45Y63D361199919W30000H13539/views/2,width=650,height=650,appearanceId=1,backgroundColor=2f2f2f/lettrage-palestine-gothique-noir-grand-logo-devant-et-au-dos-t-shirt-et-hoodie.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T812A1PA8516PT17X21Y52D361198826W34900H15751PA8515PT17X45Y63D361199919W30000H13539/views/1,width=650,height=650,appearanceId=1,backgroundColor=2f2f2f/lettrage-palestine-gothique-noir-grand-logo-devant-et-au-dos-t-shirt-et-hoodie.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T812A1PA8516PT17X21Y52D361198826W34900H15751PA8515PT17X45Y63D361199919W30000H13539/views/2,width=650,height=650,appearanceId=1,backgroundColor=2f2f2f/lettrage-palestine-gothique-noir-grand-logo-devant-et-au-dos-t-shirt-et-hoodie.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T812A1PA8516PT17X21Y52D361198826W34900H15751PA8515PT17X45Y63D361199919W30000H13539/views/3,width=650,height=650,appearanceId=1,backgroundColor=2f2f2f/lettrage-palestine-gothique-noir-grand-logo-devant-et-au-dos-t-shirt-et-hoodie.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T812A1PA8516PT17X21Y52D361198826W34900H15751PA8515PT17X45Y63D361199919W30000H13539/views/4,width=650,height=650,appearanceId=1,backgroundColor=2f2f2f/lettrage-palestine-gothique-noir-grand-logo-devant-et-au-dos-t-shirt-et-hoodie.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T812A1PA8516PT17X21Y52D361198826W34900H15751PA8515PT17X45Y63D361199919W30000H13539/views/13,width=650,height=650,appearanceId=1,backgroundColor=2f2f2f/lettrage-palestine-gothique-noir-grand-logo-devant-et-au-dos-t-shirt-et-hoodie.jpg"
+      ],
+      "url": "https://de3xofficiel.myspreadshop.fr/palestine+gothique+noir-A6b2a8f1aeedd245e0156292a?sellable=3LeLybXqmqtXvxg5dgg2-812-7&appearance=1",
+      "tailles": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "3XL",
+        "4XL",
+        "5XL"
+      ],
+      "couleurs": [
+        "taupe",
+        "mauve",
+        "menthe ",
+        "gris chiné",
+        "blanc cassé",
+        "beige",
+        "lavande",
+        "bleu clair",
+        "bleu marine",
+        "bleu pigeon",
+        "jaune pastel",
+        "blanc"
+      ],
+      "fournisseur": "spreadshirt",
+      "matiere": {
+        "fr": {
+          "resume": "T-shirt 100 % coton bio peigné. Marque : SPREAD.",
+          "details": [
+            "Coupe normale pour un ajustement optimal",
+            "Bande de propreté en jersey assortie",
+            "Couture double à l’ourlet et aux manches",
+            "Col élastique en maille côtelée 1x1",
+            "Étiquette en satin latérale",
+            "Étiquette indiquant la taille neutre",
+            "Grammage moyen : 200 g/m²",
+            "Composition : 100 % coton bio peigné (bleu jeans & anthracite chiné: 60 % coton bio, 40 % polyester; gris chiné: 90 % coton bio, 10 % viscose)",
+            "Marque : SPREAD",
+            "Remarque : en blanc, la coupe peut légèrement varier"
+          ],
+          "coupe": "taille normal"
+        },
+        "en": {
+          "resume": "T-Shirt made from 100% combed organic cotton. Brand: SPREAD.",
+          "details": [
+            "Regular fit",
+            "Color-matched jersey neck tape",
+            "Double stitching on hem and sleeves",
+            "Elastic 1x1 rib knit collar",
+            "Satin label sewn in on the side",
+            "Neutral size label",
+            "Medium fabric quality: 200g/m²",
+            "Material: 100% combed organic cotton (heather denim & heather anthracite: 60% organic cotton, 40% polyester; heather grey: 90% organic cotton, 10% viscose)",
+            "Brand: SPREAD",
+            "Please note: the fit may vary slightly in white & black"
+          ],
+          "coupe": "normal fit"
+        }
+      }
+    },
+    {
+      "id": "palestine-gothique-noir-2963",
+      "nom": "Palestine Gothique Noir",
+      "productTypeId": "2963",
+      "produit": "Sweat à capuche unisexe oversize épais SPREAD",
+      "produitEn": "Oversized Heavyweight Unisex Hoodie",
+      "description": "Lettrage Palestine gothique noir, grand logo devant et au dos. T-shirt et hoodie.",
+      "prix": 60.99,
+      "images": [
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1258PA9737PT17X15Y48D361198826W34900H15751PA9736PT17X65Y32D361199919W25000H11283/views/1,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/lettrage-palestine-gothique-noir-grand-logo-devant-et-au-dos-t-shirt-et-hoodie.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1258PA9737PT17X15Y48D361198826W34900H15751PA9736PT17X65Y32D361199919W25000H11283/views/2,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/lettrage-palestine-gothique-noir-grand-logo-devant-et-au-dos-t-shirt-et-hoodie.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T2963A1258PA9737PT17X15Y48D361198826W34900H15751PA9736PT17X65Y32D361199919W25000H11283/views/1,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/lettrage-palestine-gothique-noir-grand-logo-devant-et-au-dos-t-shirt-et-hoodie.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T2963A1258PA9737PT17X15Y48D361198826W34900H15751PA9736PT17X65Y32D361199919W25000H11283/views/2,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/lettrage-palestine-gothique-noir-grand-logo-devant-et-au-dos-t-shirt-et-hoodie.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1258PA9737PT17X15Y48D361198826W34900H15751PA9736PT17X65Y32D361199919W25000H11283/views/3,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/lettrage-palestine-gothique-noir-grand-logo-devant-et-au-dos-t-shirt-et-hoodie.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1258PA9737PT17X15Y48D361198826W34900H15751PA9736PT17X65Y32D361199919W25000H11283/views/4,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/lettrage-palestine-gothique-noir-grand-logo-devant-et-au-dos-t-shirt-et-hoodie.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1258PA9737PT17X15Y48D361198826W34900H15751PA9736PT17X65Y32D361199919W25000H11283/views/7,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/lettrage-palestine-gothique-noir-grand-logo-devant-et-au-dos-t-shirt-et-hoodie.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1258PA9737PT17X15Y48D361198826W34900H15751PA9736PT17X65Y32D361199919W25000H11283/views/13,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/lettrage-palestine-gothique-noir-grand-logo-devant-et-au-dos-t-shirt-et-hoodie.jpg"
+      ],
+      "url": "https://de3xofficiel.myspreadshop.fr/palestine+gothique+noir-A6b2a8f1aeedd245e0156292a?sellable=3LeLybXqmqtXvxg5dgg2-2963-22&appearance=1258",
+      "tailles": [
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "couleurs": [
+        "blanc"
+      ],
+      "fournisseur": "spreadshirt",
+      "matiere": {
+        "fr": {
+          "resume": "Sweat à capuche unisexe oversize épais en 70 % coton et 30 % polyester. Marque : SPREAD.",
+          "details": [
+            "Coupe oversize pour un look moderne et décontracté",
+            "Design intemporel pour des styles variés",
+            "Qualité durable pour un confort au quotidien",
+            "Grammage lourd : 400 g/m²",
+            "Composition : 70 % coton, 30 % polyester",
+            "Marque : SPREAD"
+          ],
+          "coupe": "taille normal"
+        },
+        "en": {
+          "resume": "Unisex oversized heavyweight hoodie in 70% cotton and 30% polyester. Brand: SPREAD.",
+          "details": [
+            "Oversized fit for a modern and laid-back look",
+            "Timeless design for versatile styling",
+            "Durable quality for everyday comfort",
+            "Heavy fabric weight: 400 g/m²",
+            "Material: 70% cotton, 30% polyester",
+            "Brand: SPREAD"
+          ],
+          "coupe": "normal fit"
+        }
+      }
+    },
     {
       "id": "allah-the-greatest-noir-de3x-faith-2372",
       "nom": "ALLAH THE GREATEST — Noir | DE3X FAITH",
@@ -351,7 +759,6 @@
         "XS",
         "S",
         "M",
-        "L",
         "XL",
         "XXL",
         "3XL"
@@ -405,6 +812,129 @@
         "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X19Y9D361204961W34200H15664/views/13,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/constantinople-1453-en-lettrage-dark-imprime-a-la-commande-zero-gaspillage-hoodie-oversize-epais-et-tee-noir-heritage-ottoman-streetwear-de3x.jpg"
       ],
       "url": "https://de3xofficiel.myspreadshop.fr/constantinople+1453+nouveau-A6b27a9fe6dbbe86868ae6e3a?sellable=eNOD3YqAkyTdmaY7GdG9-2963-22&appearance=1257",
+      "tailles": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "couleurs": [
+        "noir"
+      ],
+      "fournisseur": "spreadshirt",
+      "matiere": {
+        "fr": {
+          "resume": "Sweat à capuche unisexe oversize épais en 70 % coton et 30 % polyester. Marque : SPREAD.",
+          "details": [
+            "Coupe oversize pour un look moderne et décontracté",
+            "Design intemporel pour des styles variés",
+            "Qualité durable pour un confort au quotidien",
+            "Grammage lourd : 400 g/m²",
+            "Composition : 70 % coton, 30 % polyester",
+            "Marque : SPREAD"
+          ],
+          "coupe": "taille normal"
+        },
+        "en": {
+          "resume": "Unisex oversized heavyweight hoodie in 70% cotton and 30% polyester. Brand: SPREAD.",
+          "details": [
+            "Oversized fit for a modern and laid-back look",
+            "Timeless design for versatile styling",
+            "Durable quality for everyday comfort",
+            "Heavy fabric weight: 400 g/m²",
+            "Material: 70% cotton, 30% polyester",
+            "Brand: SPREAD"
+          ],
+          "coupe": "normal fit"
+        }
+      }
+    },
+    {
+      "id": "palestine-metal-texture-812",
+      "nom": "PALESTINE — Metal Texture",
+      "productTypeId": "812",
+      "produit": "T-shirt Premium bio Homme",
+      "produitEn": "Men's Premium Organic T-Shirt",
+      "description": "Lettrage PALESTINE effet métal brossé, imprimé à la demande sur textile noir. Coton biologique, encre à l'eau, aucun gaspillage : produit seulement après commande.",
+      "prix": 39.99,
+      "images": [
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T812A2PA8515PT17X70Y49D361204494W25000H13791/views/1,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/lettrage-palestine-effet-metal-brosse-imprime-a-la-demande-sur-textile-noir-coton-biologique-encre-a-leau-aucun-gaspillage-produit-seulement-ap.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T812A2PA8515PT17X70Y49D361204494W25000H13791/views/1,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/lettrage-palestine-effet-metal-brosse-imprime-a-la-demande-sur-textile-noir-coton-biologique-encre-a-leau-aucun-gaspillage-produit-seulement-ap.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T812A2PA8515PT17X70Y49D361204494W25000H13791/views/2,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/lettrage-palestine-effet-metal-brosse-imprime-a-la-demande-sur-textile-noir-coton-biologique-encre-a-leau-aucun-gaspillage-produit-seulement-ap.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T812A2PA8515PT17X70Y49D361204494W25000H13791/views/3,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/lettrage-palestine-effet-metal-brosse-imprime-a-la-demande-sur-textile-noir-coton-biologique-encre-a-leau-aucun-gaspillage-produit-seulement-ap.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T812A2PA8515PT17X70Y49D361204494W25000H13791/views/4,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/lettrage-palestine-effet-metal-brosse-imprime-a-la-demande-sur-textile-noir-coton-biologique-encre-a-leau-aucun-gaspillage-produit-seulement-ap.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T812A2PA8515PT17X70Y49D361204494W25000H13791/views/13,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/lettrage-palestine-effet-metal-brosse-imprime-a-la-demande-sur-textile-noir-coton-biologique-encre-a-leau-aucun-gaspillage-produit-seulement-ap.jpg"
+      ],
+      "url": "https://de3xofficiel.myspreadshop.fr/palestine+metal+texture-A6b27a25e4eb6c937d53014e2?sellable=Qwv13p1adQULy2evwOVD-812-7&appearance=2",
+      "tailles": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "3XL",
+        "4XL",
+        "5XL"
+      ],
+      "couleurs": [
+        "noir"
+      ],
+      "fournisseur": "spreadshirt",
+      "matiere": {
+        "fr": {
+          "resume": "T-shirt 100 % coton bio peigné. Marque : SPREAD.",
+          "details": [
+            "Coupe normale pour un ajustement optimal",
+            "Bande de propreté en jersey assortie",
+            "Couture double à l’ourlet et aux manches",
+            "Col élastique en maille côtelée 1x1",
+            "Étiquette en satin latérale",
+            "Étiquette indiquant la taille neutre",
+            "Grammage moyen : 200 g/m²",
+            "Composition : 100 % coton bio peigné (bleu jeans & anthracite chiné: 60 % coton bio, 40 % polyester; gris chiné: 90 % coton bio, 10 % viscose)",
+            "Marque : SPREAD",
+            "Remarque : en blanc, la coupe peut légèrement varier"
+          ],
+          "coupe": "taille normal"
+        },
+        "en": {
+          "resume": "T-Shirt made from 100% combed organic cotton. Brand: SPREAD.",
+          "details": [
+            "Regular fit",
+            "Color-matched jersey neck tape",
+            "Double stitching on hem and sleeves",
+            "Elastic 1x1 rib knit collar",
+            "Satin label sewn in on the side",
+            "Neutral size label",
+            "Medium fabric quality: 200g/m²",
+            "Material: 100% combed organic cotton (heather denim & heather anthracite: 60% organic cotton, 40% polyester; heather grey: 90% organic cotton, 10% viscose)",
+            "Brand: SPREAD",
+            "Please note: the fit may vary slightly in white & black"
+          ],
+          "coupe": "normal fit"
+        }
+      }
+    },
+    {
+      "id": "palestine-metal-texture-2963",
+      "nom": "PALESTINE — Metal Texture",
+      "productTypeId": "2963",
+      "produit": "Sweat à capuche unisexe oversize épais SPREAD",
+      "produitEn": "Oversized Heavyweight Unisex Hoodie",
+      "description": "Lettrage PALESTINE effet métal brossé, imprimé à la demande sur textile noir. Coton biologique, encre à l'eau, aucun gaspillage : produit seulement après commande.",
+      "prix": 54.99,
+      "images": [
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X50Y26D361204494W28000H15446/views/1,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/lettrage-palestine-effet-metal-brosse-imprime-a-la-demande-sur-textile-noir-coton-biologique-encre-a-leau-aucun-gaspillage-produit-seulement-ap.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T2963A1257PA9736PT17X50Y26D361204494W28000H15446/views/1,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/lettrage-palestine-effet-metal-brosse-imprime-a-la-demande-sur-textile-noir-coton-biologique-encre-a-leau-aucun-gaspillage-produit-seulement-ap.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X50Y26D361204494W28000H15446/views/2,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/lettrage-palestine-effet-metal-brosse-imprime-a-la-demande-sur-textile-noir-coton-biologique-encre-a-leau-aucun-gaspillage-produit-seulement-ap.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X50Y26D361204494W28000H15446/views/3,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/lettrage-palestine-effet-metal-brosse-imprime-a-la-demande-sur-textile-noir-coton-biologique-encre-a-leau-aucun-gaspillage-produit-seulement-ap.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X50Y26D361204494W28000H15446/views/4,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/lettrage-palestine-effet-metal-brosse-imprime-a-la-demande-sur-textile-noir-coton-biologique-encre-a-leau-aucun-gaspillage-produit-seulement-ap.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X50Y26D361204494W28000H15446/views/7,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/lettrage-palestine-effet-metal-brosse-imprime-a-la-demande-sur-textile-noir-coton-biologique-encre-a-leau-aucun-gaspillage-produit-seulement-ap.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X50Y26D361204494W28000H15446/views/13,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/lettrage-palestine-effet-metal-brosse-imprime-a-la-demande-sur-textile-noir-coton-biologique-encre-a-leau-aucun-gaspillage-produit-seulement-ap.jpg"
+      ],
+      "url": "https://de3xofficiel.myspreadshop.fr/palestine+metal+texture-A6b27a25e4eb6c937d53014e2?sellable=Qwv13p1adQULy2evwOVD-2963-23&appearance=1257",
       "tailles": [
         "S",
         "M",
@@ -679,6 +1209,285 @@
       }
     },
     {
+      "id": "barbarossa-hayreddin-lettrage-noir-2963",
+      "nom": "BARBAROSSA HAYREDDIN — Lettrage Noir",
+      "productTypeId": "2963",
+      "produit": "Sweat à capuche unisexe oversize épais SPREAD",
+      "produitEn": "Oversized Heavyweight Unisex Hoodie",
+      "description": "Barbarossa Hayreddin, lettrage noir pointu sur textile blanc oversize épais. Imprimé à la commande, zéro gaspillage. DE3X WEAR.",
+      "prix": 54.99,
+      "images": [
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1258PA9736PT17X30Y55D361198822W32000H16000/views/1,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/barbarossa-hayreddin-lettrage-noir-pointu-sur-textile-blanc-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-wear.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T2963A1258PA9736PT17X30Y55D361198822W32000H16000/views/1,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/barbarossa-hayreddin-lettrage-noir-pointu-sur-textile-blanc-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-wear.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1258PA9736PT17X30Y55D361198822W32000H16000/views/2,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/barbarossa-hayreddin-lettrage-noir-pointu-sur-textile-blanc-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-wear.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1258PA9736PT17X30Y55D361198822W32000H16000/views/3,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/barbarossa-hayreddin-lettrage-noir-pointu-sur-textile-blanc-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-wear.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1258PA9736PT17X30Y55D361198822W32000H16000/views/4,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/barbarossa-hayreddin-lettrage-noir-pointu-sur-textile-blanc-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-wear.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1258PA9736PT17X30Y55D361198822W32000H16000/views/7,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/barbarossa-hayreddin-lettrage-noir-pointu-sur-textile-blanc-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-wear.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1258PA9736PT17X30Y55D361198822W32000H16000/views/13,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/barbarossa-hayreddin-lettrage-noir-pointu-sur-textile-blanc-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-wear.jpg"
+      ],
+      "url": "https://de3xofficiel.myspreadshop.fr/barbarossa+hayreddin+lettrage+noir-A6b26b6736dbbe86868a28faa?sellable=gNOoOVo5zLI7a3z4VVq7-2963-22&appearance=1258",
+      "tailles": [
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "couleurs": [
+        "gris chiné",
+        "blanc"
+      ],
+      "fournisseur": "spreadshirt",
+      "matiere": {
+        "fr": {
+          "resume": "Sweat à capuche unisexe oversize épais en 70 % coton et 30 % polyester. Marque : SPREAD.",
+          "details": [
+            "Coupe oversize pour un look moderne et décontracté",
+            "Design intemporel pour des styles variés",
+            "Qualité durable pour un confort au quotidien",
+            "Grammage lourd : 400 g/m²",
+            "Composition : 70 % coton, 30 % polyester",
+            "Marque : SPREAD"
+          ],
+          "coupe": "taille normal"
+        },
+        "en": {
+          "resume": "Unisex oversized heavyweight hoodie in 70% cotton and 30% polyester. Brand: SPREAD.",
+          "details": [
+            "Oversized fit for a modern and laid-back look",
+            "Timeless design for versatile styling",
+            "Durable quality for everyday comfort",
+            "Heavy fabric weight: 400 g/m²",
+            "Material: 70% cotton, 30% polyester",
+            "Brand: SPREAD"
+          ],
+          "coupe": "normal fit"
+        }
+      }
+    },
+    {
+      "id": "barbarossa-hayreddin-lettrage-noir-4231",
+      "nom": "BARBAROSSA HAYREDDIN — Lettrage Noir",
+      "productTypeId": "4231",
+      "produit": "T-shirt unisexe boxy épais biologique Stanley/Stella",
+      "produitEn": "Boxy Heavyweight Unisex Organic T-Shirt by Stanley/Stella",
+      "description": "Barbarossa Hayreddin, lettrage noir pointu sur textile blanc oversize épais. Imprimé à la commande, zéro gaspillage. DE3X WEAR.",
+      "prix": 39.99,
+      "images": [
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T4231A1PA9156PT17X0Y118D361198822W32900H16450/views/1,width=650,height=650,appearanceId=1,backgroundColor=2f2f2f/barbarossa-hayreddin-lettrage-noir-pointu-sur-textile-blanc-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-wear.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T4231A1PA9156PT17X0Y118D361198822W32900H16450/views/1,width=650,height=650,appearanceId=1,backgroundColor=2f2f2f/barbarossa-hayreddin-lettrage-noir-pointu-sur-textile-blanc-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-wear.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T4231A1PA9156PT17X0Y118D361198822W32900H16450/views/2,width=650,height=650,appearanceId=1,backgroundColor=2f2f2f/barbarossa-hayreddin-lettrage-noir-pointu-sur-textile-blanc-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-wear.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T4231A1PA9156PT17X0Y118D361198822W32900H16450/views/3,width=650,height=650,appearanceId=1,backgroundColor=2f2f2f/barbarossa-hayreddin-lettrage-noir-pointu-sur-textile-blanc-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-wear.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T4231A1PA9156PT17X0Y118D361198822W32900H16450/views/4,width=650,height=650,appearanceId=1,backgroundColor=2f2f2f/barbarossa-hayreddin-lettrage-noir-pointu-sur-textile-blanc-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-wear.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T4231A1PA9156PT17X0Y118D361198822W32900H16450/views/12,width=650,height=650,appearanceId=1,backgroundColor=2f2f2f/barbarossa-hayreddin-lettrage-noir-pointu-sur-textile-blanc-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-wear.jpg"
+      ],
+      "url": "https://de3xofficiel.myspreadshop.fr/barbarossa+hayreddin+lettrage+noir-A6b26b6736dbbe86868a28faa?sellable=gNOoOVo5zLI7a3z4VVq7-4231-7&appearance=1",
+      "tailles": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "3XL"
+      ],
+      "couleurs": [
+        "gris brumeux",
+        "blanc"
+      ],
+      "fournisseur": "spreadshirt",
+      "matiere": {
+        "fr": {
+          "resume": "T-shirt unisexe épais à coupe boxy en 100 % coton bio.",
+          "details": [
+            "Coupe boxy avec épaules tombantes pour un look moderne et tendance",
+            "Tissu texturé résistant avec un toucher doux et luxueux",
+            "Col en côtes 1x1 pour un maintien optimal et une bonne tenue",
+            "Surpiqûre invisible aux manches et à l’ourlet inférieur pour une finition durable",
+            "Bande de propreté en tissu principal pour plus de confort",
+            "Grammage : 280 g/m²",
+            "Composition : 100 % coton bio",
+            "Marque : Stanley/Stella"
+          ],
+          "coupe": "taille normal"
+        },
+        "en": {
+          "resume": "Heavyweight unisex boxy T-shirt made from 100% organic cotton.",
+          "details": [
+            "Boxy fit with dropped shoulders for a modern, on-trend look",
+            "Durable textured fabric with a soft, luxurious handfeel",
+            "1x1 ribbed collar for optimal fit and shape retention",
+            "Blind stitching at sleeves and hem for long-lasting durability",
+            "Self-fabric neck tape for added comfort",
+            "Fabric weight: 280 g/m²",
+            "Material: 100% organic cotton",
+            "Brand: Stanley/Stella"
+          ],
+          "coupe": "normal fit"
+        }
+      }
+    },
+    {
+      "id": "palestine-lettrage-gothique-noir-1089",
+      "nom": "PALESTINE — Lettrage Gothique Noir",
+      "productTypeId": "1089",
+      "produit": "Bonnet en jersey",
+      "produitEn": "Jersey Beanie",
+      "description": "Palestine en lettrage gothique noir pointu sur textile blanc oversize épais. Imprimé à la commande, zéro gaspillage. DE3X WEAR — LA RUE PARLE.",
+      "prix": 16.5,
+      "images": [
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T1089A231PA4283PT17X0Y19D361197605W13441H6066/views/1,width=650,height=650,appearanceId=231,backgroundColor=2f2f2f/palestine-en-lettrage-gothique-noir-pointu-sur-textile-blanc-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-wear-la-rue-parle.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T1089A231PA4283PT17X0Y19D361197605W13441H6066/views/1,width=650,height=650,appearanceId=231,backgroundColor=2f2f2f/palestine-en-lettrage-gothique-noir-pointu-sur-textile-blanc-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-wear-la-rue-parle.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T1089A231PA4283PT17X0Y19D361197605W13441H6066/views/12,width=650,height=650,appearanceId=231,backgroundColor=2f2f2f/palestine-en-lettrage-gothique-noir-pointu-sur-textile-blanc-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-wear-la-rue-parle.jpg"
+      ],
+      "url": "https://de3xofficiel.myspreadshop.fr/palestine+lettrage+gothique+noir-A6b2692b56dbbe8686806e3c8?sellable=YD1ak0anLOhBM21lQvz8-1089-36&appearance=231",
+      "tailles": [
+        "taille unique"
+      ],
+      "couleurs": [
+        "gris chiné"
+      ],
+      "fournisseur": "spreadshirt",
+      "matiere": {
+        "fr": {
+          "resume": "Bonnet élastique offrant à votre look une touche de décontraction en toute saison. 63 % polyester, 32 % coton, 5 % élasthanne Marque : Build Your Brand",
+          "details": [
+            "Depuis longtemps, le beanie est un grand classique parmi les bonnets : véritable accessoire de mode, il ajoute une touche de désinvolture à votre look. À porter en toute saison, pour femmes ou hommes, c’est LE compagnon universel par excellence.",
+            "Tissu élastique uni, épousant la forme de la crâne.",
+            "Style décontracté typique avec l’arrière du bonnet retombant légèrement.",
+            "En jersey doublé : 170 g/m²",
+            "Composition : 63 % polyester, 32 % coton, 5 % élasthanne"
+          ],
+          "coupe": "taille normal"
+        },
+        "en": {
+          "resume": "Relaxed hat for inside or outside, stretch quality. 63% polyester, 32% cotton, 5% spandex Brand: Build Your Brand",
+          "details": [
+            "An all-time classic in terms of trendy hat gear: the beanie is a stylish accessory to lend a relaxed touch to any look. A universal companion for men or women in any season, whether you wear it inside or outside .",
+            "Smooth stretch quality to fit any head.",
+            "Slightly longer at the back of the head.",
+            "Double-layered jersey fabrics. 170g/m²",
+            "Material: 63% polyester, 32% cotton, 5% spandex"
+          ],
+          "coupe": "normal fit"
+        }
+      }
+    },
+    {
+      "id": "palestine-lettrage-gothique-noir-2963",
+      "nom": "PALESTINE — Lettrage Gothique Noir",
+      "productTypeId": "2963",
+      "produit": "Sweat à capuche unisexe oversize épais SPREAD",
+      "produitEn": "Oversized Heavyweight Unisex Hoodie",
+      "description": "Palestine en lettrage gothique noir pointu sur textile blanc oversize épais. Imprimé à la commande, zéro gaspillage. DE3X WEAR — LA RUE PARLE.",
+      "prix": 54.99,
+      "images": [
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1258PA9736PT17X27Y14D361197605W32600H14713/views/1,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/palestine-en-lettrage-gothique-noir-pointu-sur-textile-blanc-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-wear-la-rue-parle.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T2963A1258PA9736PT17X27Y14D361197605W32600H14713/views/1,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/palestine-en-lettrage-gothique-noir-pointu-sur-textile-blanc-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-wear-la-rue-parle.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1258PA9736PT17X27Y14D361197605W32600H14713/views/2,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/palestine-en-lettrage-gothique-noir-pointu-sur-textile-blanc-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-wear-la-rue-parle.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1258PA9736PT17X27Y14D361197605W32600H14713/views/3,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/palestine-en-lettrage-gothique-noir-pointu-sur-textile-blanc-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-wear-la-rue-parle.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1258PA9736PT17X27Y14D361197605W32600H14713/views/4,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/palestine-en-lettrage-gothique-noir-pointu-sur-textile-blanc-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-wear-la-rue-parle.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1258PA9736PT17X27Y14D361197605W32600H14713/views/7,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/palestine-en-lettrage-gothique-noir-pointu-sur-textile-blanc-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-wear-la-rue-parle.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1258PA9736PT17X27Y14D361197605W32600H14713/views/13,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/palestine-en-lettrage-gothique-noir-pointu-sur-textile-blanc-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-wear-la-rue-parle.jpg"
+      ],
+      "url": "https://de3xofficiel.myspreadshop.fr/palestine+lettrage+gothique+noir-A6b2692b56dbbe8686806e3c8?sellable=YD1ak0anLOhBM21lQvz8-2963-22&appearance=1258",
+      "tailles": [
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "couleurs": [
+        "blanc"
+      ],
+      "fournisseur": "spreadshirt",
+      "matiere": {
+        "fr": {
+          "resume": "Sweat à capuche unisexe oversize épais en 70 % coton et 30 % polyester. Marque : SPREAD.",
+          "details": [
+            "Coupe oversize pour un look moderne et décontracté",
+            "Design intemporel pour des styles variés",
+            "Qualité durable pour un confort au quotidien",
+            "Grammage lourd : 400 g/m²",
+            "Composition : 70 % coton, 30 % polyester",
+            "Marque : SPREAD"
+          ],
+          "coupe": "taille normal"
+        },
+        "en": {
+          "resume": "Unisex oversized heavyweight hoodie in 70% cotton and 30% polyester. Brand: SPREAD.",
+          "details": [
+            "Oversized fit for a modern and laid-back look",
+            "Timeless design for versatile styling",
+            "Durable quality for everyday comfort",
+            "Heavy fabric weight: 400 g/m²",
+            "Material: 70% cotton, 30% polyester",
+            "Brand: SPREAD"
+          ],
+          "coupe": "normal fit"
+        }
+      }
+    },
+    {
+      "id": "palestine-lettrage-gothique-noir-4231",
+      "nom": "PALESTINE — Lettrage Gothique Noir",
+      "productTypeId": "4231",
+      "produit": "T-shirt unisexe boxy épais biologique Stanley/Stella",
+      "produitEn": "Boxy Heavyweight Unisex Organic T-Shirt by Stanley/Stella",
+      "description": "Palestine en lettrage gothique noir pointu sur textile blanc oversize épais. Imprimé à la commande, zéro gaspillage. DE3X WEAR — LA RUE PARLE.",
+      "prix": 39.99,
+      "images": [
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T4231A1PA9156PT17X0Y74D361197605W32900H14848/views/1,width=650,height=650,appearanceId=1,backgroundColor=2f2f2f/palestine-en-lettrage-gothique-noir-pointu-sur-textile-blanc-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-wear-la-rue-parle.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T4231A1PA9156PT17X0Y74D361197605W32900H14848/views/1,width=650,height=650,appearanceId=1,backgroundColor=2f2f2f/palestine-en-lettrage-gothique-noir-pointu-sur-textile-blanc-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-wear-la-rue-parle.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T4231A1PA9156PT17X0Y74D361197605W32900H14848/views/2,width=650,height=650,appearanceId=1,backgroundColor=2f2f2f/palestine-en-lettrage-gothique-noir-pointu-sur-textile-blanc-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-wear-la-rue-parle.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T4231A1PA9156PT17X0Y74D361197605W32900H14848/views/3,width=650,height=650,appearanceId=1,backgroundColor=2f2f2f/palestine-en-lettrage-gothique-noir-pointu-sur-textile-blanc-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-wear-la-rue-parle.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T4231A1PA9156PT17X0Y74D361197605W32900H14848/views/4,width=650,height=650,appearanceId=1,backgroundColor=2f2f2f/palestine-en-lettrage-gothique-noir-pointu-sur-textile-blanc-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-wear-la-rue-parle.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T4231A1PA9156PT17X0Y74D361197605W32900H14848/views/12,width=650,height=650,appearanceId=1,backgroundColor=2f2f2f/palestine-en-lettrage-gothique-noir-pointu-sur-textile-blanc-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-wear-la-rue-parle.jpg"
+      ],
+      "url": "https://de3xofficiel.myspreadshop.fr/palestine+lettrage+gothique+noir-A6b2692b56dbbe8686806e3c8?sellable=YD1ak0anLOhBM21lQvz8-4231-7&appearance=1",
+      "tailles": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "3XL"
+      ],
+      "couleurs": [
+        "gris brumeux",
+        "blanc"
+      ],
+      "fournisseur": "spreadshirt",
+      "matiere": {
+        "fr": {
+          "resume": "T-shirt unisexe épais à coupe boxy en 100 % coton bio.",
+          "details": [
+            "Coupe boxy avec épaules tombantes pour un look moderne et tendance",
+            "Tissu texturé résistant avec un toucher doux et luxueux",
+            "Col en côtes 1x1 pour un maintien optimal et une bonne tenue",
+            "Surpiqûre invisible aux manches et à l’ourlet inférieur pour une finition durable",
+            "Bande de propreté en tissu principal pour plus de confort",
+            "Grammage : 280 g/m²",
+            "Composition : 100 % coton bio",
+            "Marque : Stanley/Stella"
+          ],
+          "coupe": "taille normal"
+        },
+        "en": {
+          "resume": "Heavyweight unisex boxy T-shirt made from 100% organic cotton.",
+          "details": [
+            "Boxy fit with dropped shoulders for a modern, on-trend look",
+            "Durable textured fabric with a soft, luxurious handfeel",
+            "1x1 ribbed collar for optimal fit and shape retention",
+            "Blind stitching at sleeves and hem for long-lasting durability",
+            "Self-fabric neck tape for added comfort",
+            "Fabric weight: 280 g/m²",
+            "Material: 100% organic cotton",
+            "Brand: Stanley/Stella"
+          ],
+          "coupe": "normal fit"
+        }
+      }
+    },
+    {
       "id": "barbarossa-hayreddin-galere-ottomane-2963",
       "nom": "BARBAROSSA HAYREDDIN — Galère Ottomane",
       "productTypeId": "2963",
@@ -804,13 +1613,13 @@
       "description": "Salah ad-Din 1187, aigle ayyoubide gravé et lettrage death metal, blanc sur hoodie noir oversize épais. Imprimé à la commande, zéro gaspillage. DE3X WEAR.",
       "prix": 54.99,
       "images": [
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X80Y65D361197566W28000H14000/views/1,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/salah-ad-din-1187-aigle-ayyoubide-grave-et-lettrage-death-metal-blanc-sur-hoodie-noir-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-w.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T2963A1257PA9736PT17X80Y65D361197566W28000H14000/views/1,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/salah-ad-din-1187-aigle-ayyoubide-grave-et-lettrage-death-metal-blanc-sur-hoodie-noir-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-w.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X80Y65D361197566W28000H14000/views/2,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/salah-ad-din-1187-aigle-ayyoubide-grave-et-lettrage-death-metal-blanc-sur-hoodie-noir-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-w.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X80Y65D361197566W28000H14000/views/3,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/salah-ad-din-1187-aigle-ayyoubide-grave-et-lettrage-death-metal-blanc-sur-hoodie-noir-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-w.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X80Y65D361197566W28000H14000/views/4,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/salah-ad-din-1187-aigle-ayyoubide-grave-et-lettrage-death-metal-blanc-sur-hoodie-noir-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-w.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X80Y65D361197566W28000H14000/views/7,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/salah-ad-din-1187-aigle-ayyoubide-grave-et-lettrage-death-metal-blanc-sur-hoodie-noir-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-w.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X80Y65D361197566W28000H14000/views/13,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/salah-ad-din-1187-aigle-ayyoubide-grave-et-lettrage-death-metal-blanc-sur-hoodie-noir-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-w.jpg"
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X50Y65D361197566W28000H14000/views/1,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/salah-ad-din-1187-aigle-ayyoubide-grave-et-lettrage-death-metal-blanc-sur-hoodie-noir-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-w.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T2963A1257PA9736PT17X50Y65D361197566W28000H14000/views/1,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/salah-ad-din-1187-aigle-ayyoubide-grave-et-lettrage-death-metal-blanc-sur-hoodie-noir-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-w.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X50Y65D361197566W28000H14000/views/2,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/salah-ad-din-1187-aigle-ayyoubide-grave-et-lettrage-death-metal-blanc-sur-hoodie-noir-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-w.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X50Y65D361197566W28000H14000/views/3,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/salah-ad-din-1187-aigle-ayyoubide-grave-et-lettrage-death-metal-blanc-sur-hoodie-noir-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-w.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X50Y65D361197566W28000H14000/views/4,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/salah-ad-din-1187-aigle-ayyoubide-grave-et-lettrage-death-metal-blanc-sur-hoodie-noir-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-w.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X50Y65D361197566W28000H14000/views/7,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/salah-ad-din-1187-aigle-ayyoubide-grave-et-lettrage-death-metal-blanc-sur-hoodie-noir-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-w.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X50Y65D361197566W28000H14000/views/13,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/salah-ad-din-1187-aigle-ayyoubide-grave-et-lettrage-death-metal-blanc-sur-hoodie-noir-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x-w.jpg"
       ],
       "url": "https://de3xofficiel.myspreadshop.fr/salah+ad+din+aigle+ayyoubide+1187-A6b2692faeedd245e01172490?sellable=Emd9EXnBbGhr9xYavg1q-2963-22&appearance=1257",
       "tailles": [
@@ -852,153 +1661,20 @@
       }
     },
     {
-      "id": "salah-ad-din-aigle-ayyoubide-1187-4231",
-      "nom": "SALAH AD-DIN — Aigle Ayyoubide 1187",
-      "productTypeId": "4231",
-      "produit": "T-shirt unisexe boxy épais biologique Stanley/Stella",
-      "produitEn": "Boxy Heavyweight Unisex Organic T-Shirt by Stanley/Stella",
-      "description": "Salah ad-Din 1187, aigle ayyoubide gravé et lettrage death metal, blanc sur textile noir oversize épais. Imprimé à la commande, zéro gaspillage. DE3X WEAR.",
-      "prix": 39.99,
-      "images": [
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T4231A2PA9156PT17X60Y33D361196561W20999H33313/views/1,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/salah-ad-din-1187-aigle-ayyoubide-grave-et-lettrage-death-metal-blanc-sur-textile-noir-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T4231A2PA9156PT17X60Y33D361196561W20999H33313/views/1,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/salah-ad-din-1187-aigle-ayyoubide-grave-et-lettrage-death-metal-blanc-sur-textile-noir-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T4231A2PA9156PT17X60Y33D361196561W20999H33313/views/2,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/salah-ad-din-1187-aigle-ayyoubide-grave-et-lettrage-death-metal-blanc-sur-textile-noir-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T4231A2PA9156PT17X60Y33D361196561W20999H33313/views/3,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/salah-ad-din-1187-aigle-ayyoubide-grave-et-lettrage-death-metal-blanc-sur-textile-noir-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T4231A2PA9156PT17X60Y33D361196561W20999H33313/views/4,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/salah-ad-din-1187-aigle-ayyoubide-grave-et-lettrage-death-metal-blanc-sur-textile-noir-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T4231A2PA9156PT17X60Y33D361196561W20999H33313/views/12,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/salah-ad-din-1187-aigle-ayyoubide-grave-et-lettrage-death-metal-blanc-sur-textile-noir-oversize-epais-imprime-a-la-commande-zero-gaspillage-de3x.jpg"
-      ],
-      "url": "https://de3xofficiel.myspreadshop.fr/salah+ad+din+aigle+ayyoubide+1187-A6b267a3f4eb6c937d543ca9b?sellable=2ndmGNM2BdfG91dLx43j-4231-7&appearance=2",
-      "tailles": [
-        "XS",
-        "S",
-        "M",
-        "L",
-        "XL",
-        "XXL",
-        "3XL"
-      ],
-      "couleurs": [
-        "noir"
-      ],
-      "fournisseur": "spreadshirt",
-      "matiere": {
-        "fr": {
-          "resume": "T-shirt unisexe épais à coupe boxy en 100 % coton bio.",
-          "details": [
-            "Coupe boxy avec épaules tombantes pour un look moderne et tendance",
-            "Tissu texturé résistant avec un toucher doux et luxueux",
-            "Col en côtes 1x1 pour un maintien optimal et une bonne tenue",
-            "Surpiqûre invisible aux manches et à l’ourlet inférieur pour une finition durable",
-            "Bande de propreté en tissu principal pour plus de confort",
-            "Grammage : 280 g/m²",
-            "Composition : 100 % coton bio",
-            "Marque : Stanley/Stella"
-          ],
-          "coupe": "taille normal"
-        },
-        "en": {
-          "resume": "Heavyweight unisex boxy T-shirt made from 100% organic cotton.",
-          "details": [
-            "Boxy fit with dropped shoulders for a modern, on-trend look",
-            "Durable textured fabric with a soft, luxurious handfeel",
-            "1x1 ribbed collar for optimal fit and shape retention",
-            "Blind stitching at sleeves and hem for long-lasting durability",
-            "Self-fabric neck tape for added comfort",
-            "Fabric weight: 280 g/m²",
-            "Material: 100% organic cotton",
-            "Brand: Stanley/Stella"
-          ],
-          "coupe": "normal fit"
-        }
-      }
-    },
-    {
-      "id": "c-ur-keffieh-premium-dos-20",
-      "nom": "Cœur Keffieh — Premium Dos",
-      "productTypeId": "20",
-      "produit": "Sweat à capuche Premium bio Homme",
-      "produitEn": "Men’s Premium Organic Hoodie",
-      "description": "Cœur anatomique en keffieh noir, imprimé en grand au dos sur blanc. Pièce premium fabriquée à la demande, sans surproduction, à garder longtemps.",
-      "prix": 60.99,
-      "images": [
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T20A1PA8411PT17X48Y20D361185041W29299H44934/views/2,width=650,height=650,appearanceId=1,backgroundColor=2f2f2f/coeur-anatomique-en-keffieh-noir-imprime-en-grand-au-dos-sur-blanc-piece-premium-fabriquee-a-la-demande-sans-surproduction-a-garder-longtemps.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T20A1PA8411PT17X48Y20D361185041W29299H44934/views/2,width=650,height=650,appearanceId=1,backgroundColor=2f2f2f/coeur-anatomique-en-keffieh-noir-imprime-en-grand-au-dos-sur-blanc-piece-premium-fabriquee-a-la-demande-sans-surproduction-a-garder-longtemps.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T20A1PA8411PT17X48Y20D361185041W29299H44934/views/1,width=650,height=650,appearanceId=1,backgroundColor=2f2f2f/coeur-anatomique-en-keffieh-noir-imprime-en-grand-au-dos-sur-blanc-piece-premium-fabriquee-a-la-demande-sans-surproduction-a-garder-longtemps.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T20A1PA8411PT17X48Y20D361185041W29299H44934/views/3,width=650,height=650,appearanceId=1,backgroundColor=2f2f2f/coeur-anatomique-en-keffieh-noir-imprime-en-grand-au-dos-sur-blanc-piece-premium-fabriquee-a-la-demande-sans-surproduction-a-garder-longtemps.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T20A1PA8411PT17X48Y20D361185041W29299H44934/views/4,width=650,height=650,appearanceId=1,backgroundColor=2f2f2f/coeur-anatomique-en-keffieh-noir-imprime-en-grand-au-dos-sur-blanc-piece-premium-fabriquee-a-la-demande-sans-surproduction-a-garder-longtemps.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T20A1PA8411PT17X48Y20D361185041W29299H44934/views/5,width=650,height=650,appearanceId=1,backgroundColor=2f2f2f/coeur-anatomique-en-keffieh-noir-imprime-en-grand-au-dos-sur-blanc-piece-premium-fabriquee-a-la-demande-sans-surproduction-a-garder-longtemps.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T20A1PA8411PT17X48Y20D361185041W29299H44934/views/6,width=650,height=650,appearanceId=1,backgroundColor=2f2f2f/coeur-anatomique-en-keffieh-noir-imprime-en-grand-au-dos-sur-blanc-piece-premium-fabriquee-a-la-demande-sans-surproduction-a-garder-longtemps.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T20A1PA8411PT17X48Y20D361185041W29299H44934/views/7,width=650,height=650,appearanceId=1,backgroundColor=2f2f2f/coeur-anatomique-en-keffieh-noir-imprime-en-grand-au-dos-sur-blanc-piece-premium-fabriquee-a-la-demande-sans-surproduction-a-garder-longtemps.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T20A1PA8411PT17X48Y20D361185041W29299H44934/views/13,width=650,height=650,appearanceId=1,backgroundColor=2f2f2f/coeur-anatomique-en-keffieh-noir-imprime-en-grand-au-dos-sur-blanc-piece-premium-fabriquee-a-la-demande-sans-surproduction-a-garder-longtemps.jpg"
-      ],
-      "url": "https://de3xofficiel.myspreadshop.fr/c+ur+keffieh+premium+dos-A6b25117c6dbbe86868b5ca33?sellable=pNe31Gy9wdT4rxDEbnbN-20-22&appearance=1",
-      "tailles": [
-        "XS",
-        "S",
-        "M",
-        "L",
-        "XL",
-        "XXL",
-        "3XL",
-        "4XL",
-        "5XL"
-      ],
-      "couleurs": [
-        "bleu clair",
-        "blanc"
-      ],
-      "fournisseur": "spreadshirt",
-      "matiere": {
-        "fr": {
-          "resume": "Sweat à capuche Premium chaud et douillet pour hommes de la collection SPREAD. 70 % coton biologique, 30% polyester recyclé. Marque : SPREAD.",
-          "details": [
-            "La collection SPREAD est synonyme de produits de qualité, garantissant les meilleurs résultats d’impression. Le large choix de tailles convient parfaitement aux besoins des grands comme des plus petits. Notre sweat à capuche Premium est particulièrement épais et moelleux, ce qui vous confère chaleur et confort en toute occasion.",
-            "Poche kangourou",
-            "Bords côtelés élastiques aux poignets et à la taille ton sur ton",
-            "Capuche avec cordon de serrage de couleur assortie et œillets brodés",
-            "Coupe normale pour un ajustement optimal",
-            "Tissu épais de grande qualité : 300 g/m²",
-            "Composition : 70 % coton bio, 30 % polyester recyclé",
-            "Polaire douce avec intérieur gratté pour une sensation agréable",
-            "Petite étiquette plate noire latérale avec un contour blanc en forme de cœur",
-            "Marque : SPREAD"
-          ],
-          "coupe": "taille normal"
-        },
-        "en": {
-          "resume": "Warm and cosy premium hoodie for men from the SPREAD Collection. 70% organic cotton, 30% recycled polyester. Brand: SPREAD.",
-          "details": [
-            "The SPREAD Collection stands for best-possible print results on top-quality products. A huge range of sizes makes sure that our gear fits everyone, big and small alike. Our premium hoodie is especially thick and fleecy for warmth and cosiness whatever you’re up to.",
-            "Kangaroo pouch on front",
-            "Elastic rib cuffs on the sleeves and bottom hem in colour matching hoodie",
-            "Hood with matching-coloured drawstring and embroidered eyelets",
-            "Regular fit",
-            "High-quality, heavyweight fabric: 300 g/m²",
-            "Material: 70% organic cotton, 30% recycled polyester",
-            "Material type: soft fleece with brushed inner lining for comfort",
-            "Branding: small black flag label with white heart outline in side seam",
-            "Please note: the fit may vary slightly in white & black",
-            "Brand: SPREAD"
-          ],
-          "coupe": "normal fit"
-        }
-      }
-    },
-    {
       "id": "c-ur-keffieh-premium-dos-2940",
-      "nom": "Cœur Keffieh — Premium Dos",
+      "nom": "CŒUR keffieh — premium dos",
       "productTypeId": "2940",
       "produit": "T-shirt Premium bio oversize Unisexe",
       "produitEn": "Unisex Premium Oversized Organic T-Shirt",
-      "description": "Cœur anatomique en keffieh noir, imprimé en grand au dos sur blanc. Pièce premium fabriquée à la demande, sans surproduction, à garder longtemps.",
+      "description": "Cœur anatomique en keffieh noir, imprimé en grand au dos sur blanc. HOODIE et tee premium fabriqués à la demande, sans surproduction, à garder longtemps.",
       "prix": 45.99,
       "images": [
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2940A1258PA8491PT17X48Y20D361185041W29299H44934/views/2,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/coeur-anatomique-en-keffieh-noir-imprime-en-grand-au-dos-sur-blanc-piece-premium-fabriquee-a-la-demande-sans-surproduction-a-garder-longtemps.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T2940A1258PA8491PT17X48Y20D361185041W29299H44934/views/2,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/coeur-anatomique-en-keffieh-noir-imprime-en-grand-au-dos-sur-blanc-piece-premium-fabriquee-a-la-demande-sans-surproduction-a-garder-longtemps.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2940A1258PA8491PT17X48Y20D361185041W29299H44934/views/1,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/coeur-anatomique-en-keffieh-noir-imprime-en-grand-au-dos-sur-blanc-piece-premium-fabriquee-a-la-demande-sans-surproduction-a-garder-longtemps.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2940A1258PA8491PT17X48Y20D361185041W29299H44934/views/3,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/coeur-anatomique-en-keffieh-noir-imprime-en-grand-au-dos-sur-blanc-piece-premium-fabriquee-a-la-demande-sans-surproduction-a-garder-longtemps.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2940A1258PA8491PT17X48Y20D361185041W29299H44934/views/4,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/coeur-anatomique-en-keffieh-noir-imprime-en-grand-au-dos-sur-blanc-piece-premium-fabriquee-a-la-demande-sans-surproduction-a-garder-longtemps.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2940A1258PA8491PT17X48Y20D361185041W29299H44934/views/13,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/coeur-anatomique-en-keffieh-noir-imprime-en-grand-au-dos-sur-blanc-piece-premium-fabriquee-a-la-demande-sans-surproduction-a-garder-longtemps.jpg"
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2940A1258PA8491PT17X48Y20D361185041W29299H44934/views/2,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/coeur-anatomique-en-keffieh-noir-imprime-en-grand-au-dos-sur-blanc-hoodie-et-tee-premium-fabriques-a-la-demande-sans-surproduction-a-garder-longtem.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T2940A1258PA8491PT17X48Y20D361185041W29299H44934/views/2,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/coeur-anatomique-en-keffieh-noir-imprime-en-grand-au-dos-sur-blanc-hoodie-et-tee-premium-fabriques-a-la-demande-sans-surproduction-a-garder-longtem.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2940A1258PA8491PT17X48Y20D361185041W29299H44934/views/1,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/coeur-anatomique-en-keffieh-noir-imprime-en-grand-au-dos-sur-blanc-hoodie-et-tee-premium-fabriques-a-la-demande-sans-surproduction-a-garder-longtem.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2940A1258PA8491PT17X48Y20D361185041W29299H44934/views/3,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/coeur-anatomique-en-keffieh-noir-imprime-en-grand-au-dos-sur-blanc-hoodie-et-tee-premium-fabriques-a-la-demande-sans-surproduction-a-garder-longtem.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2940A1258PA8491PT17X48Y20D361185041W29299H44934/views/4,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/coeur-anatomique-en-keffieh-noir-imprime-en-grand-au-dos-sur-blanc-hoodie-et-tee-premium-fabriques-a-la-demande-sans-surproduction-a-garder-longtem.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2940A1258PA8491PT17X48Y20D361185041W29299H44934/views/13,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/coeur-anatomique-en-keffieh-noir-imprime-en-grand-au-dos-sur-blanc-hoodie-et-tee-premium-fabriques-a-la-demande-sans-surproduction-a-garder-longtem.jpg"
       ],
       "url": "https://de3xofficiel.myspreadshop.fr/c+ur+keffieh+premium+dos-A6b25117c6dbbe86868b5ca33?sellable=pNe31Gy9wdT4rxDEbnbN-2940-7&appearance=1258",
       "tailles": [
@@ -1050,71 +1726,53 @@
       }
     },
     {
-      "id": "palestine-lettrage-gothique-20",
-      "nom": "Palestine — Lettrage Gothique",
-      "productTypeId": "20",
-      "produit": "Sweat à capuche Premium bio Homme",
-      "produitEn": "Men’s Premium Organic Hoodie",
-      "description": "Palestine en lettrage gothique blanc pointu, esprit métal sur noir. Hoodie et tee imprimés à la demande, pensés pour durer sans surproduction.",
-      "prix": 60.99,
+      "id": "c-ur-keffieh-premium-dos-2963",
+      "nom": "CŒUR keffieh — premium dos",
+      "productTypeId": "2963",
+      "produit": "Sweat à capuche unisexe oversize épais SPREAD",
+      "produitEn": "Oversized Heavyweight Unisex Hoodie",
+      "description": "Cœur anatomique en keffieh noir, imprimé en grand au dos sur blanc. HOODIE et tee premium fabriqués à la demande, sans surproduction, à garder longtemps.",
+      "prix": 54.99,
       "images": [
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T20A2PA8410PT17X55Y29D361185070W28000H12637/views/1,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/palestine-en-lettrage-gothique-blanc-pointu-esprit-metal-sur-noir-hoodie-et-tee-imprimes-a-la-demande-penses-pour-durer-sans-surproduction.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T20A2PA8410PT17X55Y29D361185070W28000H12637/views/1,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/palestine-en-lettrage-gothique-blanc-pointu-esprit-metal-sur-noir-hoodie-et-tee-imprimes-a-la-demande-penses-pour-durer-sans-surproduction.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T20A2PA8410PT17X55Y29D361185070W28000H12637/views/2,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/palestine-en-lettrage-gothique-blanc-pointu-esprit-metal-sur-noir-hoodie-et-tee-imprimes-a-la-demande-penses-pour-durer-sans-surproduction.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T20A2PA8410PT17X55Y29D361185070W28000H12637/views/3,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/palestine-en-lettrage-gothique-blanc-pointu-esprit-metal-sur-noir-hoodie-et-tee-imprimes-a-la-demande-penses-pour-durer-sans-surproduction.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T20A2PA8410PT17X55Y29D361185070W28000H12637/views/4,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/palestine-en-lettrage-gothique-blanc-pointu-esprit-metal-sur-noir-hoodie-et-tee-imprimes-a-la-demande-penses-pour-durer-sans-surproduction.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T20A2PA8410PT17X55Y29D361185070W28000H12637/views/5,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/palestine-en-lettrage-gothique-blanc-pointu-esprit-metal-sur-noir-hoodie-et-tee-imprimes-a-la-demande-penses-pour-durer-sans-surproduction.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T20A2PA8410PT17X55Y29D361185070W28000H12637/views/6,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/palestine-en-lettrage-gothique-blanc-pointu-esprit-metal-sur-noir-hoodie-et-tee-imprimes-a-la-demande-penses-pour-durer-sans-surproduction.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T20A2PA8410PT17X55Y29D361185070W28000H12637/views/7,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/palestine-en-lettrage-gothique-blanc-pointu-esprit-metal-sur-noir-hoodie-et-tee-imprimes-a-la-demande-penses-pour-durer-sans-surproduction.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T20A2PA8410PT17X55Y29D361185070W28000H12637/views/13,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/palestine-en-lettrage-gothique-blanc-pointu-esprit-metal-sur-noir-hoodie-et-tee-imprimes-a-la-demande-penses-pour-durer-sans-surproduction.jpg"
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1258PA9737PT17X86Y81D361185041W20699H31745/views/2,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/coeur-anatomique-en-keffieh-noir-imprime-en-grand-au-dos-sur-blanc-hoodie-et-tee-premium-fabriques-a-la-demande-sans-surproduction-a-garder-longtem.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T2963A1258PA9737PT17X86Y81D361185041W20699H31745/views/2,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/coeur-anatomique-en-keffieh-noir-imprime-en-grand-au-dos-sur-blanc-hoodie-et-tee-premium-fabriques-a-la-demande-sans-surproduction-a-garder-longtem.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1258PA9737PT17X86Y81D361185041W20699H31745/views/1,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/coeur-anatomique-en-keffieh-noir-imprime-en-grand-au-dos-sur-blanc-hoodie-et-tee-premium-fabriques-a-la-demande-sans-surproduction-a-garder-longtem.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1258PA9737PT17X86Y81D361185041W20699H31745/views/3,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/coeur-anatomique-en-keffieh-noir-imprime-en-grand-au-dos-sur-blanc-hoodie-et-tee-premium-fabriques-a-la-demande-sans-surproduction-a-garder-longtem.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1258PA9737PT17X86Y81D361185041W20699H31745/views/4,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/coeur-anatomique-en-keffieh-noir-imprime-en-grand-au-dos-sur-blanc-hoodie-et-tee-premium-fabriques-a-la-demande-sans-surproduction-a-garder-longtem.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1258PA9737PT17X86Y81D361185041W20699H31745/views/7,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/coeur-anatomique-en-keffieh-noir-imprime-en-grand-au-dos-sur-blanc-hoodie-et-tee-premium-fabriques-a-la-demande-sans-surproduction-a-garder-longtem.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1258PA9737PT17X86Y81D361185041W20699H31745/views/13,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/coeur-anatomique-en-keffieh-noir-imprime-en-grand-au-dos-sur-blanc-hoodie-et-tee-premium-fabriques-a-la-demande-sans-surproduction-a-garder-longtem.jpg"
       ],
-      "url": "https://de3xofficiel.myspreadshop.fr/palestine+lettrage+gothique-A6b2511eb4eb6c937d55660b4?sellable=Nn8lr59eOkU1GLJgq5gn-20-22&appearance=2",
+      "url": "https://de3xofficiel.myspreadshop.fr/c+ur+keffieh+premium+dos-A6b25117c6dbbe86868b5ca33?sellable=pNe31Gy9wdT4rxDEbnbN-2963-22&appearance=1258",
       "tailles": [
-        "XS",
-        "S",
-        "M",
         "L",
         "XL",
-        "XXL",
-        "3XL",
-        "4XL",
-        "5XL"
+        "XXL"
       ],
       "couleurs": [
-        "bleu clair",
-        "noir"
+        "blanc"
       ],
       "fournisseur": "spreadshirt",
       "matiere": {
         "fr": {
-          "resume": "Sweat à capuche Premium chaud et douillet pour hommes de la collection SPREAD. 70 % coton biologique, 30% polyester recyclé. Marque : SPREAD.",
+          "resume": "Sweat à capuche unisexe oversize épais en 70 % coton et 30 % polyester. Marque : SPREAD.",
           "details": [
-            "La collection SPREAD est synonyme de produits de qualité, garantissant les meilleurs résultats d’impression. Le large choix de tailles convient parfaitement aux besoins des grands comme des plus petits. Notre sweat à capuche Premium est particulièrement épais et moelleux, ce qui vous confère chaleur et confort en toute occasion.",
-            "Poche kangourou",
-            "Bords côtelés élastiques aux poignets et à la taille ton sur ton",
-            "Capuche avec cordon de serrage de couleur assortie et œillets brodés",
-            "Coupe normale pour un ajustement optimal",
-            "Tissu épais de grande qualité : 300 g/m²",
-            "Composition : 70 % coton bio, 30 % polyester recyclé",
-            "Polaire douce avec intérieur gratté pour une sensation agréable",
-            "Petite étiquette plate noire latérale avec un contour blanc en forme de cœur",
+            "Coupe oversize pour un look moderne et décontracté",
+            "Design intemporel pour des styles variés",
+            "Qualité durable pour un confort au quotidien",
+            "Grammage lourd : 400 g/m²",
+            "Composition : 70 % coton, 30 % polyester",
             "Marque : SPREAD"
           ],
           "coupe": "taille normal"
         },
         "en": {
-          "resume": "Warm and cosy premium hoodie for men from the SPREAD Collection. 70% organic cotton, 30% recycled polyester. Brand: SPREAD.",
+          "resume": "Unisex oversized heavyweight hoodie in 70% cotton and 30% polyester. Brand: SPREAD.",
           "details": [
-            "The SPREAD Collection stands for best-possible print results on top-quality products. A huge range of sizes makes sure that our gear fits everyone, big and small alike. Our premium hoodie is especially thick and fleecy for warmth and cosiness whatever you’re up to.",
-            "Kangaroo pouch on front",
-            "Elastic rib cuffs on the sleeves and bottom hem in colour matching hoodie",
-            "Hood with matching-coloured drawstring and embroidered eyelets",
-            "Regular fit",
-            "High-quality, heavyweight fabric: 300 g/m²",
-            "Material: 70% organic cotton, 30% recycled polyester",
-            "Material type: soft fleece with brushed inner lining for comfort",
-            "Branding: small black flag label with white heart outline in side seam",
-            "Please note: the fit may vary slightly in white & black",
+            "Oversized fit for a modern and laid-back look",
+            "Timeless design for versatile styling",
+            "Durable quality for everyday comfort",
+            "Heavy fabric weight: 400 g/m²",
+            "Material: 70% cotton, 30% polyester",
             "Brand: SPREAD"
           ],
           "coupe": "normal fit"
@@ -1122,30 +1780,21 @@
       }
     },
     {
-      "id": "palestine-lettrage-gothique-2372",
-      "nom": "Palestine — Lettrage Gothique",
-      "productTypeId": "2372",
-      "produit": "T-shirt bio Blaster 2.0 coupe oversize Stanley/Stella Unisexe",
-      "produitEn": "Stanley/Stella Oversized Unisex Organic T-shirt Blaster 2.0",
-      "description": "Palestine en lettrage gothique blanc pointu, esprit métal sur noir. Hoodie et tee imprimés à la demande, pensés pour durer sans surproduction.",
-      "prix": 39.99,
+      "id": "palestine-lettrage-gothique-1089",
+      "nom": "PALESTINE — lettrage gothique",
+      "productTypeId": "1089",
+      "produit": "Bonnet en jersey",
+      "produitEn": "Jersey Beanie",
+      "description": "Palestine en lettrage gothique blanc pointu, esprit métal sur noir. HOODIE et tee imprimés à la demande, pensés pour durer sans surproduction.",
+      "prix": 16.5,
       "images": [
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2372A2PA10945PT17X50Y63D361185070W28000H12637/views/1,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/palestine-en-lettrage-gothique-blanc-pointu-esprit-metal-sur-noir-hoodie-et-tee-imprimes-a-la-demande-penses-pour-durer-sans-surproduction.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T2372A2PA10945PT17X50Y63D361185070W28000H12637/views/1,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/palestine-en-lettrage-gothique-blanc-pointu-esprit-metal-sur-noir-hoodie-et-tee-imprimes-a-la-demande-penses-pour-durer-sans-surproduction.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2372A2PA10945PT17X50Y63D361185070W28000H12637/views/2,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/palestine-en-lettrage-gothique-blanc-pointu-esprit-metal-sur-noir-hoodie-et-tee-imprimes-a-la-demande-penses-pour-durer-sans-surproduction.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2372A2PA10945PT17X50Y63D361185070W28000H12637/views/3,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/palestine-en-lettrage-gothique-blanc-pointu-esprit-metal-sur-noir-hoodie-et-tee-imprimes-a-la-demande-penses-pour-durer-sans-surproduction.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2372A2PA10945PT17X50Y63D361185070W28000H12637/views/4,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/palestine-en-lettrage-gothique-blanc-pointu-esprit-metal-sur-noir-hoodie-et-tee-imprimes-a-la-demande-penses-pour-durer-sans-surproduction.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2372A2PA10945PT17X50Y63D361185070W28000H12637/views/13,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/palestine-en-lettrage-gothique-blanc-pointu-esprit-metal-sur-noir-hoodie-et-tee-imprimes-a-la-demande-penses-pour-durer-sans-surproduction.jpg"
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T1089A2PA4283PT17X23Y30D361185070W8900H4016/views/1,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/palestine-en-lettrage-gothique-blanc-pointu-esprit-metal-sur-noir-hoodie-et-tee-imprimes-a-la-demande-penses-pour-durer-sans-surproduction.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T1089A2PA4283PT17X23Y30D361185070W8900H4016/views/1,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/palestine-en-lettrage-gothique-blanc-pointu-esprit-metal-sur-noir-hoodie-et-tee-imprimes-a-la-demande-penses-pour-durer-sans-surproduction.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T1089A2PA4283PT17X23Y30D361185070W8900H4016/views/12,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/palestine-en-lettrage-gothique-blanc-pointu-esprit-metal-sur-noir-hoodie-et-tee-imprimes-a-la-demande-penses-pour-durer-sans-surproduction.jpg"
       ],
-      "url": "https://de3xofficiel.myspreadshop.fr/palestine+lettrage+gothique-A6b2511eb4eb6c937d55660b4?sellable=Nn8lr59eOkU1GLJgq5gn-2372-7&appearance=2",
+      "url": "https://de3xofficiel.myspreadshop.fr/palestine+lettrage+gothique-A6b2511eb4eb6c937d55660b4?sellable=Nn8lr59eOkU1GLJgq5gn-1089-36&appearance=2",
       "tailles": [
-        "XS",
-        "S",
-        "M",
-        "L",
-        "XL",
-        "XXL",
-        "3XL"
+        "taille unique"
       ],
       "couleurs": [
         "noir"
@@ -1153,30 +1802,24 @@
       "fournisseur": "spreadshirt",
       "matiere": {
         "fr": {
-          "resume": "Unisexe bio T-shirt. Marque : Stanley/Stella",
+          "resume": "Bonnet élastique offrant à votre look une touche de décontraction en toute saison. 63 % polyester, 32 % coton, 5 % élasthanne Marque : Build Your Brand",
           "details": [
-            "La couleur « écru doux » a un effet chiné",
-            "Coupe oversize",
-            "À col rond",
-            "Manches amples",
-            "Tissu doux : 200 g/m²",
-            "Composition : 100 % coton bio",
-            "Marque : Stanley/Stella",
-            "Modèle : Blaster 2.0"
+            "Depuis longtemps, le beanie est un grand classique parmi les bonnets : véritable accessoire de mode, il ajoute une touche de désinvolture à votre look. À porter en toute saison, pour femmes ou hommes, c’est LE compagnon universel par excellence.",
+            "Tissu élastique uni, épousant la forme de la crâne.",
+            "Style décontracté typique avec l’arrière du bonnet retombant légèrement.",
+            "En jersey doublé : 170 g/m²",
+            "Composition : 63 % polyester, 32 % coton, 5 % élasthanne"
           ],
           "coupe": "taille normal"
         },
         "en": {
-          "resume": "Unisex Organic T-shirt. Brand: Stanley/Stella",
+          "resume": "Relaxed hat for inside or outside, stretch quality. 63% polyester, 32% cotton, 5% spandex Brand: Build Your Brand",
           "details": [
-            "The color “soft ecru” has a heathered effect",
-            "Oversized fit",
-            "With round neck",
-            "Wide fit sleeves",
-            "Soft fabric: 200 g/m²",
-            "Material: 100% cotton (from organic production)",
-            "Brand: Stanley/Stella",
-            "Model: Blaster 2.0"
+            "An all-time classic in terms of trendy hat gear: the beanie is a stylish accessory to lend a relaxed touch to any look. A universal companion for men or women in any season, whether you wear it inside or outside .",
+            "Smooth stretch quality to fit any head.",
+            "Slightly longer at the back of the head.",
+            "Double-layered jersey fabrics. 170g/m²",
+            "Material: 63% polyester, 32% cotton, 5% spandex"
           ],
           "coupe": "normal fit"
         }
@@ -1184,11 +1827,11 @@
     },
     {
       "id": "palestine-lettrage-gothique-2940",
-      "nom": "Palestine — Lettrage Gothique",
+      "nom": "PALESTINE — lettrage gothique",
       "productTypeId": "2940",
       "produit": "T-shirt Premium bio oversize Unisexe",
       "produitEn": "Unisex Premium Oversized Organic T-Shirt",
-      "description": "Palestine en lettrage gothique blanc pointu, esprit métal sur noir. Hoodie et tee imprimés à la demande, pensés pour durer sans surproduction.",
+      "description": "Palestine en lettrage gothique blanc pointu, esprit métal sur noir. HOODIE et tee imprimés à la demande, pensés pour durer sans surproduction.",
       "prix": 45.99,
       "images": [
         "https://image.spreadshirtmedia.net/image-server/v1/products/T2940A1257PA8490PT17X55Y67D361185070W28000H12637/views/1,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/palestine-en-lettrage-gothique-blanc-pointu-esprit-metal-sur-noir-hoodie-et-tee-imprimes-a-la-demande-penses-pour-durer-sans-surproduction.jpg",
@@ -1249,11 +1892,11 @@
     },
     {
       "id": "palestine-lettrage-gothique-2963",
-      "nom": "Palestine — Lettrage Gothique",
+      "nom": "PALESTINE — lettrage gothique",
       "productTypeId": "2963",
       "produit": "Sweat à capuche unisexe oversize épais SPREAD",
       "produitEn": "Oversized Heavyweight Unisex Hoodie",
-      "description": "Palestine en lettrage gothique blanc pointu, esprit métal sur noir. Hoodie et tee imprimés à la demande, pensés pour durer sans surproduction.",
+      "description": "Palestine en lettrage gothique blanc pointu, esprit métal sur noir. HOODIE et tee imprimés à la demande, pensés pour durer sans surproduction.",
       "prix": 54.99,
       "images": [
         "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X50Y25D361185070W28000H12637/views/1,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/palestine-en-lettrage-gothique-blanc-pointu-esprit-metal-sur-noir-hoodie-et-tee-imprimes-a-la-demande-penses-pour-durer-sans-surproduction.jpg",
@@ -1305,11 +1948,11 @@
     },
     {
       "id": "alhamdoulillah-gothique-noir-2963",
-      "nom": "Alhamdoulillah — Gothique Noir",
+      "nom": "ALHAMDOULILLAH — gothique noir",
       "productTypeId": "2963",
       "produit": "Sweat à capuche unisexe oversize épais SPREAD",
       "produitEn": "Oversized Heavyweight Unisex Hoodie",
-      "description": "Alhamdoulillah en lettrage gothique noir sur hoodie blanc, gratitude portée haut. Imprimé à la demande, une pièce à la fois, sans gaspillage.",
+      "description": "Alhamdoulillah en lettrage gothique noir sur HOODIE blanc, gratitude portée haut. Imprimé à la demande, une pièce à la fois, sans gaspillage.",
       "prix": 54.99,
       "images": [
         "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1258PA9736PT17X50Y28D361185037W28000H12133/views/1,width=650,height=650,appearanceId=1258,backgroundColor=2f2f2f/alhamdoulillah-en-lettrage-gothique-noir-sur-hoodie-blanc-gratitude-portee-haut-imprime-a-la-demande-une-piece-a-la-fois-sans-gaspillage.jpg",
@@ -1470,23 +2113,159 @@
       }
     },
     {
-      "id": "palestine-coulures-2963",
-      "nom": "PALESTINE — Coulures",
+      "id": "palestine-black-metal-812",
+      "nom": "PALESTINE Black Metal",
+      "productTypeId": "812",
+      "produit": "T-shirt Premium bio Homme",
+      "produitEn": "Men's Premium Organic T-Shirt",
+      "description": "HOODIE PALESTINE Black Metal, lettrage métal blanc à coulures sur noir. Impression à la demande : chaque pièce naît d'une commande, rien n'est produit pour rien.",
+      "prix": 39.99,
+      "images": [
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T812A2PA8515PT17X45Y63D361185154W30000H20239/views/1,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/hoodie-palestine-black-metal-lettrage-metal-blanc-a-coulures-sur-noir-impression-a-la-demande-chaque-piece-nait-dune-commande-rien-nest-produit.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T812A2PA8515PT17X45Y63D361185154W30000H20239/views/1,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/hoodie-palestine-black-metal-lettrage-metal-blanc-a-coulures-sur-noir-impression-a-la-demande-chaque-piece-nait-dune-commande-rien-nest-produit.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T812A2PA8515PT17X45Y63D361185154W30000H20239/views/2,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/hoodie-palestine-black-metal-lettrage-metal-blanc-a-coulures-sur-noir-impression-a-la-demande-chaque-piece-nait-dune-commande-rien-nest-produit.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T812A2PA8515PT17X45Y63D361185154W30000H20239/views/3,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/hoodie-palestine-black-metal-lettrage-metal-blanc-a-coulures-sur-noir-impression-a-la-demande-chaque-piece-nait-dune-commande-rien-nest-produit.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T812A2PA8515PT17X45Y63D361185154W30000H20239/views/4,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/hoodie-palestine-black-metal-lettrage-metal-blanc-a-coulures-sur-noir-impression-a-la-demande-chaque-piece-nait-dune-commande-rien-nest-produit.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T812A2PA8515PT17X45Y63D361185154W30000H20239/views/13,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/hoodie-palestine-black-metal-lettrage-metal-blanc-a-coulures-sur-noir-impression-a-la-demande-chaque-piece-nait-dune-commande-rien-nest-produit.jpg"
+      ],
+      "url": "https://de3xofficiel.myspreadshop.fr/palestine+black+metal-A6b2511d36dbbe86868b7260e?sellable=7ydrNMM7aaIbByp7Vv52-812-7&appearance=2",
+      "tailles": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "3XL",
+        "4XL",
+        "5XL"
+      ],
+      "couleurs": [
+        "taupe",
+        "mauve",
+        "menthe ",
+        "vert bouteille",
+        "gris chiné",
+        "anthracite chiné",
+        "blanc cassé",
+        "beige",
+        "marron noisette",
+        "bourgogne",
+        "rouge",
+        "lavande",
+        "bleu clair",
+        "bleu marine",
+        "bleu jeans ",
+        "bleu pigeon",
+        "vert",
+        "kaki",
+        "jaune pastel",
+        "orange ",
+        "bleu roi",
+        "bleu pétrole",
+        "blanc",
+        "noir"
+      ],
+      "fournisseur": "spreadshirt",
+      "matiere": {
+        "fr": {
+          "resume": "T-shirt 100 % coton bio peigné. Marque : SPREAD.",
+          "details": [
+            "Coupe normale pour un ajustement optimal",
+            "Bande de propreté en jersey assortie",
+            "Couture double à l’ourlet et aux manches",
+            "Col élastique en maille côtelée 1x1",
+            "Étiquette en satin latérale",
+            "Étiquette indiquant la taille neutre",
+            "Grammage moyen : 200 g/m²",
+            "Composition : 100 % coton bio peigné (bleu jeans & anthracite chiné: 60 % coton bio, 40 % polyester; gris chiné: 90 % coton bio, 10 % viscose)",
+            "Marque : SPREAD",
+            "Remarque : en blanc, la coupe peut légèrement varier"
+          ],
+          "coupe": "taille normal"
+        },
+        "en": {
+          "resume": "T-Shirt made from 100% combed organic cotton. Brand: SPREAD.",
+          "details": [
+            "Regular fit",
+            "Color-matched jersey neck tape",
+            "Double stitching on hem and sleeves",
+            "Elastic 1x1 rib knit collar",
+            "Satin label sewn in on the side",
+            "Neutral size label",
+            "Medium fabric quality: 200g/m²",
+            "Material: 100% combed organic cotton (heather denim & heather anthracite: 60% organic cotton, 40% polyester; heather grey: 90% organic cotton, 10% viscose)",
+            "Brand: SPREAD",
+            "Please note: the fit may vary slightly in white & black"
+          ],
+          "coupe": "normal fit"
+        }
+      }
+    },
+    {
+      "id": "palestine-black-metal-1089",
+      "nom": "PALESTINE Black Metal",
+      "productTypeId": "1089",
+      "produit": "Bonnet en jersey",
+      "produitEn": "Jersey Beanie",
+      "description": "HOODIE PALESTINE Black Metal, lettrage métal blanc à coulures sur noir. Impression à la demande : chaque pièce naît d'une commande, rien n'est produit pour rien.",
+      "prix": 16.5,
+      "images": [
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T1089A2PA4283PT17X23Y20D361185154W8800H5937/views/1,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/hoodie-palestine-black-metal-lettrage-metal-blanc-a-coulures-sur-noir-impression-a-la-demande-chaque-piece-nait-dune-commande-rien-nest-produit.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T1089A2PA4283PT17X23Y20D361185154W8800H5937/views/1,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/hoodie-palestine-black-metal-lettrage-metal-blanc-a-coulures-sur-noir-impression-a-la-demande-chaque-piece-nait-dune-commande-rien-nest-produit.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T1089A2PA4283PT17X23Y20D361185154W8800H5937/views/12,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/hoodie-palestine-black-metal-lettrage-metal-blanc-a-coulures-sur-noir-impression-a-la-demande-chaque-piece-nait-dune-commande-rien-nest-produit.jpg"
+      ],
+      "url": "https://de3xofficiel.myspreadshop.fr/palestine+black+metal-A6b2511d36dbbe86868b7260e?sellable=7ydrNMM7aaIbByp7Vv52-1089-36&appearance=2",
+      "tailles": [
+        "taille unique"
+      ],
+      "couleurs": [
+        "noir"
+      ],
+      "fournisseur": "spreadshirt",
+      "matiere": {
+        "fr": {
+          "resume": "Bonnet élastique offrant à votre look une touche de décontraction en toute saison. 63 % polyester, 32 % coton, 5 % élasthanne Marque : Build Your Brand",
+          "details": [
+            "Depuis longtemps, le beanie est un grand classique parmi les bonnets : véritable accessoire de mode, il ajoute une touche de désinvolture à votre look. À porter en toute saison, pour femmes ou hommes, c’est LE compagnon universel par excellence.",
+            "Tissu élastique uni, épousant la forme de la crâne.",
+            "Style décontracté typique avec l’arrière du bonnet retombant légèrement.",
+            "En jersey doublé : 170 g/m²",
+            "Composition : 63 % polyester, 32 % coton, 5 % élasthanne"
+          ],
+          "coupe": "taille normal"
+        },
+        "en": {
+          "resume": "Relaxed hat for inside or outside, stretch quality. 63% polyester, 32% cotton, 5% spandex Brand: Build Your Brand",
+          "details": [
+            "An all-time classic in terms of trendy hat gear: the beanie is a stylish accessory to lend a relaxed touch to any look. A universal companion for men or women in any season, whether you wear it inside or outside .",
+            "Smooth stretch quality to fit any head.",
+            "Slightly longer at the back of the head.",
+            "Double-layered jersey fabrics. 170g/m²",
+            "Material: 63% polyester, 32% cotton, 5% spandex"
+          ],
+          "coupe": "normal fit"
+        }
+      }
+    },
+    {
+      "id": "palestine-black-metal-2963",
+      "nom": "PALESTINE Black Metal",
       "productTypeId": "2963",
       "produit": "Sweat à capuche unisexe oversize épais SPREAD",
       "produitEn": "Oversized Heavyweight Unisex Hoodie",
-      "description": "PALESTINE en coulures d’encre, lettrage métal blanc qui dégouline sur noir. Chaque pièce naît d’une commande, rien n’est produit pour rien.",
+      "description": "HOODIE PALESTINE Black Metal, lettrage métal blanc à coulures sur noir. Impression à la demande : chaque pièce naît d'une commande, rien n'est produit pour rien.",
       "prix": 54.99,
       "images": [
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X50Y15D361185154W28000H18890/views/1,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/palestine-en-coulures-dencre-lettrage-metal-blanc-qui-degouline-sur-noir-chaque-piece-nait-dune-commande-rien-nest-produit-pour-rien.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T2963A1257PA9736PT17X50Y15D361185154W28000H18890/views/1,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/palestine-en-coulures-dencre-lettrage-metal-blanc-qui-degouline-sur-noir-chaque-piece-nait-dune-commande-rien-nest-produit-pour-rien.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X50Y15D361185154W28000H18890/views/2,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/palestine-en-coulures-dencre-lettrage-metal-blanc-qui-degouline-sur-noir-chaque-piece-nait-dune-commande-rien-nest-produit-pour-rien.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X50Y15D361185154W28000H18890/views/3,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/palestine-en-coulures-dencre-lettrage-metal-blanc-qui-degouline-sur-noir-chaque-piece-nait-dune-commande-rien-nest-produit-pour-rien.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X50Y15D361185154W28000H18890/views/4,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/palestine-en-coulures-dencre-lettrage-metal-blanc-qui-degouline-sur-noir-chaque-piece-nait-dune-commande-rien-nest-produit-pour-rien.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X50Y15D361185154W28000H18890/views/7,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/palestine-en-coulures-dencre-lettrage-metal-blanc-qui-degouline-sur-noir-chaque-piece-nait-dune-commande-rien-nest-produit-pour-rien.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X50Y15D361185154W28000H18890/views/13,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/palestine-en-coulures-dencre-lettrage-metal-blanc-qui-degouline-sur-noir-chaque-piece-nait-dune-commande-rien-nest-produit-pour-rien.jpg"
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X40Y8D361185154W30000H20239/views/1,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/hoodie-palestine-black-metal-lettrage-metal-blanc-a-coulures-sur-noir-impression-a-la-demande-chaque-piece-nait-dune-commande-rien-nest-produit.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T2963A1257PA9736PT17X40Y8D361185154W30000H20239/views/1,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/hoodie-palestine-black-metal-lettrage-metal-blanc-a-coulures-sur-noir-impression-a-la-demande-chaque-piece-nait-dune-commande-rien-nest-produit.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X40Y8D361185154W30000H20239/views/2,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/hoodie-palestine-black-metal-lettrage-metal-blanc-a-coulures-sur-noir-impression-a-la-demande-chaque-piece-nait-dune-commande-rien-nest-produit.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X40Y8D361185154W30000H20239/views/3,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/hoodie-palestine-black-metal-lettrage-metal-blanc-a-coulures-sur-noir-impression-a-la-demande-chaque-piece-nait-dune-commande-rien-nest-produit.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X40Y8D361185154W30000H20239/views/4,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/hoodie-palestine-black-metal-lettrage-metal-blanc-a-coulures-sur-noir-impression-a-la-demande-chaque-piece-nait-dune-commande-rien-nest-produit.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X40Y8D361185154W30000H20239/views/7,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/hoodie-palestine-black-metal-lettrage-metal-blanc-a-coulures-sur-noir-impression-a-la-demande-chaque-piece-nait-dune-commande-rien-nest-produit.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X40Y8D361185154W30000H20239/views/13,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/hoodie-palestine-black-metal-lettrage-metal-blanc-a-coulures-sur-noir-impression-a-la-demande-chaque-piece-nait-dune-commande-rien-nest-produit.jpg"
       ],
-      "url": "https://de3xofficiel.myspreadshop.fr/palestine+coulures-A6b2511d36dbbe86868b7260e?sellable=7ydrNMM7aaIbByp7Vv52-2963-22&appearance=1257",
+      "url": "https://de3xofficiel.myspreadshop.fr/palestine+black+metal-A6b2511d36dbbe86868b7260e?sellable=7ydrNMM7aaIbByp7Vv52-2963-22&appearance=1257",
       "tailles": [
         "S",
         "M",
@@ -1807,20 +2586,20 @@
     },
     {
       "id": "alhamdoulillah-gothique-blanc-2963",
-      "nom": "Alhamdoulillah — Gothique Blanc",
+      "nom": "ALHAMDOULILLAH — gothique blanc",
       "productTypeId": "2963",
       "produit": "Sweat à capuche unisexe oversize épais SPREAD",
       "produitEn": "Oversized Heavyweight Unisex Hoodie",
-      "description": "Alhamdoulillah, louange à Dieu, en lettrage gothique blanc. Foi, culture et streetwear sombre. Produit seulement quand tu le commandes, rien de gaspillé.",
+      "description": "Alhamdoulillah, louange à Dieu, en lettrage gothique blanc. Foi, culture et streetwear sombre. HOODIE produit seulement quand tu le commandes, rien de gaspillé.",
       "prix": 54.99,
       "images": [
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X39Y77D361177378W30100H11608/views/1,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/alhamdoulillah-louange-a-dieu-en-lettrage-gothique-blanc-foi-culture-et-streetwear-sombre-produit-seulement-quand-tu-le-commandes-rien-de-gaspil.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T2963A1257PA9736PT17X39Y77D361177378W30100H11608/views/1,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/alhamdoulillah-louange-a-dieu-en-lettrage-gothique-blanc-foi-culture-et-streetwear-sombre-produit-seulement-quand-tu-le-commandes-rien-de-gaspil.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X39Y77D361177378W30100H11608/views/2,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/alhamdoulillah-louange-a-dieu-en-lettrage-gothique-blanc-foi-culture-et-streetwear-sombre-produit-seulement-quand-tu-le-commandes-rien-de-gaspil.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X39Y77D361177378W30100H11608/views/3,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/alhamdoulillah-louange-a-dieu-en-lettrage-gothique-blanc-foi-culture-et-streetwear-sombre-produit-seulement-quand-tu-le-commandes-rien-de-gaspil.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X39Y77D361177378W30100H11608/views/4,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/alhamdoulillah-louange-a-dieu-en-lettrage-gothique-blanc-foi-culture-et-streetwear-sombre-produit-seulement-quand-tu-le-commandes-rien-de-gaspil.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X39Y77D361177378W30100H11608/views/7,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/alhamdoulillah-louange-a-dieu-en-lettrage-gothique-blanc-foi-culture-et-streetwear-sombre-produit-seulement-quand-tu-le-commandes-rien-de-gaspil.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X39Y77D361177378W30100H11608/views/13,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/alhamdoulillah-louange-a-dieu-en-lettrage-gothique-blanc-foi-culture-et-streetwear-sombre-produit-seulement-quand-tu-le-commandes-rien-de-gaspil.jpg"
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X39Y77D361177378W30100H11608/views/1,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/alhamdoulillah-louange-a-dieu-en-lettrage-gothique-blanc-foi-culture-et-streetwear-sombre-hoodie-produit-seulement-quand-tu-le-commandes-rien-de.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T2963A1257PA9736PT17X39Y77D361177378W30100H11608/views/1,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/alhamdoulillah-louange-a-dieu-en-lettrage-gothique-blanc-foi-culture-et-streetwear-sombre-hoodie-produit-seulement-quand-tu-le-commandes-rien-de.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X39Y77D361177378W30100H11608/views/2,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/alhamdoulillah-louange-a-dieu-en-lettrage-gothique-blanc-foi-culture-et-streetwear-sombre-hoodie-produit-seulement-quand-tu-le-commandes-rien-de.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X39Y77D361177378W30100H11608/views/3,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/alhamdoulillah-louange-a-dieu-en-lettrage-gothique-blanc-foi-culture-et-streetwear-sombre-hoodie-produit-seulement-quand-tu-le-commandes-rien-de.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X39Y77D361177378W30100H11608/views/4,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/alhamdoulillah-louange-a-dieu-en-lettrage-gothique-blanc-foi-culture-et-streetwear-sombre-hoodie-produit-seulement-quand-tu-le-commandes-rien-de.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X39Y77D361177378W30100H11608/views/7,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/alhamdoulillah-louange-a-dieu-en-lettrage-gothique-blanc-foi-culture-et-streetwear-sombre-hoodie-produit-seulement-quand-tu-le-commandes-rien-de.jpg",
+        "https://image.spreadshirtmedia.net/image-server/v1/products/T2963A1257PA9736PT17X39Y77D361177378W30100H11608/views/13,width=650,height=650,appearanceId=1257,backgroundColor=2f2f2f/alhamdoulillah-louange-a-dieu-en-lettrage-gothique-blanc-foi-culture-et-streetwear-sombre-hoodie-produit-seulement-quand-tu-le-commandes-rien-de.jpg"
       ],
       "url": "https://de3xofficiel.myspreadshop.fr/alhamdoulillah+gothique+blanc-A6b2421a86dbbe86868ce7c84?sellable=gNOJDL4R8yF7a3zAwm0N-2963-22&appearance=1257",
       "tailles": [
@@ -2248,139 +3027,6 @@
             "Heavy fabric weight: 400 g/m²",
             "Material: 70% cotton, 30% polyester",
             "Brand: SPREAD"
-          ],
-          "coupe": "normal fit"
-        }
-      }
-    },
-    {
-      "id": "palestine-lettrage-death-metal-cyan-20",
-      "nom": "PALESTINE — Lettrage Death Metal Cyan",
-      "productTypeId": "20",
-      "produit": "Sweat à capuche Premium bio Homme",
-      "produitEn": "Men’s Premium Organic Hoodie",
-      "description": "PALESTINE en lettrage death metal blanc au liseré cyan glacé, cornes et dégoulinures. Streetwear sombre, culture et héritage, une identité qui ne s'excuse pas. Imprimé à la commande, zéro gaspillage.",
-      "prix": 60.99,
-      "images": [
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T20A2PA8410PT17X55Y10D361177056W28000H21681/views/1,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/palestine-en-lettrage-death-metal-blanc-au-lisere-cyan-glace-cornes-et-degoulinures-streetwear-sombre-culture-et-heritage-une-identite-qui-ne-sex.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T20A2PA8410PT17X55Y10D361177056W28000H21681/views/1,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/palestine-en-lettrage-death-metal-blanc-au-lisere-cyan-glace-cornes-et-degoulinures-streetwear-sombre-culture-et-heritage-une-identite-qui-ne-sex.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T20A2PA8410PT17X55Y10D361177056W28000H21681/views/2,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/palestine-en-lettrage-death-metal-blanc-au-lisere-cyan-glace-cornes-et-degoulinures-streetwear-sombre-culture-et-heritage-une-identite-qui-ne-sex.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T20A2PA8410PT17X55Y10D361177056W28000H21681/views/3,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/palestine-en-lettrage-death-metal-blanc-au-lisere-cyan-glace-cornes-et-degoulinures-streetwear-sombre-culture-et-heritage-une-identite-qui-ne-sex.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T20A2PA8410PT17X55Y10D361177056W28000H21681/views/4,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/palestine-en-lettrage-death-metal-blanc-au-lisere-cyan-glace-cornes-et-degoulinures-streetwear-sombre-culture-et-heritage-une-identite-qui-ne-sex.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T20A2PA8410PT17X55Y10D361177056W28000H21681/views/5,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/palestine-en-lettrage-death-metal-blanc-au-lisere-cyan-glace-cornes-et-degoulinures-streetwear-sombre-culture-et-heritage-une-identite-qui-ne-sex.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T20A2PA8410PT17X55Y10D361177056W28000H21681/views/6,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/palestine-en-lettrage-death-metal-blanc-au-lisere-cyan-glace-cornes-et-degoulinures-streetwear-sombre-culture-et-heritage-une-identite-qui-ne-sex.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T20A2PA8410PT17X55Y10D361177056W28000H21681/views/7,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/palestine-en-lettrage-death-metal-blanc-au-lisere-cyan-glace-cornes-et-degoulinures-streetwear-sombre-culture-et-heritage-une-identite-qui-ne-sex.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T20A2PA8410PT17X55Y10D361177056W28000H21681/views/13,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/palestine-en-lettrage-death-metal-blanc-au-lisere-cyan-glace-cornes-et-degoulinures-streetwear-sombre-culture-et-heritage-une-identite-qui-ne-sex.jpg"
-      ],
-      "url": "https://de3xofficiel.myspreadshop.fr/palestine+lettrage+death+metal+cyan-A6b241c6deedd245e019e04bd?sellable=3Le4lG9qqbsXvxgGYDQ4-20-22&appearance=2",
-      "tailles": [
-        "XS",
-        "S",
-        "M",
-        "L",
-        "XL",
-        "XXL",
-        "3XL",
-        "4XL",
-        "5XL"
-      ],
-      "couleurs": [
-        "bleu clair",
-        "noir"
-      ],
-      "fournisseur": "spreadshirt",
-      "matiere": {
-        "fr": {
-          "resume": "Sweat à capuche Premium chaud et douillet pour hommes de la collection SPREAD. 70 % coton biologique, 30% polyester recyclé. Marque : SPREAD.",
-          "details": [
-            "La collection SPREAD est synonyme de produits de qualité, garantissant les meilleurs résultats d’impression. Le large choix de tailles convient parfaitement aux besoins des grands comme des plus petits. Notre sweat à capuche Premium est particulièrement épais et moelleux, ce qui vous confère chaleur et confort en toute occasion.",
-            "Poche kangourou",
-            "Bords côtelés élastiques aux poignets et à la taille ton sur ton",
-            "Capuche avec cordon de serrage de couleur assortie et œillets brodés",
-            "Coupe normale pour un ajustement optimal",
-            "Tissu épais de grande qualité : 300 g/m²",
-            "Composition : 70 % coton bio, 30 % polyester recyclé",
-            "Polaire douce avec intérieur gratté pour une sensation agréable",
-            "Petite étiquette plate noire latérale avec un contour blanc en forme de cœur",
-            "Marque : SPREAD"
-          ],
-          "coupe": "taille normal"
-        },
-        "en": {
-          "resume": "Warm and cosy premium hoodie for men from the SPREAD Collection. 70% organic cotton, 30% recycled polyester. Brand: SPREAD.",
-          "details": [
-            "The SPREAD Collection stands for best-possible print results on top-quality products. A huge range of sizes makes sure that our gear fits everyone, big and small alike. Our premium hoodie is especially thick and fleecy for warmth and cosiness whatever you’re up to.",
-            "Kangaroo pouch on front",
-            "Elastic rib cuffs on the sleeves and bottom hem in colour matching hoodie",
-            "Hood with matching-coloured drawstring and embroidered eyelets",
-            "Regular fit",
-            "High-quality, heavyweight fabric: 300 g/m²",
-            "Material: 70% organic cotton, 30% recycled polyester",
-            "Material type: soft fleece with brushed inner lining for comfort",
-            "Branding: small black flag label with white heart outline in side seam",
-            "Please note: the fit may vary slightly in white & black",
-            "Brand: SPREAD"
-          ],
-          "coupe": "normal fit"
-        }
-      }
-    },
-    {
-      "id": "palestine-lettrage-death-metal-cyan-2372",
-      "nom": "PALESTINE — Lettrage Death Metal Cyan",
-      "productTypeId": "2372",
-      "produit": "T-shirt bio Blaster 2.0 coupe oversize Stanley/Stella Unisexe",
-      "produitEn": "Stanley/Stella Oversized Unisex Organic T-shirt Blaster 2.0",
-      "description": "PALESTINE en lettrage death metal blanc au liseré cyan glacé, cornes et dégoulinures. Streetwear sombre, culture et héritage, une identité qui ne s'excuse pas. Imprimé à la commande, zéro gaspillage.",
-      "prix": 39.99,
-      "images": [
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2372A2PA10945PT17X50Y49D361177056W28000H21681/views/1,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/palestine-en-lettrage-death-metal-blanc-au-lisere-cyan-glace-cornes-et-degoulinures-streetwear-sombre-culture-et-heritage-une-identite-qui-ne-sex.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/compositions/T2372A2PA10945PT17X50Y49D361177056W28000H21681/views/1,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/palestine-en-lettrage-death-metal-blanc-au-lisere-cyan-glace-cornes-et-degoulinures-streetwear-sombre-culture-et-heritage-une-identite-qui-ne-sex.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2372A2PA10945PT17X50Y49D361177056W28000H21681/views/2,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/palestine-en-lettrage-death-metal-blanc-au-lisere-cyan-glace-cornes-et-degoulinures-streetwear-sombre-culture-et-heritage-une-identite-qui-ne-sex.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2372A2PA10945PT17X50Y49D361177056W28000H21681/views/3,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/palestine-en-lettrage-death-metal-blanc-au-lisere-cyan-glace-cornes-et-degoulinures-streetwear-sombre-culture-et-heritage-une-identite-qui-ne-sex.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2372A2PA10945PT17X50Y49D361177056W28000H21681/views/4,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/palestine-en-lettrage-death-metal-blanc-au-lisere-cyan-glace-cornes-et-degoulinures-streetwear-sombre-culture-et-heritage-une-identite-qui-ne-sex.jpg",
-        "https://image.spreadshirtmedia.net/image-server/v1/products/T2372A2PA10945PT17X50Y49D361177056W28000H21681/views/13,width=650,height=650,appearanceId=2,backgroundColor=2f2f2f/palestine-en-lettrage-death-metal-blanc-au-lisere-cyan-glace-cornes-et-degoulinures-streetwear-sombre-culture-et-heritage-une-identite-qui-ne-sex.jpg"
-      ],
-      "url": "https://de3xofficiel.myspreadshop.fr/palestine+lettrage+death+metal+cyan-A6b241c6deedd245e019e04bd?sellable=3Le4lG9qqbsXvxgGYDQ4-2372-7&appearance=2",
-      "tailles": [
-        "XS",
-        "S",
-        "M",
-        "L",
-        "XL",
-        "XXL",
-        "3XL"
-      ],
-      "couleurs": [
-        "noir"
-      ],
-      "fournisseur": "spreadshirt",
-      "matiere": {
-        "fr": {
-          "resume": "Unisexe bio T-shirt. Marque : Stanley/Stella",
-          "details": [
-            "La couleur « écru doux » a un effet chiné",
-            "Coupe oversize",
-            "À col rond",
-            "Manches amples",
-            "Tissu doux : 200 g/m²",
-            "Composition : 100 % coton bio",
-            "Marque : Stanley/Stella",
-            "Modèle : Blaster 2.0"
-          ],
-          "coupe": "taille normal"
-        },
-        "en": {
-          "resume": "Unisex Organic T-shirt. Brand: Stanley/Stella",
-          "details": [
-            "The color “soft ecru” has a heathered effect",
-            "Oversized fit",
-            "With round neck",
-            "Wide fit sleeves",
-            "Soft fabric: 200 g/m²",
-            "Material: 100% cotton (from organic production)",
-            "Brand: Stanley/Stella",
-            "Model: Blaster 2.0"
           ],
           "coupe": "normal fit"
         }

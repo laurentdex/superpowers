@@ -61,13 +61,14 @@ test('« Voir les pièces » seulement sur les blocs ayant des articles en bouti
   await page.close();
 });
 
-test('page Histoire en anglais, LA RUE PARLE. conservé', async () => {
+test('page Histoire en anglais, slogan STREET TALK conservé', async () => {
   const page = await open();
   await page.click('.langues [data-lang="en"]');
   const txt = await page.locator('.bloc-histoire[data-id="constantinople"] p').first().innerText();
   assert.match(txt, /On 29 May 1453/);
   assert.equal(await page.evaluate(() => document.documentElement.lang), 'en');
-  assert.match(await page.locator('footer').innerText(), /LA RUE PARLE\./);
+  assert.match(await page.locator('footer').innerText(), /STREET TALK/);
+  assert.doesNotMatch(await page.locator('body').innerText(), /LA RUE PARLE/i);
   await page.reload();
   await page.waitForSelector('.bloc-histoire');
   assert.match(await page.locator('.bloc-histoire[data-id="constantinople"] p').first().innerText(), /On 29 May 1453/);

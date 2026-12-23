@@ -1,4 +1,4 @@
-# DE3X — LA RUE PARLE.
+# DE3X — STREET TALK
 
 Site vitrine DE3X relié à la boutique Spreadshirt https://de3xofficiel.myspreadshop.fr/.
 

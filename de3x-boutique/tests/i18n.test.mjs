@@ -9,9 +9,9 @@ test('mêmes clés en français et en anglais, aucune valeur vide', () => {
   }
 });
 
-test('« LA RUE PARLE. » n’est jamais traduit ni remplacé', () => {
+test('slogan STREET TALK : jamais traduit, l’ancien LA RUE PARLE a disparu', () => {
   for (const l of ['fr', 'en']) {
-    for (const v of Object.values(TEXTES[l])) assert.doesNotMatch(v, /LA RUE PARLE|THE STREET/i);
+    for (const v of Object.values(TEXTES[l])) assert.doesNotMatch(v, /LA RUE PARLE|THE STREET|RUE QUI PARLE/i);
   }
 });
 

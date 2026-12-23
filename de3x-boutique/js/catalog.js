@@ -54,11 +54,13 @@ export function categorie(nom) {
 // ---- Produits phares : mots-clés du nom, dans l'ordre (une ligne par produit) ----
 export const PHARES = [
   'palestine pinceau rouge',
-  'palestine lettrage gothique',
+  'palestine lettrage gothique noir',
   'palestine lettrage death metal cyan',
   'gaza pinceau rouge',
   'in allah we trust lettrage noir',
   'allah the greatest noir',
+  'alhamdoulillah gothique blanc',
+  'constantinople 1453 nouveau',
 ];
 // Un même design existe en t-shirt et en sweat : on montre d'abord le sweat à capuche oversize.
 const SWEAT_CAPUCHE = '2963';
