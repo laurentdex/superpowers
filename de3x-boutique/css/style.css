@@ -142,8 +142,15 @@ h1, h2, h3 { font-family: var(--titre); font-weight: 400; letter-spacing: .5px; 
   opacity: var(--ombre, 0); pointer-events: none; transition: opacity .45s ease; }
 .s3d-piste > .card.centre { box-shadow: 0 30px 60px rgba(0,0,0,.45); }
 .s3d-piste > .card:not(.centre):hover { border-color: transparent; box-shadow: none; }
-.s3d-piste > .card .boite-image img, .s3d-piste > .card:hover .boite-image img {
-  transform: translateX(calc(var(--decal, 0) * -6%)) scale(1.14); transition: transform .65s cubic-bezier(.3, 1.35, .45, 1); }
+.s3d-piste > .card .boite-image { background: var(--surface); } /* même gris que les photos (2f2f2f) */
+/* Photo entière, un peu réduite : de l'air au-dessus de la capuche ; la parallaxe reste dans le cadre. */
+.s3d-piste > .card .boite-image img, .s3d-piste > .card:hover .boite-image img { object-fit: contain; transform-origin: 50% 62%;
+  transform: translateX(calc(var(--decal, 0) * -3%)) scale(.9); transition: transform .65s cubic-bezier(.3, 1.35, .45, 1); }
+.s3d-piste > .card .mentions { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; order: 1; }
+.s3d-piste > .card .mentions span { font-size: 11px; line-height: 1; padding: 6px 9px; border-radius: 999px;
+  border: 1px solid var(--ligne); color: var(--blanc); letter-spacing: .4px; white-space: nowrap; }
+.s3d-piste > .card .mention-coupe { text-transform: uppercase; letter-spacing: 1.5px !important; font-weight: 700;
+  border-color: var(--rouge) !important; }
 .s3d-piste.glisse > .card, .s3d-piste.glisse > .card::after, .s3d-piste.glisse > .card .boite-image img { transition: none; }
 .s3d-fleche { position: absolute; top: 42%; z-index: 200; transform: translateY(-50%); display: grid; place-items: center;
   width: 46px; height: 46px; border-radius: 50%; border: 1px solid var(--ligne); background: rgba(38,38,38,.88);

@@ -42,7 +42,19 @@ if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
 }
 
 /* ---------- Cartes : « voir » ouvre la fiche, « acheter » va sur Spreadshirt ---------- */
-function carte(p) {
+// Mentions des incontournables, tirées des données Spreadshirt (rien d'inventé) :
+// « Oversize » si la coupe l'indique, et la ligne de grammage réelle dans la langue choisie.
+function mentions(p) {
+  const l = langue();
+  const m = el('span', 'mentions');
+  if (/oversize/i.test(`${p.produit || ''} ${p.produitEn || ''}`)) m.append(el('span', 'mention-coupe', t('mention.oversize')));
+  const details = p.matiere?.[l]?.details || p.matiere?.fr?.details || [];
+  const grammage = details.find(d => /\d\s*g\/m²/i.test(d));
+  if (grammage) m.append(el('span', 'mention-grammage', grammage.replace(/(\d)g\/m²/i, '$1 g/m²')));
+  return m.children.length ? m : null;
+}
+
+function carte(p, { avecMentions = false } = {}) {
   const c = el('div', 'card');
   c.dataset.id = p.id;
   const voir = el('button', 'voir');
@@ -58,6 +70,8 @@ function carte(p) {
   infos.append(el('span', 'nom', p.nom));
   const produit = produitDe(p);
   if (produit) infos.append(el('span', 'produit', produit));
+  const ms = avecMentions && mentions(p);
+  if (ms) infos.append(ms);
   const lien = orderLink(p);
   infos.append(lien ? el('span', 'prix', formatPrice(p.prix, langue())) : el('span', 'bientot', t('bientot')));
   voir.append(boite, infos);
@@ -217,7 +231,7 @@ const articles = mergeCatalog(synced, aVenir);
 
 const slider = creerSlider($('#phares .s3d'));
 function dessiner() {
-  slider.maj(phares(synced).map(carte));
+  slider.maj(phares(synced).map(p => carte(p, { avecMentions: true })));
   $('#phares').hidden = !synced.length;
   dessinerFiltres();
   dessinerCollection(articles);

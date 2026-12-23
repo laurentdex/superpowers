@@ -56,10 +56,14 @@ const HUIT = [
   'GAZA — Pinceau Rouge', 'IN ALLAH WE TRUST — Lettrage Noir', 'ALLAH THE GREATEST — Noir | DE3X FAITH',
   'ALHAMDOULILLAH — gothique blanc', 'CONSTANTINOPLE 1453 — Nouveau',
 ];
+const MATIERE_HOODIE = {
+  fr: { resume: 'Sweat à capuche oversize épais.', details: ['Coupe oversize', 'Grammage lourd : 400 g/m²', 'Composition : 70 % coton'], coupe: 'taille normal' },
+  en: { resume: 'Oversized heavyweight hoodie.', details: ['Oversized fit', 'Heavy fabric weight: 400 g/m²'], coupe: 'true to size' },
+};
 const catalogueHuit = [
   art('PALESTINE — lettrage gothique'), art('ALLAH THE GREATEST — Blanc | DE3X FAITH'),
   ...HUIT.map(n => art(n, { id: art(n).id + '-tee', productTypeId: '2372', prix: 39.99 })),
-  ...[...HUIT].reverse().map(n => art(n)),
+  ...[...HUIT].reverse().map((n, i) => art(n, i === 0 ? {} : { matiere: MATIERE_HOODIE })),
   art('OTTOMAN EMPIRE — Épines'),
 ];
 const openHuit = (opts = {}) => open(opts, p => p.route('**/data/products.json', r => r.fulfill({ json: { products: catalogueHuit } })));
@@ -168,6 +172,32 @@ test('slider : indicateurs 28 × 3 px (actif rouge), libellés FR/EN, glisser ve
   assert.match(await page.locator('#phares .s3d-statut').textContent(), /5 of 8/);
   assert.equal(await nomCentre(page), HUIT[4], 'la langue ne doit pas changer la pièce centrale');
   assert.match(await centre(page).locator('a.acheter').innerText(), /buy/i);
+  await page.close();
+});
+
+test('slider : mentions OVERSIZE et grammage réel (FR/EN), seulement sur les incontournables', async () => {
+  const page = await openHuit();
+  const m = centre(page).locator('.mentions');
+  assert.deepEqual(await m.locator('span').allTextContents(), ['Oversize', 'Grammage lourd : 400 g/m²']);
+  // Sans donnée de grammage (dernière pièce du jeu de test) : seulement OVERSIZE, rien d’inventé.
+  const derniere = page.locator('#phares .s3d-piste > .card').nth(7);
+  assert.deepEqual(await derniere.locator('.mentions span').allTextContents(), ['Oversize']);
+  assert.equal(await page.locator('#collection .card .mentions').count(), 0);
+  await page.click('.langues [data-lang="en"]');
+  assert.deepEqual(await centre(page).locator('.mentions span').allTextContents(), ['Oversize', 'Heavy fabric weight: 400 g/m²']);
+  await page.close();
+});
+
+test('slider : photo du hoodie entière (capuche non coupée), fond assorti', async () => {
+  const page = await openHuit({ viewport: { width: 360, height: 780 } });
+  await page.waitForTimeout(900);
+  const r = await centre(page).locator('.boite-image').evaluate(b => {
+    const i = b.querySelector('img').getBoundingClientRect(), c = b.getBoundingClientRect();
+    return { haut: i.top - c.top, bas: c.bottom - i.bottom, fond: getComputedStyle(b).backgroundColor };
+  });
+  assert.ok(r.haut >= 4, `capuche coupée (marge haute ${r.haut})`);
+  assert.ok(r.bas >= 0, `bas coupé (${r.bas})`);
+  assert.equal(r.fond, 'rgb(47, 47, 47)', 'même gris que le fond des photos Spreadshirt (2f2f2f)');
   await page.close();
 });
 
