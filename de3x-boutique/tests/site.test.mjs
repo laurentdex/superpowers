@@ -511,24 +511,20 @@ test('confiance : barres fidèles aux pourcentages, avis attribués à Spreadshi
   await page.close();
 });
 
-test('confiance : résumé des avis Trustpilot en quelques lignes, conseil taille (t-shirts surtout), FR/EN', async () => {
+test('confiance : avis Trustpilot présentés comme des atouts, taille rassurante (échange gratuit), FR/EN', async () => {
   const page = await open();
   const r = page.locator('#confiance .avis-resume');
-  assert.equal((await r.locator('h3').textContent()).trim(), 'Les avis en bref');
-  const items = await r.locator('li').allTextContents();
-  assert.equal(items.length, 4);
-  const txt = items.join(' ');
-  assert.match(txt, /qualité/i);
-  assert.match(txt, /taillent grand/);
-  assert.match(txt, /t-shirts/);
-  assert.match(txt, /sweats/);
+  assert.equal((await r.locator('h3').textContent()).trim(), 'Pourquoi les clients sont conquis');
+  assert.deepEqual((await r.locator('li strong').allTextContents()).map(s => s.trim()),
+    ['Une qualité remarquable', 'Ce que vous voyez, vous le recevez', 'Simple et rapide', 'Votre taille, sans risque']);
+  const txt = (await r.locator('li').allTextContents()).join(' ');
+  assert.doesNotMatch(txt, /emballage|léger|à savoir|taillent grand/i);
   assert.match(txt, /guide des tailles/);
-  assert.match(txt, /échange.*gratuit/i);
-  assert.match(await r.locator('.petit').textContent(), /1 955 avis/);
-  assert.match(await r.locator('.petit').textContent(), /Spreadshirt/);
+  assert.match(txt, /échange est gratuit/);
+  assert.match(await r.locator('.petit').textContent(), /1 955 avis récents sur Spreadshirt France/);
   await page.click('.langues [data-lang="en"]');
-  assert.equal((await r.locator('h3').textContent()).trim(), 'Reviews at a glance');
-  assert.match((await r.locator('li').allTextContents()).join(' '), /run large/);
+  assert.equal((await r.locator('h3').textContent()).trim(), 'Why customers love it');
+  assert.match((await r.locator('li').allTextContents()).join(' '), /exchange is free/);
   await page.close();
 });
 
