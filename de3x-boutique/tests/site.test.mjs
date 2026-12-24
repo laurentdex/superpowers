@@ -175,16 +175,15 @@ test('slider : indicateurs 28 × 3 px (actif rouge), libellés FR/EN, glisser ve
   await page.close();
 });
 
-test('slider : mentions OVERSIZE et grammage réel (FR/EN), seulement sur les incontournables', async () => {
+test('slider : mentions OVERSIZE et grammage réel (FR/EN)', async () => {
   const page = await openHuit();
   const m = centre(page).locator('.mentions');
   assert.deepEqual(await m.locator('span').allTextContents(), ['Oversize', 'Grammage lourd : 400 g/m²']);
   // Sans donnée de grammage (dernière pièce du jeu de test) : seulement OVERSIZE, rien d’inventé.
   const derniere = page.locator('#phares .s3d-piste > .card').nth(7);
   assert.deepEqual(await derniere.locator('.mentions span').allTextContents(), ['Oversize']);
-  assert.equal(await page.locator('#collection .card .mentions').count(), 0);
   await page.click('.langues [data-lang="en"]');
-  assert.deepEqual(await centre(page).locator('.mentions span').allTextContents(), ['Oversize', 'Heavy fabric weight: 400 g/m²']);
+  assert.deepEqual(await centre(page).locator('.mentions span').allTextContents(), ['Oversize', 'Heavyweight: 400 g/m²']);
   await page.close();
 });
 
@@ -476,3 +475,143 @@ test('photo refusée : logo DE3X à la place, pas d’image cassée', async () =
   assert.ok(w > 0);
   await page.close();
 });
+
+for (const [nom, vp] of [['ordinateur', { width: 1366, height: 700 }], ['petit téléphone', { width: 320, height: 568 }], ['téléphone', { width: 393, height: 750 }]]) {
+  test(`confiance (${nom}) : note et garanties visibles dès l’arrivée, sans chevauchement`, async () => {
+    const page = await open({ viewport: vp });
+    for (const lang of ['fr', 'en']) {
+      await page.click(`.langues [data-lang="${lang}"]`);
+      const b = await page.locator('.gages').boundingBox();
+      assert.ok(b.y > 0 && b.y + b.height <= vp.height + 1, `barre hors écran (${b.y + b.height})`);
+      const bouton = await page.locator('.hero .bouton').boundingBox();
+      assert.ok(bouton.y + bouton.height <= b.y, 'le bouton chevauche la barre');
+      const logo = await page.locator('.logo-hero').boundingBox() ?? await page.locator('.hero h1').boundingBox();
+      const entete = await page.locator('.entete').boundingBox();
+      assert.ok(logo.y >= entete.y + entete.height, 'la bannière passe sous l’en-tête');
+      assert.ok(await page.evaluate(() => document.documentElement.scrollWidth) <= vp.width, 'défilement horizontal');
+      assert.match(await page.locator('.gages-note').innerText(), /Spreadshirt/);
+    }
+    await page.close();
+  });
+}
+
+test('confiance : barres fidèles aux pourcentages, avis attribués à Spreadshirt, liens officiels', async () => {
+  const page = await open();
+  const ps = await page.locator('.repartition li').evaluateAll(ls => ls.map(l => {
+    const j = l.querySelector('.jauge');
+    return [parseInt(l.querySelector('b').textContent, 10), Math.round(100 * j.firstElementChild.getBoundingClientRect().width / j.getBoundingClientRect().width)];
+  }));
+  assert.deepEqual(ps.map(p => p[0]), [66, 17, 7, 4, 6]);
+  for (const [txt, barre] of ps) assert.equal(barre, txt);
+  assert.match(await page.locator('#confiance').innerText(), /et non DE3X WEAR/);
+  for (const a of await page.locator('#confiance a').all()) {
+    assert.match(await a.getAttribute('href'), /^https:\/\/(fr\.trustpilot|help\.spreadshirt)\.com\//);
+    assert.match(await a.getAttribute('rel'), /noopener/);
+  }
+  await page.close();
+});
+
+test('confiance : résumé des avis Trustpilot en quelques lignes, conseil taille (t-shirts surtout), FR/EN', async () => {
+  const page = await open();
+  const r = page.locator('#confiance .avis-resume');
+  assert.equal((await r.locator('h3').textContent()).trim(), 'Les avis en bref');
+  const items = await r.locator('li').allTextContents();
+  assert.equal(items.length, 4);
+  const txt = items.join(' ');
+  assert.match(txt, /qualité/i);
+  assert.match(txt, /taillent grand/);
+  assert.match(txt, /t-shirts/);
+  assert.match(txt, /sweats/);
+  assert.match(txt, /guide des tailles/);
+  assert.match(txt, /échange.*gratuit/i);
+  assert.match(await r.locator('.petit').textContent(), /1 955 avis/);
+  assert.match(await r.locator('.petit').textContent(), /Spreadshirt/);
+  await page.click('.langues [data-lang="en"]');
+  assert.equal((await r.locator('h3').textContent()).trim(), 'Reviews at a glance');
+  assert.match((await r.locator('li').allTextContents()).join(' '), /run large/);
+  await page.close();
+});
+
+const catalogueLong = [
+  ...Array.from({ length: 29 }, (_, i) => art(`GAZA — Modèle ${i + 1}`)),
+  ...Array.from({ length: 10 }, (_, i) => art(`Alhamdoulillah — Modèle ${i + 1}`)),
+  ...Array.from({ length: 14 }, (_, i) => art(`OTTOMAN EMPIRE — Modèle ${i + 1}`)),
+];
+for (const [nom, vp] of [['ordinateur', { width: 1280, height: 860 }], ['téléphone', { width: 360, height: 780 }]]) {
+  test(`pages (${nom}) : 12 articles maximum, numéros, suivant et précédent, tous les articles atteignables`, async () => {
+    const page = await open({ viewport: vp, reducedMotion: 'reduce' }, p => p.route('**/data/products.json', r => r.fulfill({ json: { products: catalogueLong } })));
+    const ids = () => page.locator('#collection .card').evaluateAll(cs => cs.map(c => c.dataset.id));
+    const courante = () => page.locator('.page-numero[aria-current="page"]').textContent();
+    assert.equal(await page.locator('.page-numero').count(), 5);
+    assert.equal(await page.locator('.page-prec').isDisabled(), true);
+    assert.equal(await page.locator('.page-suiv').evaluate(e => getComputedStyle(e).backgroundColor), 'rgb(215, 38, 30)');
+    const vus = [];
+    for (let n = 1; n <= 5; n++) {
+      assert.equal(await courante(), String(n));
+      const l = await ids();
+      assert.ok(l.length > 0 && l.length <= 12);
+      vus.push(...l);
+      assert.ok(await page.evaluate(() => document.documentElement.scrollWidth) <= vp.width, 'défilement horizontal');
+      if (n < 5) await page.click('.page-suiv');
+    }
+    assert.equal(new Set(vus).size, catalogueLong.length + aVenir.length);
+    assert.equal(vus.length, new Set(vus).size, 'article en double');
+    assert.equal(await page.locator('.page-suiv').isDisabled(), true);
+    await page.click('.page-prec');
+    assert.equal(await courante(), '4');
+    await page.locator('.page-numero').nth(1).click();
+    assert.equal(await courante(), '2');
+    // On revient au début de la collection, sous l’en-tête ; la langue garde la page.
+    await page.waitForFunction(() => { const y = document.querySelector('#collection-titre').getBoundingClientRect().top; return y >= document.querySelector('.entete').getBoundingClientRect().bottom - 2 && y < 200; });
+    await page.click('.langues [data-lang="en"]');
+    assert.equal(await courante(), '2');
+    assert.match(await page.locator('.page-suiv').innerText(), /next/i);
+    // Un filtre repart de la page 1 ; une seule page = pas de numéros.
+    await page.click('.filtres [data-cat="faith"]');
+    assert.equal((await ids()).length, 10);
+    assert.equal(await page.locator('.pages').isVisible(), false);
+    await page.click('.filtres [data-cat="heritage"]');
+    assert.equal(await courante(), '1');
+    assert.equal(await page.locator('.page-numero').count(), 2);
+    await page.close();
+  });
+}
+
+test('les modèles viennent juste après la collection', async () => {
+  const page = await open();
+  assert.equal(await page.evaluate(() => document.querySelector('main.collection').nextElementSibling.id), 'modeles');
+  await page.close();
+});
+
+const tissu = (g, texte = 'Tissu') => ({ fr: { details: [`${texte} : ${g} g/m²`] }, en: { details: [`Fabric: ${g}g/m²`] } });
+const catalogueMentions = [
+  art('GAZA — Hoodie', { matiere: tissu(400, 'Grammage lourd') }),
+  art('GAZA — Hoodie léger', { matiere: tissu(280) }),
+  art('GAZA — Hoodie droit', { produit: 'Sweat à capuche', produitEn: 'Hoodie', matiere: tissu(400) }),
+  art('GAZA — Tee oversize', { produit: 'T-shirt Premium bio oversize Unisexe', produitEn: 'Oversized T-Shirt', matiere: tissu(240) }),
+  art('GAZA — Tee droit', { produit: 'T-shirt Premium bio Homme', produitEn: 'Organic T-Shirt', matiere: tissu(200) }),
+  art('GAZA — Tee léger', { produit: 'T-shirt CRAFTER', produitEn: 'T-Shirt', matiere: tissu(155) }),
+  art('GAZA — Tee 180', { produit: 'T-shirt', produitEn: 'T-Shirt', matiere: tissu(180) }),
+  art('GAZA — Bonnet', { produit: 'Bonnet en jersey', produitEn: 'Jersey Beanie', matiere: tissu(200) }),
+];
+for (const largeur of [320, 360, 393, 1280]) {
+  test(`collection ${largeur}px : mentions selon coupe et grammage, entourées de rouge, dans la carte`, async () => {
+    const page = await open({ viewport: { width: largeur, height: 800 } }, p => p.route('**/data/products.json', r => r.fulfill({ json: { products: catalogueMentions } })));
+    const lire = nom => page.locator(`${carte(art(nom).id)} .mentions span`).allTextContents();
+    assert.deepEqual(await lire('GAZA — Hoodie'), ['Oversize', 'Grammage lourd : 400 g/m²']);
+    assert.deepEqual(await lire('GAZA — Tee oversize'), ['Oversize', 'Grammage : 240 g/m²']);
+    assert.deepEqual(await lire('GAZA — Tee droit'), ['Grammage : 200 g/m²']);
+    for (const n of ['Hoodie léger', 'Hoodie droit', 'Tee léger', 'Tee 180', 'Bonnet']) assert.deepEqual(await lire(`GAZA — ${n}`), [], n);
+    for (const lang of ['fr', 'en']) {
+      await page.click(`.langues [data-lang="${lang}"]`);
+      const defauts = await page.locator('#collection .mentions span').evaluateAll(es => es.filter(e => {
+        const r = e.getBoundingClientRect(), c = e.closest('.card').getBoundingClientRect();
+        return r.right > c.right - 4 || getComputedStyle(e).borderTopColor !== 'rgb(215, 38, 30)';
+      }).map(e => e.textContent));
+      assert.deepEqual(defauts, []);
+    }
+    assert.deepEqual(await page.locator(`${carte(art('GAZA — Hoodie').id)} .mentions span`).allTextContents(), ['Oversize', 'Heavyweight: 400 g/m²']);
+    assert.equal(await page.locator('#phares .mention-grammage').first().evaluate(e => getComputedStyle(e).borderTopColor), 'rgb(215, 38, 30)');
+    await page.close();
+  });
+}

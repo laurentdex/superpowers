@@ -42,19 +42,30 @@ if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
 }
 
 /* ---------- Cartes : « voir » ouvre la fiche, « acheter » va sur Spreadshirt ---------- */
-// Mentions des incontournables, tirées des données Spreadshirt (rien d'inventé) :
-// « Oversize » si la coupe l'indique, et la ligne de grammage réelle dans la langue choisie.
-function mentions(p) {
+// Mentions entourées de rouge, tirées des données Spreadshirt (rien d'inventé) :
+// - t-shirts : grammage au-dessus de 180 g/m², et « Oversize » si la coupe l'est ;
+// - sweats et hoodies : « Oversize » + « Grammage lourd », seulement si oversize ET 400 g/m² ou plus.
+// Dans le carrousel, « Oversize » reste affiché même si le grammage n'est pas connu.
+function mentions(p, carrousel) {
   const l = langue();
+  const type = `${p.produit || ''} ${p.produitEn || ''}`;
+  const oversize = /oversize/i.test(type);
+  const ligne = (p.matiere?.[l]?.details || p.matiere?.fr?.details || []).find(d => /\d\s*g\/m²/i.test(d));
+  const g = Number(/(\d+)\s*g\/m²/i.exec(ligne || '')?.[1] || 0);
   const m = el('span', 'mentions');
-  if (/oversize/i.test(`${p.produit || ''} ${p.produitEn || ''}`)) m.append(el('span', 'mention-coupe', t('mention.oversize')));
-  const details = p.matiere?.[l]?.details || p.matiere?.fr?.details || [];
-  const grammage = details.find(d => /\d\s*g\/m²/i.test(d));
-  if (grammage) m.append(el('span', 'mention-grammage', grammage.replace(/(\d)g\/m²/i, '$1 g/m²')));
+  const ajouter = (cls, texte) => m.append(el('span', cls, texte));
+  if (/t-?shirt/i.test(type)) {
+    if (oversize) ajouter('mention-coupe', t('mention.oversize'));
+    if (g > 180) ajouter('mention-grammage', t('mention.grammage', { g }));
+  } else {
+    const lourd = oversize && g >= 400;
+    if (lourd || (carrousel && oversize)) ajouter('mention-coupe', t('mention.oversize'));
+    if (lourd) ajouter('mention-grammage', t('mention.lourd', { g }));
+  }
   return m.children.length ? m : null;
 }
 
-function carte(p, { avecMentions = false } = {}) {
+function carte(p, { carrousel = false } = {}) {
   const c = el('div', 'card');
   c.dataset.id = p.id;
   const voir = el('button', 'voir');
@@ -70,7 +81,7 @@ function carte(p, { avecMentions = false } = {}) {
   infos.append(el('span', 'nom', p.nom));
   const produit = produitDe(p);
   if (produit) infos.append(el('span', 'produit', produit));
-  const ms = avecMentions && mentions(p);
+  const ms = mentions(p, carrousel);
   if (ms) infos.append(ms);
   const lien = orderLink(p);
   infos.append(lien ? el('span', 'prix', formatPrice(p.prix, langue())) : el('span', 'bientot', t('bientot')));
@@ -90,32 +101,79 @@ async function chargerJson(url, secours) {
   }
 }
 
-/* ---------- Collection en 5 catégories, avec filtre ---------- */
+/* ---------- Collection en 5 catégories, avec filtre et pages ---------- */
+const PAR_PAGE = 12;
 let filtre = 'tout';
-function dessinerCollection(articles) {
-  const groupes = CATEGORIES.map(cat => {
+let page = 1;
+function dessinerCollection() {
+  // Articles rangés par catégorie, puis découpés en pages de 12.
+  const cats = CATEGORIES.filter(c => filtre === 'tout' || c.id === filtre);
+  const ranges = cats.flatMap(c => articles.filter(p => categorie(p.nom) === c.id));
+  const total = Math.max(1, Math.ceil(ranges.length / PAR_PAGE));
+  page = Math.min(page, total);
+  const visibles = ranges.slice((page - 1) * PAR_PAGE, page * PAR_PAGE);
+  const groupes = [];
+  for (const cat of cats) {
+    const liste = visibles.filter(p => categorie(p.nom) === cat.id);
+    // Catégorie encore vide : annoncée une seule fois, sur la dernière page.
+    const vide = page === total && !ranges.some(p => categorie(p.nom) === cat.id);
+    if (!liste.length && !vide) continue;
     const g = el('section', 'groupe');
     g.dataset.cat = cat.id;
     g.id = `cat-${cat.id}`;
     g.append(el('h3', 'titre-groupe', cat.titre));
-    const liste = articles.filter(p => categorie(p.nom) === cat.id);
     if (liste.length) {
       const grille = el('div', 'grille');
-      grille.append(...liste.map(carte));
+      grille.append(...liste.map(p => carte(p)));
       g.append(grille);
     } else {
       g.append(el('p', 'vide', t(cat.id === 'underground' ? 'underground.vide' : 'categorie.vide')));
     }
-    return g;
-  });
+    groupes.push(g);
+  }
   $('#collection').replaceChildren(...groupes);
-  appliquerFiltre(filtre);
+  dessinerPages(total, ranges.length);
+}
+
+function dessinerPages(total, nombre) {
+  const nav = $('.pages');
+  nav.hidden = total < 2;
+  const bouton = (cls, texte, cible) => {
+    const b = el('button', cls, texte);
+    b.type = 'button';
+    b.disabled = cible < 1 || cible > total;
+    b.addEventListener('click', () => allerPage(cible));
+    return b;
+  };
+  const numeros = el('div', 'pages-numeros');
+  for (let n = 1; n <= total; n++) {
+    const b = bouton('page-numero', String(n), n);
+    b.setAttribute('aria-label', t('pages.aller', { n }));
+    if (n === page) b.setAttribute('aria-current', 'page');
+    numeros.append(b);
+  }
+  nav.replaceChildren(bouton('bouton page-prec', t('pages.prec'), page - 1), numeros,
+    bouton('bouton page-suiv', t('pages.suiv'), page + 1),
+    el('p', 'pages-statut', t('pages.statut', { n: page, total, nombre })));
+}
+
+// Nouvelle page : on remonte au début de la collection.
+function allerPage(n) {
+  page = n;
+  dessinerCollection();
+  const titre = $('#collection-titre');
+  titre.focus({ preventScroll: true });
+  titre.scrollIntoView();
 }
 
 function appliquerFiltre(cat) {
   filtre = cat;
-  for (const b of document.querySelectorAll('.filtres [data-cat]')) b.setAttribute('aria-pressed', String(b.dataset.cat === cat));
-  for (const g of document.querySelectorAll('#collection .groupe')) g.hidden = cat !== 'tout' && g.dataset.cat !== cat;
+  page = 1;
+  marquerFiltre();
+  dessinerCollection();
+}
+function marquerFiltre() {
+  for (const b of document.querySelectorAll('.filtres [data-cat]')) b.setAttribute('aria-pressed', String(b.dataset.cat === filtre));
 }
 
 function dessinerFiltres() {
@@ -130,6 +188,7 @@ function dessinerFiltres() {
   })];
   for (const b of boutons) b.addEventListener('click', () => appliquerFiltre(b.dataset.cat));
   $('.filtres').replaceChildren(...boutons);
+  marquerFiltre();
 }
 
 function filtreDepuisAdresse() {
@@ -231,10 +290,10 @@ const articles = mergeCatalog(synced, aVenir);
 
 const slider = creerSlider($('#phares .s3d'));
 function dessiner() {
-  slider.maj(phares(synced).map(p => carte(p, { avecMentions: true })));
+  slider.maj(phares(synced).map(p => carte(p, { carrousel: true })));
   $('#phares').hidden = !synced.length;
   dessinerFiltres();
-  dessinerCollection(articles);
+  dessinerCollection();
   if (ficheCourante) ouvrir(ficheCourante);
 }
 brancherBascule(dessiner);

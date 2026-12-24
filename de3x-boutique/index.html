@@ -48,6 +48,18 @@
       <a class="bouton" href="#collection-titre" data-i18n="hero.bouton">Découvrir la collection</a>
     </div>
     <div class="points" aria-hidden="true"><span class="actif"></span><span></span></div>
+    <div class="gages">
+      <a class="gages-note" href="#confiance">
+        <svg class="etoiles" viewBox="0 0 128 24" width="96" height="18" aria-hidden="true" focusable="false"><g transform="translate(0 0)"><path d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.9l-6.4 3.5L7 14.3l-5.3-5 7.2-.9z"/></g><g transform="translate(26 0)"><path d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.9l-6.4 3.5L7 14.3l-5.3-5 7.2-.9z"/></g><g transform="translate(52 0)"><path d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.9l-6.4 3.5L7 14.3l-5.3-5 7.2-.9z"/></g><g transform="translate(78 0)"><path d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.9l-6.4 3.5L7 14.3l-5.3-5 7.2-.9z"/></g><g transform="translate(104 0)" class="etoile-vide"><path d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.9l-6.4 3.5L7 14.3l-5.3-5 7.2-.9z"/></g></svg>
+        <strong data-i18n="confiance.note">4,0/5</strong>
+        <span data-i18n="gages.avis">35 000+ avis Trustpilot sur Spreadshirt, notre imprimeur</span>
+      </a>
+      <ul>
+        <li data-i18n="gages.retours">Retours gratuits 30 jours</li>
+        <li data-i18n="gages.paiement">Paiement sécurisé</li>
+        <li data-i18n="gages.sav">Service après-vente</li>
+      </ul>
+    </div>
   </section>
 
   <section id="phares" class="phares">
@@ -75,25 +87,14 @@
 
   <main class="collection">
     <div class="entete-section">
-      <h2 id="collection-titre" data-i18n="collection.titre">La collection</h2>
+      <h2 id="collection-titre" tabindex="-1" data-i18n="collection.titre">La collection</h2>
       <p data-i18n="collection.texte">Hoodies &amp; tee-shirts. Paiement et livraison par Spreadshirt.</p>
     </div>
     <div class="filtres" role="group" aria-label="Filtrer par catégorie" data-i18n-aria="filtres.aria"></div>
     <div id="collection"></div>
+    <nav class="pages" aria-label="Pages de la collection" data-i18n-aria="pages.aria" hidden></nav>
     <p class="secours" hidden><span data-i18n="secours.texte">Retrouvez tous les articles sur</span> <a href="https://de3xofficiel.myspreadshop.fr/" target="_blank" rel="noopener" data-i18n="secours.lien">la boutique officielle DE3X</a>.</p>
   </main>
-
-  <section id="fabrication" class="fabrication">
-    <div>
-      <p class="sur-titre" data-i18n="fabrication.sur">Fabrication</p>
-      <h2 data-i18n="fabrication.titre">Fabriqué à la demande</h2>
-    </div>
-    <ul>
-      <li data-i18n="fabrication.l1">Chaque pièce DE3X est imprimée par Spreadshirt après votre commande, dans votre taille.</li>
-      <li data-i18n="fabrication.l2">Pas de stock qui dort, pas d’invendus jetés : on ne produit que ce qui sera porté.</li>
-      <li data-i18n="fabrication.l3">Les délais et frais de livraison sont indiqués par Spreadshirt au moment du paiement.</li>
-    </ul>
-  </section>
 
   <section id="modeles" class="modeles">
     <div class="entete-section">
@@ -105,6 +106,69 @@
       <figure><img src="images/trio.jpg" alt="Trois hommes en sweats Palestine rouge, Gaza et Palestine gothique" loading="lazy"></figure>
       <figure><img src="images/lunettes.jpg" alt="Le trône DE3X dans le reflet des lunettes" loading="lazy"></figure>
     </div>
+  </section>
+
+  <section id="confiance" class="confiance" aria-labelledby="confiance-titre">
+    <div class="entete-section">
+      <h2 id="confiance-titre" data-i18n="confiance.titre">Commandez en confiance</h2>
+      <p data-i18n="confiance.texte">Vos pièces DE3X sont imprimées, expédiées et suivies par Spreadshirt.</p>
+    </div>
+    <div class="confiance-grille">
+      <article class="panneau">
+        <h3 data-i18n="confiance.partenaire">Un partenaire reconnu</h3>
+        <div class="note-globale">
+          <strong data-i18n="confiance.note">4,0/5</strong>
+          <div><svg class="etoiles" viewBox="0 0 128 24" width="128" height="24" aria-hidden="true" focusable="false"><g transform="translate(0 0)"><path d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.9l-6.4 3.5L7 14.3l-5.3-5 7.2-.9z"/></g><g transform="translate(26 0)"><path d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.9l-6.4 3.5L7 14.3l-5.3-5 7.2-.9z"/></g><g transform="translate(52 0)"><path d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.9l-6.4 3.5L7 14.3l-5.3-5 7.2-.9z"/></g><g transform="translate(78 0)"><path d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.9l-6.4 3.5L7 14.3l-5.3-5 7.2-.9z"/></g><g transform="translate(104 0)" class="etoile-vide"><path d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.9l-6.4 3.5L7 14.3l-5.3-5 7.2-.9z"/></g></svg><p data-i18n="confiance.avis">Plus de 35 000 avis sur Trustpilot</p></div>
+        </div>
+        <ul class="repartition">
+          <li><span data-i18n="confiance.e5">5 étoiles</span><span class="jauge" aria-hidden="true"><span class="part-5"></span></span><b>66 %</b></li>
+          <li><span data-i18n="confiance.e4">4 étoiles</span><span class="jauge" aria-hidden="true"><span class="part-4"></span></span><b>17 %</b></li>
+          <li><span data-i18n="confiance.e3">3 étoiles</span><span class="jauge" aria-hidden="true"><span class="part-3"></span></span><b>7 %</b></li>
+          <li><span data-i18n="confiance.e2">2 étoiles</span><span class="jauge" aria-hidden="true"><span class="part-2"></span></span><b>4 %</b></li>
+          <li><span data-i18n="confiance.e1">1 étoile</span><span class="jauge" aria-hidden="true"><span class="part-1"></span></span><b>6 %</b></li>
+        </ul>
+        <!-- Note à actualiser de temps en temps : ici et dans js/i18n.js (confiance.*, gages.avis) ; largeurs des barres dans css/style.css (.part-5 à .part-1). -->
+        <p class="petit" data-i18n="confiance.releve">Relevé le 24/12/2026. Ces avis concernent Spreadshirt France, et non DE3X WEAR.</p>
+        <a class="lien-confiance" href="https://fr.trustpilot.com/review/spreadshirt.fr" target="_blank" rel="noopener" data-i18n="confiance.lien">Lire les avis sur Trustpilot</a>
+      </article>
+      <article class="panneau">
+        <h3 data-i18n="confiance.garanties">Vos garanties</h3>
+        <ul class="garanties">
+          <li><strong data-i18n="confiance.experience">Des années d’expérience</strong><span data-i18n="confiance.experience.txt">Depuis 2002, Spreadshirt est l’un des leaders mondiaux de l’impression à la demande, reconnu pour la qualité de ses produits.</span></li>
+          <li><strong data-i18n="confiance.satisfait">Satisfait sous 30 jours</strong><span data-i18n="confiance.satisfait.txt">Échange, bon d’achat ou remboursement, selon les conditions de Spreadshirt.</span></li>
+          <li><strong data-i18n="confiance.retours">Retours gratuits</strong><span data-i18n="confiance.retours.txt">En passant par la procédure de retour de Spreadshirt.</span></li>
+          <li><strong data-i18n="confiance.paiement">Paiement sécurisé</strong><span data-i18n="confiance.paiement.txt">Carte bancaire, PayPal et autres moyens selon disponibilité.</span></li>
+          <li><strong data-i18n="confiance.sav">Service après-vente</strong><span data-i18n="confiance.sav.txt">Commandes et réclamations prises en charge par Spreadshirt.</span></li>
+          <li><strong data-i18n="confiance.livraison">France et international</strong><span data-i18n="confiance.livraison.txt">Frais et date de livraison estimée affichés avant de payer.</span></li>
+        </ul>
+        <div class="liens-confiance">
+          <a class="lien-confiance" href="https://help.spreadshirt.com/hc/fr/articles/207165559-%C3%89changes-et-retours" target="_blank" rel="noopener" data-i18n="confiance.lien.retours">Conditions de retour</a>
+          <a class="lien-confiance" href="https://help.spreadshirt.com/hc/fr/articles/207165489-D%C3%A9lais-et-frais-de-livraison" target="_blank" rel="noopener" data-i18n="confiance.lien.livraison">Délais de livraison</a>
+        </div>
+      </article>
+      <article class="panneau avis-resume">
+        <h3 data-i18n="resume.titre">Les avis en bref</h3>
+        <ul class="garanties">
+          <li><strong data-i18n="resume.plus">Les points forts</strong><span data-i18n="resume.plus.txt">Qualité des produits très appréciée, impression fidèle aux photos, commande simple et livraison rapide.</span></li>
+          <li><strong data-i18n="resume.taille">À savoir sur les tailles</strong><span data-i18n="resume.taille.txt">Plusieurs clients trouvent que les vêtements taillent grand, surtout les t-shirts (un M porté comme un L, voire un XL) et parfois les sweats. Quelques avis disent l’inverse : consultez le guide des tailles sur la fiche Spreadshirt avant de commander.</span></li>
+          <li><strong data-i18n="resume.emballage">Emballage</strong><span data-i18n="resume.emballage.txt">Certains le jugent un peu léger pour protéger les vêtements.</span></li>
+          <li><strong data-i18n="resume.echange">Si la taille ne va pas</strong><span data-i18n="resume.echange.txt">Spreadshirt répond aux avis et propose l’échange gratuit contre une autre taille.</span></li>
+        </ul>
+        <p class="petit" data-i18n="resume.source">Synthèse DE3X du résumé Trustpilot (1 955 avis récents) et des avis qui parlent de taille, sur Spreadshirt France. Relevé le 24/12/2026.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="fabrication" class="fabrication">
+    <div>
+      <p class="sur-titre" data-i18n="fabrication.sur">Fabrication</p>
+      <h2 data-i18n="fabrication.titre">Fabriqué à la demande</h2>
+    </div>
+    <ul>
+      <li data-i18n="fabrication.l1">Chaque pièce DE3X est imprimée par Spreadshirt après votre commande, dans votre taille.</li>
+      <li data-i18n="fabrication.l2">Pas de stock qui dort, pas d’invendus jetés : on ne produit que ce qui sera porté.</li>
+      <li data-i18n="fabrication.l3">Les délais et frais de livraison sont indiqués par Spreadshirt au moment du paiement.</li>
+    </ul>
   </section>
 
   <section id="manifeste" class="manifeste">
