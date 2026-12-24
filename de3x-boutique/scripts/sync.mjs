@@ -158,7 +158,7 @@ export async function syncApi({ fetchJson, outFile }) {
     const tailles = (pt.sizes || [])
       .filter(t => enStock.has(t.id) && (!voulues || voulues.has(t.id))).map(t => t.name);
     const nomsCouleurs = new Map((pt.appearances || []).map(a => [a.id, a.name]));
-    const couleurs = (s.appearanceIds || []).map(id => nomsCouleurs.get(id)).filter(Boolean);
+    const couleurs = (s.appearanceIds || []).map(id => nomsCouleurs.get(id)?.trim()).filter(Boolean);
     // Pour le panier : tailles réellement commandables, couleur par couleur (stock Spreadshirt).
     const nomsEn = new Map((ptEn?.appearances || []).map(a => [a.id, a.name]));
     const variantes = (s.appearanceIds || []).map(idC => {
@@ -166,9 +166,9 @@ export async function syncApi({ fetchJson, outFile }) {
         .filter(st => st.appearance?.id === idC && st.available).map(st => st.size?.id));
       const taillesC = (pt.sizes || []).filter(t => dispo.has(t.id) && (!voulues || voulues.has(t.id)))
         .map(t => ({ id: String(t.id), nom: t.name }));
-      const nomC = nomsCouleurs.get(idC);
+      const nomC = nomsCouleurs.get(idC)?.trim();
       return nomC && taillesC.length ? { id: String(idC), nom: nomC,
-        ...(nomsEn.get(idC) ? { nomEn: nomsEn.get(idC) } : {}), tailles: taillesC } : null;
+        ...(nomsEn.get(idC) ? { nomEn: nomsEn.get(idC).trim() } : {}), tailles: taillesC } : null;
     }).filter(Boolean);
     const images = (detail?.images?.length ? detail.images : [s.previewImage]).filter(i => i?.url).map(i => i.url);
     const nom = String(s.name || '').trim();

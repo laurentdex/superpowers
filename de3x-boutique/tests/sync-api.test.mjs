@@ -21,7 +21,7 @@ const productType = {
   shortDescription: 'Sweat oversize épais.',
   description: 'Doux et chaud.\\r\\n<ul class="listMCE"><li>Grammage : 350 g/m&sup2;</li><li>100 % coton &amp; bio</li></ul>',
   sizeFitHint: 'coupe oversize',
-  appearances: [{ id: '1257', name: 'noir' }, { id: '2', name: 'blanc' }],
+  appearances: [{ id: '1257', name: 'noir\u00a0' }, { id: '2', name: 'blanc' }],
   sizes: [{ id: '2', name: 'S' }, { id: '3', name: 'M' }, { id: '4', name: 'L' }],
   stockStates: [
     { appearance: { id: '1257' }, size: { id: '2' }, available: true },
