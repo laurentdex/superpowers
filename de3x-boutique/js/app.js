@@ -26,6 +26,7 @@ const lienExterne = (href, cls, text) => {
   a.rel = 'noopener';
   return a;
 };
+const ECHANGES = 'https://help.spreadshirt.com/hc/fr/articles/207165559-%C3%89changes-et-retours';
 const produitDe = p => avecHoodie((langue() === 'en' && p.produitEn) || p.produit);
 
 /* ---------- Bannière : alternance des deux visuels du trône ---------- */
@@ -259,6 +260,12 @@ function ouvrir(p) {
   $('#fiche-prix').textContent = lien ? formatPrice(p.prix, langue()) : '';
   const opts = [];
   if (lien && p.tailles?.length) opts.push(options(t('fiche.tailles'), p.tailles, 'tailles'));
+  if (lien) {
+    // Rassurer au moment du choix de la taille (les avis disent que Spreadshirt taille souvent grand).
+    const echange = el('p', 'echange-taille', `${t('fiche.echange')} `);
+    echange.append(lienExterne(ECHANGES, null, t('fiche.echange.lien')));
+    opts.push(echange);
+  }
   if (lien && p.couleurs?.length) opts.push(options(t('fiche.couleurs'), p.couleurs, 'couleurs'));
   const matiere = blocMatiere(p);
   if (matiere) opts.push(matiere);

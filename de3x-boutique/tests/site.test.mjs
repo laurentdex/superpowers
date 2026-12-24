@@ -532,6 +532,27 @@ test('confiance : résumé des avis Trustpilot en quelques lignes, conseil taill
   await page.close();
 });
 
+test('fiche produit : « échange de taille gratuit » près des tailles, lien Spreadshirt, FR/EN, absent si non commandable', async () => {
+  const page = await open();
+  await page.click(carte(publie.id));
+  const e = page.locator('#fiche .echange-taille');
+  assert.match(await e.innerText(), /Doute sur la taille \? Échange gratuit chez Spreadshirt, selon leurs conditions\./);
+  const a = e.locator('a');
+  assert.equal(await a.getAttribute('href'), 'https://help.spreadshirt.com/hc/fr/articles/207165559-%C3%89changes-et-retours');
+  assert.equal(await a.getAttribute('target'), '_blank');
+  assert.match(await a.getAttribute('rel'), /noopener/);
+  // Juste après la liste des tailles.
+  assert.equal(await page.evaluate(() => document.querySelector('#fiche .echange-taille').previousElementSibling.textContent.includes('Tailles')), true);
+  await page.click('#fiche .fermer');
+  await page.click('.langues [data-lang="en"]');
+  await page.click(carte(publie.id));
+  assert.match(await e.innerText(), /Unsure about the size\? Free exchange with Spreadshirt, subject to their terms\./);
+  await page.click('#fiche .fermer');
+  await page.click(carte(soon.id));
+  assert.equal(await page.locator('#fiche .echange-taille').count(), 0);
+  await page.close();
+});
+
 const catalogueLong = [
   ...Array.from({ length: 29 }, (_, i) => art(`GAZA — Modèle ${i + 1}`)),
   ...Array.from({ length: 10 }, (_, i) => art(`Alhamdoulillah — Modèle ${i + 1}`)),
