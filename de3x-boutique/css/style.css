@@ -407,3 +407,75 @@ img.secours-img { object-fit: contain !important; padding: 22%; background: var(
   border-radius: 0 8px 8px 0; font-size: 14px; color: #d9d5cd; }
 .echange-taille a { color: var(--blanc); white-space: nowrap; }
 .echange-taille a::after { content: ' ↗'; }
+
+/* ---------- Panier DE3X ---------- */
+/* Icône dans l'en-tête, avec le nombre d'articles. */
+.nav-panier { position: relative; display: inline-flex; align-items: center; padding: 6px; border: 0; background: none;
+  color: #dcd8d0; cursor: pointer; border-radius: 8px; }
+.nav-panier:hover { color: #fff; }
+.nav-panier:focus-visible { outline: 2px solid var(--rouge); outline-offset: 2px; }
+.nav-panier svg { display: block; }
+.pastille { position: absolute; top: -2px; right: -4px; min-width: 18px; height: 18px; padding: 0 5px; border-radius: 999px;
+  background: var(--rouge); color: #fff; font: 700 11px/18px var(--texte); text-align: center; }
+@media (max-width: 760px) { .nav-panier { margin-right: 6px; } }
+
+/* Fiche : couleur, taille, quantité, ajout. Boutons à la place des simples étiquettes. */
+.options .choix li { border: 0; padding: 0; min-width: 0; }
+.options .choix button { min-width: 48px; min-height: 44px; padding: 8px 14px; border: 1px solid var(--ligne); border-radius: 8px;
+  background: none; color: var(--blanc); font: 500 14px/1 var(--texte); cursor: pointer; transition: border-color .2s, background .2s; }
+.options .choix button:hover { border-color: var(--blanc); }
+.options .choix button[aria-pressed="true"] { border-color: var(--rouge); background: rgba(215,38,30,.16); box-shadow: inset 0 0 0 1px var(--rouge); }
+.options .choix button:focus-visible, .compteur button:focus-visible, .retirer:focus-visible, .continuer:focus-visible,
+.payer:focus-visible, .fermer-panier:focus-visible { outline: 2px solid var(--rouge); outline-offset: 2px; }
+.compteur { display: inline-flex; align-items: center; border: 1px solid var(--ligne); border-radius: 999px; }
+.compteur button { width: 44px; height: 44px; border: 0; background: none; color: var(--blanc); font-size: 20px; cursor: pointer; border-radius: 50%; }
+.compteur button:disabled { opacity: .3; cursor: default; }
+.compteur output { min-width: 28px; text-align: center; font-weight: 700; font-variant-numeric: tabular-nums; }
+.ajouter-panier { width: 100%; justify-content: center; margin-top: 6px; }
+.ajouter-panier:disabled { opacity: .45; cursor: not-allowed; }
+.ajouter-panier:disabled::after { display: none; }
+.aide-taille { margin-top: 8px; }
+
+/* Panier : panneau à droite sur ordinateur, plein écran sur téléphone. */
+dialog.panier { margin: 0 0 0 auto; padding: 0; width: min(440px, 100%); max-width: 100%; height: 100dvh; max-height: 100dvh;
+  border: 0; border-left: 1px solid var(--ligne); background: var(--surface); color: var(--blanc); }
+dialog.panier::backdrop { background: rgba(10,10,10,.7); backdrop-filter: blur(3px); }
+dialog.panier[open] { animation: glisse-panier .25s ease-out; }
+@keyframes glisse-panier { from { transform: translateX(24px); opacity: 0; } }
+.panier-contenu { display: flex; flex-direction: column; height: 100%; }
+.panier-tete { display: flex; align-items: center; justify-content: space-between; padding: 18px 20px; border-bottom: 1px solid var(--ligne); }
+.panier-tete h2 { font-size: 28px; text-transform: uppercase; }
+.fermer-panier { width: 44px; height: 44px; border-radius: 50%; border: 0; background: rgba(255,255,255,.06); color: var(--blanc);
+  font-size: 26px; line-height: 1; cursor: pointer; }
+.fermer-panier:hover { background: var(--rouge); }
+.panier-vide { padding: 28px 20px; color: var(--gris-texte); margin: 0; }
+.panier-lignes { list-style: none; margin: 0; padding: 0 20px; overflow-y: auto; flex: 1; }
+.panier-ligne { display: grid; grid-template-columns: 76px minmax(0, 1fr) auto; gap: 14px; padding: 16px 0; border-bottom: 1px solid var(--ligne); }
+.panier-ligne img { width: 76px; height: 76px; object-fit: cover; border-radius: 10px; background: #2f2f2f; }
+.panier-infos { min-width: 0; }
+.panier-nom { margin: 0 0 4px; font-weight: 700; font-size: 14px; line-height: 1.3; }
+.panier-detail { margin: 0 0 10px; color: var(--gris-texte); font-size: 13px; }
+.panier-ligne .compteur button { width: 36px; height: 36px; font-size: 18px; }
+.panier-droite { display: flex; flex-direction: column; align-items: flex-end; justify-content: space-between; }
+.panier-prix { margin: 0; font-weight: 700; white-space: nowrap; }
+.retirer { width: 36px; height: 36px; border: 0; border-radius: 50%; background: none; color: var(--gris-texte); font-size: 22px; cursor: pointer; }
+.retirer:hover { color: #fff; background: rgba(255,255,255,.08); }
+.panier-erreur { margin: 14px 20px 0; padding: 12px 14px; border-left: 2px solid var(--rouge); background: var(--surface-2);
+  border-radius: 0 8px 8px 0; font-size: 14px; }
+.panier-erreur p { margin: 0 0 6px; }
+.panier-erreur ul { margin: 0; padding-left: 18px; }
+.panier-erreur a { color: var(--blanc); }
+.panier-pied { padding: 16px 20px calc(16px + env(safe-area-inset-bottom)); border-top: 1px solid var(--ligne); background: var(--surface); }
+.panier-totaux { margin: 0 0 10px; display: grid; gap: 6px; }
+.panier-totaux div { display: flex; justify-content: space-between; font-size: 14px; color: #d9d5cd; }
+.panier-totaux dd { margin: 0; font-variant-numeric: tabular-nums; }
+.panier-totaux .ligne-total { padding-top: 8px; border-top: 1px solid var(--ligne); color: var(--blanc); font-size: 18px; font-weight: 700; }
+.panier-statut { margin: 0 0 8px; min-height: 1em; font-size: 12px; color: var(--gris-texte); }
+.payer { width: 100%; justify-content: center; }
+.payer[aria-disabled="true"] { opacity: .45; cursor: not-allowed; }
+.payer[aria-disabled="true"]::after { display: none; }
+.panier-securite { margin: 10px 0 4px; font-size: 12px; color: var(--gris-texte); text-align: center; }
+.continuer { display: block; margin: 4px auto 0; padding: 10px; border: 0; background: none; color: var(--blanc);
+  font: 500 13px var(--texte); text-decoration: underline; cursor: pointer; }
+@media (max-width: 760px) { dialog.panier { width: 100%; border-left: 0; } .panier-tete h2 { font-size: 24px; } }
+@media (prefers-reduced-motion: reduce) { dialog.panier[open] { animation: none; } }

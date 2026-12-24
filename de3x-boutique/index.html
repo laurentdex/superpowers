@@ -30,6 +30,7 @@
       <a href="#manifeste" data-i18n="nav.manifeste">Manifeste</a>
       <a href="histoire.html" data-i18n="nav.histoire">Histoire</a>
       <a class="nav-instagram" href="https://www.instagram.com/de3xwear.fr/" target="_blank" rel="noopener" aria-label="Instagram @de3xwear.fr" title="Instagram @de3xwear.fr"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.3" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.6" cy="6.4" r="1.3" fill="currentColor"/></svg></a>
+      <button type="button" class="nav-panier" aria-label="Ouvrir le panier (0)" aria-haspopup="dialog"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M5 8h14l-1.2 12.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8L5 8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 10V7a3 3 0 0 1 6 0v3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="pastille" hidden>0</span></button>
       <div class="langues" role="group" aria-label="Langue du site" data-i18n-aria="lang.aria">
         <button type="button" data-lang="fr" aria-pressed="true">FR</button>
         <button type="button" data-lang="en" aria-pressed="false">EN</button>
@@ -221,6 +222,29 @@
         <p id="fiche-description"></p>
         <div id="fiche-options"></div>
         <div id="fiche-action"></div>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="panier" class="panier" aria-labelledby="panier-titre">
+    <div class="panier-contenu">
+      <div class="panier-tete">
+        <h2 id="panier-titre" data-i18n="panier.titre">Votre panier</h2>
+        <button class="fermer-panier" type="button" aria-label="Fermer le panier" data-i18n-aria="panier.fermer">×</button>
+      </div>
+      <p class="panier-vide" data-i18n="panier.vide">Votre panier est vide.</p>
+      <ul class="panier-lignes"></ul>
+      <div class="panier-erreur" role="alert" hidden></div>
+      <div class="panier-pied">
+        <dl class="panier-totaux">
+          <div><dt data-i18n="panier.sousTotal">Sous-total</dt><dd class="sous-total">—</dd></div>
+          <div><dt data-i18n="panier.port">Livraison estimée</dt><dd class="port">—</dd></div>
+          <div class="ligne-total"><dt data-i18n="panier.total">Total</dt><dd class="total">—</dd></div>
+        </dl>
+        <p class="panier-statut" aria-live="polite"></p>
+        <a class="bouton payer" role="link" aria-disabled="true" data-i18n="panier.payer">Procéder au paiement</a>
+        <p class="panier-securite" data-i18n="panier.securite">Paiement sécurisé par Spreadshirt, notre imprimeur. Frais de livraison définitifs selon le pays, au moment du paiement.</p>
+        <button type="button" class="continuer" data-i18n="panier.continuer">Continuer mes achats</button>
       </div>
     </div>
   </dialog>

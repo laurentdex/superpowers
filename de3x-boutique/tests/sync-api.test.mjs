@@ -52,7 +52,7 @@ function fauxApi(n, { limit = 48, count = n, ...opts } = {}) {
     if (u.pathname.endsWith('/productTypes/2963')) {
       if (u.searchParams.get('locale') === 'en_GB') {
         if (opts.enEchoue) throw new Error('HTTP 500');
-        return { ...productType, name: 'Unisex Heavyweight Oversize Hoodie SPREAD', shortDescription: 'Heavy oversize hoodie.',
+        return { ...productType, appearances: [{ id: '1257', name: 'black' }, { id: '2', name: 'white' }], name: 'Unisex Heavyweight Oversize Hoodie SPREAD', shortDescription: 'Heavy oversize hoodie.',
           description: 'Soft and warm.<br/>Weight: 350 g/m²', sizeFitHint: 'oversize fit' };
       }
       return productType;
@@ -74,6 +74,12 @@ test('syncApi construit les articles depuis l\'API officielle', async () => {
   assert.equal(p.url, 'https://de3xofficiel.myspreadshop.fr/alhamdoulillah+gothique+blanc-Aidee1?sellable=sel1-2963-22&appearance=1257');
   assert.deepEqual(p.tailles, ['S', 'L']);            // M en rupture
   assert.deepEqual(p.couleurs, ['noir', 'blanc']);
+  // Identifiants exigés par le panier Spreadshirt, et tailles disponibles couleur par couleur.
+  assert.equal(p.sellableId, 'sel1-2963-22');
+  assert.equal(p.ideaId, 'idee1');
+  assert.deepEqual(p.variantes, [
+    { id: '1257', nom: 'noir', nomEn: 'black', tailles: [{ id: '2', nom: 'S' }, { id: '4', nom: 'L' }] },
+  ]); // blanc : aucune taille en stock → non proposé
   assert.deepEqual(p.images, [
     'https://image.spreadshirtmedia.net/sel1-2963-22-modele.jpg',
     'https://image.spreadshirtmedia.net/sel1-2963-22-produit.jpg',

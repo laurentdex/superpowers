@@ -2,12 +2,15 @@ import { aVenir } from './a-venir.js';
 import { formatPrice, orderLink, mergeCatalog, categorie, CATEGORIES, phares, avecHoodie } from './catalog.js';
 import { t, langue, brancherBascule } from './i18n.js';
 import { creerSlider } from './slider3d.js';
+import { creerPanier, imageCouleur, nomCouleur, compteur } from './panier.js';
 
 const $ = (sel, root = document) => root.querySelector(sel);
 // Photo indisponible (ex. design encore en vérification chez Spreadshirt) : logo DE3X à la place.
 const SECOURS = 'images/logo-de3x.png';
 function avecSecours(img) {
   img.addEventListener('error', () => {
+    const defaut = img.dataset.defaut;
+    if (defaut && img.getAttribute('src') !== defaut) { img.src = defaut; return; }
     if (img.getAttribute('src') !== SECOURS) { img.src = SECOURS; img.classList.add('secours-img'); }
   });
   return img;
@@ -27,6 +30,8 @@ const lienExterne = (href, cls, text) => {
   return a;
 };
 const ECHANGES = 'https://help.spreadshirt.com/hc/fr/articles/207165559-%C3%89changes-et-retours';
+// Article commandable via le panier DE3X (données Spreadshirt complètes).
+const avecPanier = p => Boolean(orderLink(p) && p.sellableId && p.variantes?.length);
 const produitDe = p => avecHoodie((langue() === 'en' && p.produitEn) || p.produit);
 
 /* ---------- Bannière : alternance des deux visuels du trône ---------- */
@@ -88,7 +93,16 @@ function carte(p, { carrousel = false } = {}) {
   infos.append(lien ? el('span', 'prix', formatPrice(p.prix, langue())) : el('span', 'bientot', t('bientot')));
   voir.append(boite, infos);
   voir.addEventListener('click', () => ouvrir(p));
-  c.append(voir, lien ? lienExterne(lien, 'acheter', t('acheter')) : el('span', 'acheter acheter-vide'));
+  let acheter;
+  if (avecPanier(p)) {
+    // ACHETER ouvre la fiche : couleur, taille et quantité se choisissent sur DE3X WEAR.
+    acheter = el('button', 'acheter', t('acheter'));
+    acheter.type = 'button';
+    acheter.addEventListener('click', () => ouvrir(p));
+  } else {
+    acheter = lien ? lienExterne(lien, 'acheter', t('acheter')) : el('span', 'acheter acheter-vide');
+  }
+  c.append(voir, acheter);
   return c;
 }
 
@@ -205,9 +219,10 @@ const fiche = $('#fiche');
 let ficheCourante = null;
 
 avecSecours($('#fiche-image'));
-function montrer(src, nom) {
+function montrer(src, nom, defaut = src) {
   const img = $('#fiche-image');
   img.classList.remove('secours-img');
+  img.dataset.defaut = defaut;
   img.src = src;
   img.alt = nom;
 }
@@ -240,6 +255,56 @@ function blocMatiere(p) {
   return bloc;
 }
 
+// Choix couleur, taille, quantité et bouton « Ajouter au panier » (articles avec panier).
+function choixPanier(p) {
+  const depart = new URL(p.url).searchParams.get('appearance');
+  const choix = { couleur: (p.variantes.find(v => v.id === depart) || p.variantes[0]).id, taille: null, quantite: 1 };
+  const blocCouleur = el('div', 'options choix-couleur');
+  const blocTaille = el('div', 'options choix-taille');
+  const ajouterB = el('button', 'bouton ajouter-panier', t('fiche.ajouter'));
+  ajouterB.type = 'button';
+  const aide = el('p', 'note aide-taille', t('fiche.choisir'));
+  const boutons = (valeurs, actif, onClick) => {
+    const ul = el('ul', 'choix');
+    for (const [id, texte] of valeurs) {
+      const li = el('li');
+      const b = el('button', null, texte);
+      b.type = 'button';
+      b.setAttribute('aria-pressed', String(id === actif));
+      b.addEventListener('click', () => onClick(id));
+      li.append(b);
+      ul.append(li);
+    }
+    return ul;
+  };
+  const majPhotos = () => {
+    montrer(imageCouleur(p.images[0], choix.couleur), p.nom, p.images[0]);
+    document.querySelectorAll('#fiche-vignettes img').forEach((im, i) => {
+      im.dataset.defaut = p.images[i];
+      im.src = imageCouleur(p.images[i], choix.couleur);
+    });
+  };
+  const dessinerChoix = () => {
+    const v = p.variantes.find(x => x.id === choix.couleur);
+    if (!v.tailles.some(x => x.id === choix.taille)) choix.taille = null;
+    blocCouleur.replaceChildren(el('p', 'options-titre', `${t('fiche.couleur')} : ${nomCouleur(v)}`),
+      boutons(p.variantes.map(x => [x.id, nomCouleur(x)]), choix.couleur, id => { choix.couleur = id; dessinerChoix(); majPhotos(); }));
+    blocTaille.replaceChildren(el('p', 'options-titre', t('fiche.taille')),
+      boutons(v.tailles.map(x => [x.id, x.nom]), choix.taille, id => { choix.taille = id; dessinerChoix(); }));
+    ajouterB.disabled = !choix.taille;
+    aide.hidden = Boolean(choix.taille);
+  };
+  const blocQuantite = el('div', 'options quantite');
+  blocQuantite.append(el('p', 'options-titre', t('quantite')), compteur(1, q => { choix.quantite = q; }));
+  ajouterB.addEventListener('click', () => {
+    if (!choix.taille) return;
+    fiche.close();
+    panier.ajouter(p, choix.couleur, choix.taille, choix.quantite);
+  });
+  dessinerChoix();
+  return { blocCouleur, blocTaille, blocQuantite, ajouterB, aide, majPhotos };
+}
+
 function ouvrir(p) {
   ficheCourante = p;
   montrer(p.images[0], p.nom);
@@ -250,7 +315,7 @@ function ouvrir(p) {
     const im = avecSecours(el('img'));
     im.src = src; im.alt = ''; im.loading = 'lazy';
     b.append(im);
-    b.addEventListener('click', () => montrer(src, p.nom));
+    b.addEventListener('click', () => montrer(im.getAttribute('src'), p.nom, src)); // vignette dans la couleur choisie
     return b;
   }) : []));
   $('#fiche-produit').textContent = produitDe(p);
@@ -259,19 +324,25 @@ function ouvrir(p) {
   const lien = orderLink(p);
   $('#fiche-prix').textContent = lien ? formatPrice(p.prix, langue()) : '';
   const opts = [];
-  if (lien && p.tailles?.length) opts.push(options(t('fiche.tailles'), p.tailles, 'tailles'));
+  const cp = avecPanier(p) ? choixPanier(p) : null;
+  if (cp) opts.push(cp.blocCouleur, cp.blocTaille);
+  else if (lien && p.tailles?.length) opts.push(options(t('fiche.tailles'), p.tailles, 'tailles'));
   if (lien) {
     // Rassurer au moment du choix de la taille (les avis disent que Spreadshirt taille souvent grand).
     const echange = el('p', 'echange-taille', `${t('fiche.echange')} `);
     echange.append(lienExterne(ECHANGES, null, t('fiche.echange.lien')));
     opts.push(echange);
   }
-  if (lien && p.couleurs?.length) opts.push(options(t('fiche.couleurs'), p.couleurs, 'couleurs'));
+  if (cp) opts.push(cp.blocQuantite);
+  else if (lien && p.couleurs?.length) opts.push(options(t('fiche.couleurs'), p.couleurs, 'couleurs'));
   const matiere = blocMatiere(p);
-  if (matiere) opts.push(matiere);
+  if (matiere && !cp) opts.push(matiere); // avec panier : sous le bouton d'ajout
   $('#fiche-options').replaceChildren(...opts);
   const action = $('#fiche-action');
-  if (lien) {
+  if (cp) {
+    action.replaceChildren(cp.ajouterB, cp.aide, el('p', 'note', t('fiche.demande')), ...(matiere ? [matiere] : []));
+    cp.majPhotos();
+  } else if (lien) {
     action.replaceChildren(lienExterne(lien, 'bouton commander', t('fiche.commander')),
       el('p', 'note', t('fiche.note')), el('p', 'note', t('fiche.demande')));
   } else {
@@ -295,6 +366,8 @@ const synced = Array.isArray(data?.products) ? data.products : [];
 complements = await chargerJson('data/complements.json', {}) || {};
 const articles = mergeCatalog(synced, aVenir);
 
+const panier = creerPanier({ avecSecours, lienExterne, orderLink });
+panier.definirArticles(synced);
 const slider = creerSlider($('#phares .s3d'));
 function dessiner() {
   slider.maj(phares(synced).map(p => carte(p, { carrousel: true })));
@@ -302,6 +375,7 @@ function dessiner() {
   dessinerFiltres();
   dessinerCollection();
   if (ficheCourante) ouvrir(ficheCourante);
+  panier.dessiner();
 }
 brancherBascule(dessiner);
 dessiner();

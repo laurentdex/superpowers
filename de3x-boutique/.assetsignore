@@ -1,11 +1,4 @@
-.git
-.github
-node_modules
-tests
-docs
-scripts
-package.json
+# Fichiers que Cloudflare ne sert pas comme pages du site.
+worker.js
 wrangler.jsonc
-.assetsignore
-.gitignore
-README.md
+.wrangler
