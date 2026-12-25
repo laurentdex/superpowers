@@ -24,3 +24,4 @@ Spreadshirt gère le paiement, l'impression, la livraison et le service après-v
 - La clé Spreadshirt (`SPREADSHIRT_API_KEY`) est un secret dans Cloudflare et dans GitHub. Elle n'apparaît jamais dans le code.
 - Chaque envoi sur `main` remet le site en ligne. Le robot y écrit aussi : faire `git pull` avant d'envoyer.
 - Textes en français et en anglais (`site/js/i18n.js`).
+- Animations : les skills GSAP sont dans `.claude/skills/`. Si GSAP est utilisé, copier son fichier dans `site/js/vendor/` (la CSP interdit les scripts venant d'un autre site, donc pas de CDN). Toujours respecter `prefers-reduced-motion`, et ne jamais gêner le panier ni la lecture sur téléphone.
