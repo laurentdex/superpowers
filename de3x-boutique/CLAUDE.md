@@ -25,3 +25,4 @@ Spreadshirt gère le paiement, l'impression, la livraison et le service après-v
 - Chaque envoi sur `main` remet le site en ligne. Le robot y écrit aussi : faire `git pull` avant d'envoyer.
 - Textes en français et en anglais (`site/js/i18n.js`).
 - Animations : les skills GSAP sont dans `.claude/skills/`. Si GSAP est utilisé, copier son fichier dans `site/js/vendor/` (la CSP interdit les scripts venant d'un autre site, donc pas de CDN). Toujours respecter `prefers-reduced-motion`, et ne jamais gêner le panier ni la lecture sur téléphone.
+- Design : le skill `hallmark` ne touche au site existant que sur demande expresse. L'identité DE3X (noir, rouge, logos, slogan STREET TALK, typographie) prime sur ses thèmes et ses règles de style.
