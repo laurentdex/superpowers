@@ -6,4 +6,4 @@ En ligne : https://de3xwear.fr (aussi https://www.de3xwear.fr). Hébergement : C
 
 Le catalogue se met à jour tout seul toutes les heures (onglet **Actions**).
 
-Mise en ligne et modifications : voir [docs/MISE-EN-LIGNE.md](docs/MISE-EN-LIGNE.md).
+Rangement du dossier et règles : voir [CLAUDE.md](CLAUDE.md). Mise en ligne : [docs/MISE-EN-LIGNE.md](docs/MISE-EN-LIGNE.md).

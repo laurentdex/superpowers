@@ -1,12 +1,13 @@
-// Réglages Cloudflare : site statique servi depuis la racine du dépôt,
-// plus un petit programme (worker.js) pour l'adresse /api/panier uniquement.
+// Réglages Cloudflare.
+// - site/ : le seul dossier publié (pages, styles, scripts, images, données du catalogue).
+// - worker/index.js : petit programme pour l'adresse /api/panier uniquement.
 // La clé Spreadshirt est un secret réglé dans Cloudflare : SPREADSHIRT_API_KEY.
 {
   "name": "de3x",
-  "main": "worker.js",
+  "main": "worker/index.js",
   "compatibility_date": "2026-12-01",
   "assets": {
-    "directory": "./",
+    "directory": "./site",
     "binding": "ASSETS",
     "not_found_handling": "404-page",
     "run_worker_first": ["/api/*"]

@@ -1,9 +1,9 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { aVenir } from '../js/a-venir.js';
+import { aVenir } from '../../site/js/a-venir.js';
 import {
   formatPrice, validateProduct, orderLink, mergeCatalog, categorie, CATEGORIES, phares, PHARES, avecHoodie,
-} from '../js/catalog.js';
+} from '../../site/js/catalog.js';
 
 const SHOP = 'https://de3xofficiel.myspreadshop.fr/';
 const art = (nom, extra = {}) => ({

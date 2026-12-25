@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { lire, ecrire, ajouter, changerQuantite, retirer, nombre, cleDe, CLE_STOCKAGE } from '../js/panier-etat.js';
+import { lire, ecrire, ajouter, changerQuantite, retirer, nombre, cleDe, CLE_STOCKAGE } from '../../site/js/panier-etat.js';
 
 const memoire = (init = {}) => { const m = new Map(Object.entries(init)); return {
   getItem: k => (m.has(k) ? m.get(k) : null), setItem: (k, v) => m.set(k, String(v)), m }; };

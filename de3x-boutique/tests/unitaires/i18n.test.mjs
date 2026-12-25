@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { TEXTES } from '../js/i18n.js';
+import { TEXTES } from '../../site/js/i18n.js';
 
 test('mêmes clés en français et en anglais, aucune valeur vide', () => {
   assert.deepEqual(Object.keys(TEXTES.en).sort(), Object.keys(TEXTES.fr).sort());

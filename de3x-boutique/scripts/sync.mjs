@@ -1,4 +1,4 @@
-// Relit la boutique Spreadshirt et met à jour data/products.json.
+// Relit la boutique Spreadshirt et met à jour site/data/products.json.
 // Usage : node scripts/sync.mjs   (avec SPREADSHIRT_API_KEY : API officielle ; sinon page boutique)
 // Échoue avec le code 1 si la lecture est vide ou incomplète : le fichier existant est conservé.
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
@@ -204,7 +204,7 @@ function ecrire(outFile, products) {
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  const outFile = fileURLToPath(new URL('../data/products.json', import.meta.url));
+  const outFile = fileURLToPath(new URL('../site/data/products.json', import.meta.url));
   const cle = process.env.SPREADSHIRT_API_KEY;
   let travail;
   if (cle) {

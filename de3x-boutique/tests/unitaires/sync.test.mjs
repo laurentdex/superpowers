@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync, writeFileSync, mkdtempSync, statSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { parseTiles, sync } from '../scripts/sync.mjs';
+import { parseTiles, sync } from '../../scripts/sync.mjs';
 
 const html = readFileSync(new URL('./fixtures/spreadshop-all.html', import.meta.url), 'utf8');
 const tmp = () => join(mkdtempSync(join(tmpdir(), 'de3x-')), 'products.json');

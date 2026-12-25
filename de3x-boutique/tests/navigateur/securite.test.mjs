@@ -5,7 +5,7 @@ import { createRequire } from 'node:module';
 import { readFileSync, existsSync } from 'node:fs';
 const { chromium } = createRequire(import.meta.url)('playwright');
 
-const racine = new globalThis.URL('..', import.meta.url).pathname;
+const racine = new globalThis.URL('../../site/', import.meta.url).pathname;
 const lire = () => readFileSync(`${racine}_headers`, 'utf8');
 function entetes() {
   const h = {};
@@ -33,9 +33,13 @@ test('_headers : protections présentes pour toutes les pages', () => {
   assert.match(h['strict-transport-security'], /max-age=\d{7,}/);
 });
 
-test('_headers est publié (pas exclu par .assetsignore)', () => {
-  const ignore = readFileSync(`${racine}.assetsignore`, 'utf8').split('\n').map(s => s.trim());
-  assert.ok(!ignore.includes('_headers'));
+test('Cloudflare publie le dossier site/ (avec _headers), et seulement lui', () => {
+  const conf = readFileSync(new globalThis.URL('../../wrangler.jsonc', import.meta.url), 'utf8');
+  assert.match(conf, /"directory":\s*"\.\/site"/);
+  assert.match(conf, /"main":\s*"worker\/index\.js"/);
+  for (const prive of ['worker', 'scripts', 'tests', 'docs', 'README.md', 'package.json']) {
+    assert.ok(!existsSync(`${racine}${prive}`), `${prive} ne doit pas être publié`);
+  }
 });
 
 const PORT = 8767, URL = `http://localhost:${PORT}/`;

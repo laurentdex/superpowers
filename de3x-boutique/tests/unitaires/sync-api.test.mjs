@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync, writeFileSync, mkdtempSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { syncApi, SHOP_ID, nettoyer } from '../scripts/sync.mjs';
+import { syncApi, SHOP_ID, nettoyer } from '../../scripts/sync.mjs';
 
 const tmp = () => join(mkdtempSync(join(tmpdir(), 'de3x-api-')), 'products.json');
 const API = `https://api.spreadshirt.net/api/v1/shops/${SHOP_ID}`;

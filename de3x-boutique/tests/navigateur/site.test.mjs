@@ -2,8 +2,8 @@ import { test, before, after } from 'node:test';
 import assert from 'node:assert/strict';
 import { spawn } from 'node:child_process';
 import { createRequire } from 'node:module';
-import { aVenir } from '../js/a-venir.js';
-import { categorie } from '../js/catalog.js';
+import { aVenir } from '../../site/js/a-venir.js';
+import { categorie } from '../../site/js/catalog.js';
 const { chromium } = createRequire(import.meta.url)('playwright');
 
 const PORT = 8765, URL = `http://localhost:${PORT}/`;
@@ -33,7 +33,7 @@ const publie = catalogue[0], sansMatiere = catalogue[1], soon = aVenir[0];
 
 let server, browser;
 before(async () => {
-  server = spawn('python3', ['-m', 'http.server', String(PORT)], { cwd: new globalThis.URL('..', import.meta.url).pathname, stdio: 'ignore' });
+  server = spawn('python3', ['-m', 'http.server', String(PORT)], { cwd: new globalThis.URL('../../site/', import.meta.url).pathname, stdio: 'ignore' });
   for (let i = 0; i < 50; i++) { try { await fetch(URL); break; } catch { await new Promise(r => setTimeout(r, 100)); } }
   browser = await chromium.launch();
 });

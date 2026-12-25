@@ -49,7 +49,7 @@ function fauxPanier(page, { echec = false } = {}) {
 
 let server, browser;
 before(async () => {
-  server = spawn('python3', ['-m', 'http.server', String(PORT)], { cwd: new globalThis.URL('..', import.meta.url).pathname, stdio: 'ignore' });
+  server = spawn('python3', ['-m', 'http.server', String(PORT)], { cwd: new globalThis.URL('../../site/', import.meta.url).pathname, stdio: 'ignore' });
   for (let i = 0; i < 50; i++) { try { await fetch(URL); break; } catch { await new Promise(r => setTimeout(r, 100)); } }
   browser = await chromium.launch();
 });
@@ -60,7 +60,7 @@ async function ouvrirSite({ viewport, echec, contexte } = {}) {
   const page = await ctx.newPage();
   await page.route('**/data/products.json', r => r.fulfill({ json: { products: catalogue } }));
   await page.route('**/data/complements.json', r => r.fulfill({ json: {} }));
-  await page.route('**/image.spreadshirtmedia.net/**', r => r.fulfill({ path: new globalThis.URL('../images/trio.jpg', import.meta.url).pathname }));
+  await page.route('**/image.spreadshirtmedia.net/**', r => r.fulfill({ path: new globalThis.URL('../../site/images/trio.jpg', import.meta.url).pathname }));
   const demandes = await fauxPanier(page, { echec });
   await page.goto(URL);
   await page.waitForSelector('#collection .card', { state: 'attached' });

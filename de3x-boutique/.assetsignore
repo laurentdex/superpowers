@@ -1,4 +1,0 @@
-# Fichiers que Cloudflare ne sert pas comme pages du site.
-worker.js
-wrangler.jsonc
-.wrangler

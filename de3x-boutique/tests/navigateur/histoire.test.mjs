@@ -2,13 +2,13 @@ import { test, before, after } from 'node:test';
 import assert from 'node:assert/strict';
 import { spawn } from 'node:child_process';
 import { createRequire } from 'node:module';
-import { BLOCS } from '../js/histoire-textes.js';
+import { BLOCS } from '../../site/js/histoire-textes.js';
 const { chromium } = createRequire(import.meta.url)('playwright');
 
 const PORT = 8766, URL = `http://localhost:${PORT}/`;
 let server, browser;
 before(async () => {
-  server = spawn('python3', ['-m', 'http.server', String(PORT)], { cwd: new globalThis.URL('..', import.meta.url).pathname, stdio: 'ignore' });
+  server = spawn('python3', ['-m', 'http.server', String(PORT)], { cwd: new globalThis.URL('../../site/', import.meta.url).pathname, stdio: 'ignore' });
   for (let i = 0; i < 50; i++) { try { await fetch(URL); break; } catch { await new Promise(r => setTimeout(r, 100)); } }
   browser = await chromium.launch();
 });

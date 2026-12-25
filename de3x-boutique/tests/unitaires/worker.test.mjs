@@ -1,6 +1,6 @@
 import { test, afterEach } from 'node:test';
 import assert from 'node:assert/strict';
-import worker from '../worker.js';
+import worker from '../../worker/index.js';
 
 const CLE = 'cle-secrete-test';
 const env = { SPREADSHIRT_API_KEY: CLE, ASSETS: { fetch: async () => new Response('page', { status: 200 }) } };
